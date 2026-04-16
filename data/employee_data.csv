@@ -1,0 +1,1201 @@
+employee_id,age,gender,education_level,experience_years,department,job_level,manager_tenure_years,projects_count,avg_task_delay_days,on_time_delivery_rate,bug_count,code_review_score,qa_defect_density,story_points_completed,billable_hours_ratio,training_hours,certifications_count,hackathon_participation,sick_days,unplanned_absences,avg_login_hours,peer_feedback_score,manager_feedback_score,promotions_in_2y,salary_percentile_band,performance_score,perf_band_next
+EMP1000,50,Male,Bachelor,16.4,Operations,Junior,1.0,4,-8.0,0.85,8,3.8,5.6,29,0.62,61,0,0,1,1,7.1,3.7,5.0,0,Middle,100.0,Medium
+EMP1001,36,Other,Bachelor,9.6,HR,Junior,1.1,8,0.7,0.99,9,3.8,2.74,31,0.59,56,0,0,1,3,8.1,4.2,2.4,0,Middle,100.0,Low
+EMP1002,29,Male,Bachelor,4.0,Sales,Senior,2.5,6,3.1,0.79,4,3.4,3.98,10,0.87,14,0,0,1,1,9.7,4.1,3.1,0,Middle,100.0,Low
+EMP1003,42,Other,Bachelor,14.8,IT,Mid,1.9,2,7.0,0.47,6,3.6,3.93,44,0.71,23,1,0,0,0,6.9,4.5,4.8,0,Upper Middle,100.0,Medium
+EMP1004,40,Female,Master,10.3,Sales,Junior,0.7,4,-9.7,0.79,3,4.6,1.47,30,0.62,39,0,0,2,1,7.9,4.0,2.8,0,Middle,100.0,Medium
+EMP1005,44,Female,MBA,11.6,Marketing,Junior,1.1,4,-4.1,0.51,7,4.2,0.6,33,0.69,16,1,0,1,1,9.8,4.5,3.9,1,Middle,100.0,High
+EMP1006,32,Female,MBA,7.2,Operations,Junior,0.5,8,-1.4,0.89,2,4.6,4.07,19,0.82,37,2,1,2,1,8.4,4.2,3.6,0,Upper Middle,100.0,Medium
+EMP1007,32,Male,Master,4.4,R&D,Senior,6.8,4,1.5,0.62,8,2.8,1.59,34,0.76,31,0,0,5,1,7.6,4.3,3.5,0,Middle,100.0,Medium
+EMP1008,45,Male,Bachelor,9.7,HR,Junior,0.3,5,0.8,0.83,6,3.9,0.84,37,0.85,49,3,0,4,1,8.2,4.2,3.8,0,Middle,100.0,High
+EMP1009,57,Male,MBA,18.3,Operations,Mid,0.9,1,0.9,0.61,6,4.6,4.33,30,0.43,35,1,0,2,0,9.1,3.0,3.7,0,Upper Middle,100.0,Medium
+EMP1010,45,Male,MBA,10.0,Sales,Mid,0.1,5,3.5,0.78,7,5.0,1.67,28,0.72,0,1,0,2,0,8.0,2.9,4.6,1,Low,100.0,High
+EMP1011,24,Female,Bachelor,1.4,IT,Mid,0.5,4,-3.0,0.58,2,2.8,2.0,21,0.75,42,0,0,5,2,8.9,3.5,4.8,0,Upper Middle,100.0,Medium
+EMP1012,43,Male,Master,12.5,Marketing,Junior,3.0,5,6.2,0.9,6,3.7,5.57,26,0.95,48,2,0,0,1,8.5,5.0,4.2,0,Upper Middle,100.0,Low
+EMP1013,23,Male,Bachelor,1.6,Marketing,Senior,0.4,5,3.7,0.84,2,4.6,0.84,24,0.61,27,2,0,0,1,8.5,3.7,3.7,1,Middle,100.0,Medium
+EMP1014,45,Other,MBA,16.5,Operations,Junior,0.2,3,-0.1,0.91,5,3.8,1.37,33,0.8,30,2,0,2,2,8.9,4.0,4.1,0,Middle,100.0,High
+EMP1015,51,Female,Diploma,19.7,R&D,Senior,1.3,7,9.5,0.86,4,3.3,2.4,21,0.81,30,3,0,1,1,7.9,2.2,4.5,0,Middle,100.0,Low
+EMP1016,23,Other,Bachelor,1.1,IT,Lead,0.0,6,9.3,0.71,8,2.8,2.69,33,0.45,19,1,0,0,2,7.2,4.0,4.6,1,Upper Middle,100.0,Medium
+EMP1017,42,Other,MBA,18.2,R&D,Mid,0.2,5,6.2,0.79,5,3.2,1.84,21,0.81,68,1,0,3,0,8.7,3.9,4.2,0,Middle,100.0,Medium
+EMP1018,54,Male,Master,19.8,R&D,Mid,3.3,3,-13.6,0.54,3,2.7,1.49,26,0.7,15,1,0,3,1,8.1,1.7,5.0,0,Middle,100.0,Low
+EMP1019,33,Male,Diploma,5.3,Customer Support,Mid,3.0,6,9.4,0.81,4,3.9,4.96,33,0.8,43,1,0,2,1,7.7,4.0,3.5,0,Low,100.0,Medium
+EMP1020,43,Female,Bachelor,15.6,IT,Mid,4.9,2,5.5,0.76,3,4.5,3.34,22,0.92,43,2,0,1,0,8.8,2.5,4.7,0,High,100.0,Medium
+EMP1021,46,Female,MBA,11.4,Sales,Lead,3.9,5,11.5,0.62,9,3.0,3.76,33,0.61,21,1,0,2,0,9.6,3.2,4.4,1,High,100.0,Low
+EMP1022,48,Male,Bachelor,15.5,Operations,Lead,2.3,6,7.7,0.27,5,4.1,2.82,32,0.49,13,1,0,4,1,8.0,4.6,3.5,0,Upper Middle,100.0,Medium
+EMP1023,49,Female,Bachelor,18.3,Operations,Mid,0.1,1,9.4,0.91,4,4.5,3.38,26,0.62,26,1,0,3,1,8.2,3.9,4.1,0,Middle,100.0,Medium
+EMP1024,37,Male,Bachelor,13.4,Customer Support,Mid,3.1,4,5.9,0.9,7,3.9,4.21,37,0.3,39,2,0,2,3,6.9,3.4,4.1,1,Low,100.0,Medium
+EMP1025,36,Male,Diploma,9.7,Finance,Lead,3.7,2,8.2,0.94,4,2.8,1.7,29,0.53,33,0,0,2,0,8.0,3.4,3.8,0,Middle,100.0,Low
+EMP1026,24,Female,MBA,2.3,Operations,Lead,3.2,4,11.5,0.6,6,4.2,3.34,37,0.52,57,0,0,3,1,8.4,3.5,3.8,0,Upper Middle,100.0,Medium
+EMP1027,28,Female,MBA,6.3,Marketing,Mid,1.4,4,2.6,0.75,5,3.9,3.9,42,0.41,19,0,0,3,1,8.2,3.9,2.8,0,Middle,100.0,Low
+EMP1028,42,Female,Diploma,9.8,Sales,Mid,0.5,2,-6.4,0.86,4,3.8,5.01,26,0.71,19,2,0,2,1,7.8,2.8,3.4,1,Middle,100.0,Low
+EMP1029,30,Male,Bachelor,4.8,IT,Junior,3.7,3,-0.0,0.89,1,3.5,5.53,33,0.45,42,3,0,3,1,9.0,4.7,3.7,0,Upper Middle,100.0,Medium
+EMP1030,39,Female,Bachelor,10.8,Operations,Lead,2.6,7,3.4,0.33,6,4.0,3.09,23,0.72,1,0,0,1,2,8.3,2.9,3.5,0,Middle,100.0,Low
+EMP1031,25,Male,Bachelor,2.4,Sales,Junior,7.9,8,1.9,0.88,4,4.3,4.48,20,0.58,19,0,0,2,0,11.0,2.4,3.3,0,Upper Middle,100.0,Low
+EMP1032,46,Male,Bachelor,15.1,Customer Support,Mid,0.3,3,-4.7,0.77,6,5.0,0.5,26,0.64,26,3,1,5,1,8.4,4.6,4.6,1,Middle,100.0,High
+EMP1033,35,Female,Bachelor,12.0,Operations,Mid,0.5,6,-6.7,0.81,3,4.0,5.02,17,0.55,28,2,0,2,0,5.2,3.5,3.8,0,Low,100.0,Low
+EMP1034,30,Other,Bachelor,6.8,IT,Junior,0.5,4,-2.2,0.57,8,5.0,2.06,20,0.3,20,0,0,0,1,7.0,3.9,5.0,0,Upper Middle,100.0,High
+EMP1035,47,Female,Bachelor,18.3,HR,Mid,3.1,6,5.5,0.93,5,4.2,2.69,33,0.67,0,1,0,5,0,8.8,4.3,4.1,0,Upper Middle,100.0,High
+EMP1036,23,Female,Bachelor,1.1,IT,Lead,0.4,1,9.4,0.67,8,3.8,3.57,24,0.62,51,0,1,2,1,7.5,3.2,4.6,0,Middle,100.0,Medium
+EMP1037,41,Female,Bachelor,16.2,IT,Junior,0.1,6,6.1,0.77,4,4.0,2.8,34,0.83,50,0,0,3,1,7.6,3.9,3.8,0,Middle,100.0,Medium
+EMP1038,49,Female,Bachelor,24.6,IT,Mid,13.1,3,6.8,0.66,2,3.0,3.26,30,0.49,1,2,0,2,2,6.8,4.3,3.4,1,Upper Middle,100.0,Medium
+EMP1039,28,Male,Diploma,5.7,Operations,Junior,0.1,2,1.1,0.73,3,4.1,5.06,43,0.58,39,2,0,1,0,7.7,5.0,4.1,1,Upper Middle,100.0,High
+EMP1040,29,Male,Master,3.2,Finance,Junior,3.6,2,-7.2,0.93,2,2.5,2.5,32,0.36,26,3,0,2,0,8.4,3.4,4.8,0,High,100.0,Medium
+EMP1041,56,Male,Diploma,25.1,IT,Mid,0.9,5,-0.8,0.76,7,3.3,1.59,37,0.75,37,1,0,2,1,8.6,3.4,3.8,0,Middle,100.0,Medium
+EMP1042,35,Male,Bachelor,6.0,Customer Support,Mid,3.7,2,0.2,0.77,4,4.0,5.36,31,0.36,32,1,0,5,1,7.1,4.3,4.2,0,Middle,100.0,Medium
+EMP1043,38,Female,Bachelor,9.0,Marketing,Junior,1.6,5,-1.0,0.55,10,4.7,3.68,30,0.46,5,2,0,0,0,9.1,4.0,4.1,1,Upper Middle,100.0,Medium
+EMP1044,57,Female,Master,15.5,Marketing,Mid,4.6,5,1.8,0.91,9,4.9,5.5,37,0.45,41,0,0,2,2,6.9,3.7,3.8,0,Middle,100.0,Medium
+EMP1045,25,Male,Bachelor,2.8,Customer Support,Junior,5.2,3,3.7,0.79,4,3.7,4.12,33,0.79,19,2,0,3,2,8.7,5.0,3.9,1,Middle,100.0,High
+EMP1046,23,Male,Bachelor,1.5,Sales,Mid,0.0,4,5.8,0.61,5,4.0,1.28,30,0.75,0,3,0,1,0,8.6,2.5,3.2,0,Middle,100.0,Low
+EMP1047,27,Female,Bachelor,2.7,Finance,Lead,0.2,4,0.1,0.68,6,4.6,3.84,30,0.75,31,1,0,2,1,7.2,2.7,3.9,0,Middle,100.0,Low
+EMP1048,25,Male,Bachelor,2.4,Sales,Lead,0.6,8,-8.0,0.82,3,3.0,1.72,32,0.82,3,4,0,2,0,7.0,2.5,4.4,0,Middle,100.0,Low
+EMP1049,50,Female,Bachelor,18.2,Customer Support,Mid,2.2,6,-0.9,0.87,4,4.2,3.01,23,0.67,46,0,0,5,0,8.6,4.8,4.1,0,Low,100.0,High
+EMP1050,39,Female,Bachelor,10.5,Marketing,Mid,4.4,6,1.7,0.88,4,3.3,2.9,22,0.59,23,2,0,2,1,7.6,4.2,4.0,0,Middle,100.0,Medium
+EMP1051,47,Female,Master,12.0,R&D,Lead,1.2,3,7.6,0.56,3,3.8,0.9,39,0.81,29,1,1,1,0,8.0,2.7,4.4,0,Middle,100.0,Medium
+EMP1052,55,Female,Bachelor,20.7,Marketing,Junior,1.9,1,-1.3,0.72,1,3.6,1.94,43,0.45,36,1,0,2,3,9.0,3.7,4.0,1,Upper Middle,100.0,High
+EMP1053,31,Female,Bachelor,7.8,HR,Senior,0.4,4,4.1,0.81,4,4.2,5.87,21,0.67,30,2,0,3,0,8.7,3.8,3.9,0,Middle,100.0,Low
+EMP1054,57,Male,MBA,15.7,IT,Lead,3.3,5,3.0,0.59,5,4.3,3.31,23,0.52,19,1,0,2,3,7.2,2.0,4.4,0,Middle,100.0,Low
+EMP1055,35,Female,Bachelor,6.2,R&D,Junior,6.8,8,1.7,0.87,7,4.5,2.77,37,0.82,46,2,0,5,0,8.1,4.0,4.0,1,High,100.0,High
+EMP1056,52,Female,Bachelor,17.9,Marketing,Junior,0.6,4,6.2,0.93,4,4.1,5.36,32,0.92,26,1,0,4,3,7.2,2.9,3.7,0,Middle,100.0,Low
+EMP1057,36,Male,MBA,13.1,Operations,Lead,1.4,6,-1.8,0.64,3,4.0,2.48,33,0.8,10,0,1,2,1,9.2,4.4,4.2,0,Middle,100.0,High
+EMP1058,29,Female,Bachelor,5.9,Operations,Mid,0.2,4,-1.4,0.58,11,5.0,2.88,35,0.58,34,1,0,0,2,9.9,2.9,3.9,0,Upper Middle,100.0,Medium
+EMP1059,35,Female,Bachelor,10.4,Sales,Junior,1.6,6,1.4,0.77,5,2.8,4.29,26,0.8,27,0,0,1,2,7.3,4.0,3.7,1,Upper Middle,100.0,Low
+EMP1060,44,Female,Bachelor,13.4,R&D,Junior,1.4,4,-1.7,0.72,6,5.0,2.48,31,0.88,28,1,1,0,2,8.2,4.8,4.0,0,Middle,100.0,High
+EMP1061,42,Female,Bachelor,14.6,Sales,Mid,0.3,4,4.0,0.59,5,3.7,2.03,30,0.67,30,3,0,3,0,9.2,4.6,4.0,0,Upper Middle,100.0,Medium
+EMP1062,37,Female,Master,6.5,IT,Senior,1.2,4,-2.1,0.67,3,4.3,0.5,21,0.53,29,1,0,0,1,8.2,4.2,3.1,0,Low,100.0,Medium
+EMP1063,39,Female,MBA,12.9,IT,Senior,0.8,3,2.6,0.69,2,3.7,1.78,31,0.6,51,0,0,3,4,8.8,3.7,4.1,0,Middle,100.0,Medium
+EMP1064,45,Female,Bachelor,20.6,HR,Lead,1.5,2,1.0,0.51,2,3.4,1.77,38,0.87,15,0,0,1,1,8.3,2.6,5.0,0,Upper Middle,100.0,Medium
+EMP1065,47,Female,Master,18.4,Customer Support,Mid,1.8,7,2.6,0.75,6,4.2,3.21,25,0.3,0,1,0,4,0,7.0,3.4,3.2,1,Middle,100.0,Low
+EMP1066,46,Female,Master,20.9,Customer Support,Mid,0.0,6,-0.8,0.64,6,4.6,2.21,29,0.49,28,3,0,2,3,8.3,3.6,3.5,0,High,100.0,Medium
+EMP1067,50,Female,Bachelor,22.1,Finance,Mid,2.9,7,-0.2,0.64,2,4.2,5.81,30,0.65,41,3,0,2,2,9.4,3.6,5.0,0,Low,100.0,High
+EMP1068,36,Female,Master,6.9,Sales,Mid,2.5,5,2.0,0.52,4,3.5,1.63,26,0.79,3,2,0,2,0,8.5,2.6,3.3,0,Middle,100.0,Low
+EMP1069,22,Male,Bachelor,0.9,IT,Junior,0.9,3,2.5,0.5,3,5.0,4.82,33,0.58,34,1,1,0,2,10.0,4.1,4.8,0,Middle,100.0,High
+EMP1070,46,Female,Bachelor,10.8,Customer Support,Lead,0.1,6,1.5,0.72,3,4.7,3.29,23,0.83,5,0,0,1,2,6.3,2.9,3.7,1,Upper Middle,100.0,Medium
+EMP1071,28,Female,Bachelor,4.7,Sales,Senior,2.8,7,10.0,0.93,2,4.6,4.05,39,0.57,42,1,0,2,2,8.6,5.0,3.9,0,Middle,100.0,High
+EMP1072,30,Male,Bachelor,4.2,IT,Mid,6.2,7,-3.5,0.27,2,3.7,3.97,33,0.79,28,2,0,3,2,7.5,3.9,3.8,0,Low,100.0,Medium
+EMP1073,45,Female,Bachelor,9.7,Marketing,Mid,0.5,8,1.2,0.71,4,3.5,0.5,21,0.81,14,1,1,2,1,7.2,4.6,4.2,0,High,100.0,High
+EMP1074,22,Male,MBA,0.6,Sales,Junior,0.8,6,-6.4,0.72,6,3.7,2.98,42,0.78,2,2,0,1,0,9.7,4.6,2.8,0,Upper Middle,100.0,Medium
+EMP1075,29,Male,Bachelor,4.4,Marketing,Mid,0.4,3,3.4,0.75,4,4.7,2.66,29,0.71,63,4,0,1,0,7.9,5.0,4.0,0,Middle,100.0,High
+EMP1076,45,Female,Bachelor,15.4,Sales,Senior,1.7,4,-4.1,0.6,6,3.2,1.53,22,0.92,65,1,1,1,1,7.8,3.9,3.6,0,Middle,100.0,Medium
+EMP1077,32,Male,Bachelor,7.6,Finance,Mid,0.3,5,0.1,0.68,2,3.2,3.6,37,0.69,11,3,0,0,1,8.6,3.5,2.6,0,Middle,100.0,Low
+EMP1078,38,Female,Master,7.2,HR,Lead,0.9,5,-0.4,0.8,5,4.3,5.23,32,0.88,10,2,0,2,2,5.8,3.5,4.7,0,Upper Middle,100.0,Medium
+EMP1079,29,Female,Master,3.7,Operations,Mid,2.4,3,2.9,0.86,7,4.1,0.5,14,0.86,29,3,0,3,3,9.7,5.0,2.4,1,Middle,100.0,Medium
+EMP1080,56,Female,Master,23.8,Customer Support,Mid,1.6,6,-1.3,0.66,4,3.4,2.31,24,0.89,22,1,1,0,0,10.3,2.7,5.0,0,Upper Middle,100.0,Medium
+EMP1081,56,Male,Master,20.0,Operations,Senior,1.0,5,-1.5,0.85,2,3.1,1.38,30,0.68,23,1,0,1,1,9.2,3.1,4.3,1,Upper Middle,100.0,Medium
+EMP1082,54,Male,MBA,25.2,Operations,Junior,1.1,4,8.7,0.81,5,4.9,3.09,11,0.6,33,1,0,1,1,8.7,4.0,2.9,0,Middle,100.0,Low
+EMP1083,26,Female,Bachelor,3.6,Marketing,Mid,1.7,5,2.9,0.8,5,4.1,2.58,29,0.7,59,3,0,2,1,8.0,3.7,4.8,0,Middle,100.0,High
+EMP1084,49,Other,Master,23.0,R&D,Mid,0.0,7,-1.3,0.64,3,2.9,2.21,29,0.63,50,0,0,6,2,7.0,4.6,3.4,0,Middle,100.0,Medium
+EMP1085,28,Female,MBA,5.2,IT,Mid,0.2,4,0.2,0.51,2,3.0,3.9,19,0.63,23,1,0,3,0,9.5,2.7,3.4,0,Upper Middle,100.0,Low
+EMP1086,30,Male,Diploma,5.5,Operations,Senior,4.3,3,9.7,0.88,3,3.6,5.13,30,0.4,40,0,0,2,0,9.2,3.7,2.6,0,Middle,100.0,Low
+EMP1087,29,Female,MBA,5.9,Finance,Mid,0.2,6,0.3,0.53,1,4.4,6.46,28,0.57,0,2,0,3,0,8.7,3.7,3.3,1,Upper Middle,100.0,Low
+EMP1088,33,Female,Bachelor,6.5,Operations,Senior,2.5,6,-1.9,0.78,6,4.3,2.04,18,0.62,30,1,0,1,0,8.6,2.9,3.4,0,Upper Middle,100.0,Medium
+EMP1089,55,Female,Bachelor,18.8,Sales,Mid,5.1,6,-1.9,0.89,4,4.7,0.63,35,0.7,24,0,0,3,3,8.5,4.5,4.5,0,Middle,100.0,High
+EMP1090,54,Male,Bachelor,26.2,Marketing,Mid,0.6,4,-1.2,0.67,4,2.9,3.73,35,0.75,43,1,0,1,0,7.6,3.7,4.7,0,Middle,100.0,Medium
+EMP1091,44,Female,Master,14.3,R&D,Senior,0.9,8,-1.5,0.9,3,4.1,5.09,26,0.63,38,0,0,1,3,11.0,3.7,3.0,0,Middle,100.0,Low
+EMP1092,45,Female,Bachelor,19.2,Sales,Junior,1.7,4,-4.9,0.63,5,4.9,4.06,26,0.43,33,0,0,2,1,7.9,3.1,4.1,0,Low,100.0,Medium
+EMP1093,56,Other,Bachelor,28.4,R&D,Junior,4.3,4,-4.1,0.8,10,4.8,5.09,34,0.78,35,0,0,0,0,7.7,3.5,2.6,0,Middle,100.0,Low
+EMP1094,43,Male,MBA,18.2,Sales,Mid,5.7,3,-2.6,0.62,2,4.2,2.71,26,0.72,21,1,1,0,2,9.4,3.0,4.1,0,Low,100.0,Medium
+EMP1095,48,Female,Bachelor,23.2,Sales,Junior,2.7,6,4.5,0.8,5,5.0,2.21,13,0.74,43,2,0,2,3,8.2,4.5,5.0,0,Upper Middle,100.0,High
+EMP1096,56,Other,MBA,21.5,Customer Support,Junior,0.2,4,-0.4,0.55,1,4.3,3.15,32,0.64,35,2,0,1,0,8.2,4.6,2.7,1,High,100.0,Medium
+EMP1097,22,Male,Bachelor,0.6,HR,Senior,2.2,5,0.5,0.78,4,4.6,2.57,21,0.65,25,2,0,3,2,9.8,5.0,3.2,0,Low,100.0,Medium
+EMP1098,56,Other,Bachelor,24.2,HR,Mid,1.1,5,7.9,0.65,5,3.9,3.86,25,0.67,30,2,0,1,1,8.9,4.1,4.4,0,Middle,100.0,Medium
+EMP1099,35,Female,Bachelor,8.2,IT,Mid,1.3,5,8.0,0.8,2,3.4,4.26,40,0.85,42,1,0,1,0,9.0,3.5,4.5,0,Middle,100.0,Medium
+EMP1100,24,Male,Master,2.1,Marketing,Lead,0.1,5,0.1,0.58,3,3.3,4.36,27,0.79,43,2,0,2,1,6.6,3.4,3.2,0,Upper Middle,100.0,Low
+EMP1101,22,Male,Bachelor,0.8,Finance,Mid,0.4,6,-1.7,0.85,4,4.0,3.66,28,0.73,23,0,0,3,1,8.6,4.2,4.9,0,Upper Middle,100.0,High
+EMP1102,26,Female,Bachelor,3.7,Finance,Senior,3.1,5,-2.8,0.57,5,3.8,3.32,32,0.5,14,2,0,2,0,7.1,4.0,3.3,0,Middle,100.0,Low
+EMP1103,47,Male,Diploma,15.3,Finance,Junior,1.2,7,5.0,0.67,7,2.7,4.03,32,0.44,21,0,0,2,3,7.7,3.7,5.0,0,Middle,100.0,Medium
+EMP1104,35,Female,Bachelor,6.8,Customer Support,Mid,0.7,5,0.5,0.65,2,3.2,0.5,21,0.6,22,2,0,0,0,8.4,3.6,4.2,1,Low,100.0,Medium
+EMP1105,48,Male,Master,16.6,Sales,Senior,1.0,2,-0.4,0.83,3,3.7,3.27,28,0.92,30,2,0,0,1,8.2,4.7,4.8,0,High,100.0,High
+EMP1106,30,Female,Master,4.2,HR,Mid,3.9,2,-2.6,0.72,6,4.4,3.07,28,0.73,47,1,1,1,2,8.9,3.5,4.2,0,Middle,100.0,Medium
+EMP1107,36,Male,Bachelor,12.7,Marketing,Senior,2.8,4,-2.3,0.87,4,3.9,3.28,30,0.61,20,0,0,4,2,9.0,4.9,4.4,1,High,100.0,High
+EMP1108,36,Female,Master,8.6,Sales,Mid,0.6,7,3.1,0.77,5,3.8,2.89,30,0.87,34,0,0,3,0,9.1,3.9,4.4,1,Middle,100.0,Medium
+EMP1109,47,Other,Bachelor,12.4,R&D,Junior,0.2,5,-5.1,0.83,6,3.2,3.56,49,0.59,25,1,1,5,3,6.7,3.5,4.7,0,Middle,100.0,Medium
+EMP1110,34,Other,Master,5.4,HR,Mid,0.6,2,6.5,0.56,9,3.9,2.25,19,0.71,28,1,0,0,0,10.8,3.2,3.9,0,Upper Middle,100.0,Low
+EMP1111,53,Female,Bachelor,23.1,HR,Mid,5.1,6,-1.2,0.85,3,4.8,4.47,36,0.47,33,0,0,0,0,8.2,3.7,3.3,0,Upper Middle,100.0,Medium
+EMP1112,53,Male,Master,23.0,Operations,Senior,1.7,2,0.8,0.67,9,4.0,3.62,37,0.85,47,2,1,0,1,9.5,4.2,3.8,0,Middle,100.0,Medium
+EMP1113,25,Female,Bachelor,2.3,Operations,Junior,1.5,4,-5.2,0.56,5,2.8,3.2,32,0.75,32,0,0,0,1,5.4,3.5,3.4,0,Middle,100.0,Low
+EMP1114,51,Male,Master,13.1,Customer Support,Lead,1.8,6,1.4,0.4,1,3.0,2.09,23,0.66,0,3,0,1,1,7.9,4.5,3.5,1,Low,100.0,Low
+EMP1115,44,Male,Bachelor,13.9,Marketing,Lead,0.9,4,-0.1,0.75,5,4.3,4.06,41,0.86,25,2,1,1,0,6.6,3.5,5.0,0,Upper Middle,100.0,High
+EMP1116,36,Male,Bachelor,8.3,R&D,Junior,3.3,5,1.2,0.84,8,3.7,3.27,10,0.81,53,0,0,1,2,7.3,3.7,4.3,0,Upper Middle,100.0,Medium
+EMP1117,50,Female,Bachelor,21.4,Marketing,Mid,1.5,6,8.9,0.67,4,3.8,2.02,23,0.58,46,0,0,4,0,8.3,2.8,4.3,0,Low,100.0,Medium
+EMP1118,57,Female,Bachelor,25.3,Marketing,Lead,0.2,6,2.4,0.88,5,3.5,2.93,37,0.83,41,1,0,3,0,7.8,4.2,4.7,0,Middle,100.0,High
+EMP1119,34,Female,MBA,7.6,Customer Support,Lead,0.3,3,-2.5,0.75,7,4.3,3.82,25,0.89,47,0,0,2,3,9.6,3.6,4.3,0,Middle,100.0,Medium
+EMP1120,53,Male,Bachelor,16.3,Customer Support,Mid,1.5,5,-2.1,0.37,3,3.7,3.72,41,0.66,41,2,0,1,1,10.1,5.0,5.0,1,Middle,100.0,High
+EMP1121,28,Male,Diploma,6.3,Sales,Mid,5.5,5,4.5,0.73,5,3.8,3.63,16,0.89,47,2,0,0,1,7.1,4.4,2.4,0,Middle,100.0,Low
+EMP1122,43,Other,Diploma,13.8,IT,Mid,0.7,8,8.0,0.38,4,3.3,3.12,19,0.74,10,3,0,0,0,7.7,3.9,3.2,1,High,100.0,Low
+EMP1123,49,Male,Master,20.8,Customer Support,Senior,4.1,3,2.9,0.6,3,4.5,4.33,24,0.76,27,1,0,4,1,7.1,4.8,3.4,0,Upper Middle,100.0,Medium
+EMP1124,23,Female,Bachelor,0.9,Marketing,Junior,2.9,2,4.9,0.98,5,3.7,4.61,31,0.73,30,1,0,1,1,9.5,4.1,2.9,0,Low,100.0,Low
+EMP1125,27,Male,Bachelor,3.9,Operations,Senior,0.6,6,4.5,0.86,6,4.3,3.96,26,0.59,29,1,0,2,1,8.4,4.6,4.0,1,Middle,100.0,Medium
+EMP1126,49,Female,Master,11.6,IT,Junior,0.1,4,8.6,0.46,9,3.1,2.24,24,0.71,19,1,0,4,0,8.2,3.1,4.0,0,Middle,100.0,Low
+EMP1127,49,Female,Bachelor,18.3,Sales,Junior,0.2,4,-8.2,0.85,1,5.0,1.62,39,0.65,30,2,0,1,1,8.5,4.2,5.0,0,Middle,100.0,High
+EMP1128,41,Male,Bachelor,17.6,IT,Mid,2.6,8,4.8,0.56,4,4.8,2.29,40,0.93,1,0,0,1,0,7.9,4.2,4.5,0,Upper Middle,100.0,High
+EMP1129,51,Male,Master,17.8,Finance,Mid,0.4,5,6.4,0.89,4,2.6,5.54,25,0.72,35,2,1,0,1,7.3,2.6,3.5,0,Middle,100.0,Low
+EMP1130,32,Female,MBA,4.6,R&D,Mid,0.9,6,-5.2,0.84,6,3.3,3.37,14,0.86,17,0,0,1,3,8.3,5.0,4.2,0,Middle,100.0,Medium
+EMP1131,49,Female,Master,11.6,IT,Mid,1.4,6,-2.9,0.72,5,4.2,5.76,11,0.5,0,1,0,1,2,7.9,2.9,2.6,0,Middle,100.0,Low
+EMP1132,46,Male,Bachelor,14.8,Marketing,Mid,2.6,3,-2.8,0.93,4,3.0,2.84,30,0.66,28,2,1,2,3,8.6,2.8,4.0,1,Middle,100.0,Medium
+EMP1133,54,Other,Master,15.8,Sales,Junior,0.2,5,-2.1,0.72,4,3.8,2.66,33,0.5,53,4,0,3,2,6.4,1.5,4.0,0,Middle,100.0,Low
+EMP1134,22,Male,Bachelor,0.4,R&D,Mid,1.0,8,-0.9,0.68,5,4.2,2.9,29,0.82,0,2,0,2,0,8.4,4.2,3.3,0,Upper Middle,100.0,Medium
+EMP1135,48,Male,Bachelor,21.0,Marketing,Lead,1.3,4,2.7,0.75,7,3.8,2.88,27,0.65,24,0,0,1,0,7.4,2.5,3.8,0,Upper Middle,100.0,Low
+EMP1136,34,Other,MBA,8.2,R&D,Mid,1.6,7,5.8,0.81,2,4.3,1.99,22,0.75,2,2,0,2,0,8.4,3.4,3.4,0,Low,100.0,Medium
+EMP1137,24,Male,Bachelor,1.6,Operations,Mid,3.4,9,6.9,0.83,3,3.4,1.51,33,0.79,32,2,0,4,1,9.2,4.5,3.2,0,Middle,100.0,Medium
+EMP1138,27,Female,Bachelor,5.1,Finance,Mid,0.4,7,-2.7,0.64,5,2.3,3.65,41,0.66,42,0,0,1,2,7.6,4.0,4.4,0,Middle,100.0,Medium
+EMP1139,29,Male,Bachelor,3.7,Operations,Lead,3.3,4,-2.7,0.54,1,4.6,4.37,10,0.84,15,0,0,2,1,9.5,3.3,4.6,0,Upper Middle,100.0,Medium
+EMP1140,48,Male,MBA,23.7,Marketing,Junior,2.4,5,8.1,0.94,3,4.6,6.18,27,0.87,21,2,0,2,0,6.3,2.5,4.3,0,Upper Middle,100.0,Low
+EMP1141,30,Other,Master,5.0,Marketing,Senior,1.6,3,4.7,0.87,6,5.0,2.44,20,0.58,26,2,0,1,0,9.9,3.7,3.6,0,Upper Middle,100.0,Medium
+EMP1142,54,Male,Master,27.9,Marketing,Senior,2.4,4,1.9,0.77,8,2.4,2.54,16,0.75,48,1,0,3,3,9.6,4.5,3.4,0,Low,100.0,Low
+EMP1143,45,Female,Master,16.8,HR,Mid,1.1,6,3.9,0.56,4,4.4,2.0,19,0.57,6,0,0,3,2,7.2,4.4,3.6,0,Middle,100.0,Medium
+EMP1144,36,Male,Bachelor,12.2,Finance,Junior,0.3,5,1.4,0.76,6,2.5,4.46,31,0.9,21,0,0,1,0,7.2,5.0,3.7,0,Upper Middle,100.0,Low
+EMP1145,53,Male,Bachelor,28.5,R&D,Senior,2.2,3,4.1,0.7,5,5.0,4.06,31,0.78,53,0,0,6,2,6.6,3.3,3.3,0,Upper Middle,100.0,Medium
+EMP1146,53,Male,Bachelor,17.4,Customer Support,Junior,1.5,5,-0.2,0.77,3,4.2,1.86,40,0.71,16,0,0,0,0,9.2,2.7,4.6,0,Middle,100.0,High
+EMP1147,45,Female,Bachelor,21.1,Marketing,Mid,2.0,7,2.8,0.71,4,3.2,1.83,28,0.59,22,3,0,4,0,7.8,4.0,3.8,1,Middle,100.0,Medium
+EMP1148,33,Male,Bachelor,7.1,Marketing,Senior,0.8,7,-6.1,0.78,4,4.4,4.24,14,0.75,31,1,0,1,0,7.8,4.0,4.4,1,Middle,100.0,Medium
+EMP1149,23,Female,Diploma,1.2,R&D,Junior,4.7,9,-1.9,0.75,3,3.5,3.5,26,0.85,65,1,0,1,0,7.0,3.8,2.9,0,Upper Middle,100.0,Low
+EMP1150,24,Female,Bachelor,1.7,Customer Support,Senior,1.8,1,-1.9,0.73,3,4.1,3.99,17,0.71,10,1,0,2,1,10.2,3.2,3.4,0,Upper Middle,100.0,Low
+EMP1151,38,Other,Bachelor,11.4,Operations,Junior,0.2,6,-0.4,0.71,9,4.0,1.85,18,0.57,40,2,0,3,2,7.1,1.7,4.5,0,Middle,100.0,Medium
+EMP1152,23,Male,Bachelor,1.0,Operations,Senior,1.2,3,-3.1,0.75,5,5.0,0.56,33,0.78,9,1,0,2,0,8.2,3.0,4.5,1,Middle,100.0,High
+EMP1153,23,Female,Bachelor,1.4,Marketing,Mid,2.8,6,-1.2,0.63,2,5.0,1.86,30,0.63,12,0,0,3,0,8.4,4.2,3.1,0,Middle,100.0,High
+EMP1154,49,Female,MBA,18.8,Sales,Junior,3.2,2,-6.1,0.91,5,3.5,3.89,33,0.84,20,1,0,2,1,7.8,4.0,4.1,0,Middle,100.0,Medium
+EMP1155,44,Female,Bachelor,18.0,HR,Junior,1.4,3,4.2,0.83,3,4.6,5.74,25,0.82,35,0,1,1,1,7.5,4.6,4.1,0,Upper Middle,100.0,Medium
+EMP1156,53,Female,Bachelor,26.1,Operations,Lead,4.5,4,1.1,0.74,3,4.1,2.44,34,0.7,19,1,0,1,0,7.8,4.1,3.4,1,Low,100.0,High
+EMP1157,54,Female,Master,20.5,Sales,Junior,0.6,5,-7.0,0.87,4,2.9,5.96,25,0.56,30,0,0,1,0,8.8,4.4,4.1,0,Middle,100.0,Low
+EMP1158,22,Female,Bachelor,0.6,HR,Junior,1.1,2,-2.7,0.81,5,3.4,4.08,37,0.54,17,0,0,3,1,7.8,4.4,2.8,0,Middle,100.0,Low
+EMP1159,40,Male,Bachelor,10.1,Marketing,Mid,4.6,4,3.2,0.69,2,5.0,1.19,31,0.79,29,2,0,6,0,10.0,3.8,3.3,0,Upper Middle,100.0,High
+EMP1160,23,Male,Bachelor,1.0,Finance,Mid,4.5,6,-1.2,0.7,5,4.2,3.28,26,0.51,7,0,0,2,1,7.3,3.8,4.3,0,Low,100.0,Medium
+EMP1161,47,Other,Master,11.1,IT,Mid,2.3,4,-2.0,0.73,11,4.6,4.12,30,0.6,8,0,0,1,2,9.0,1.5,3.9,0,Middle,100.0,Low
+EMP1162,53,Female,Diploma,18.3,IT,Junior,3.9,6,1.1,0.9,4,3.8,0.5,28,0.59,20,1,0,3,0,6.3,3.3,4.0,0,Low,100.0,High
+EMP1163,27,Female,Master,3.2,Marketing,Mid,0.2,8,3.2,0.72,6,3.5,3.84,41,0.71,38,0,0,1,1,7.3,3.3,3.8,0,Upper Middle,100.0,Medium
+EMP1164,53,Female,Bachelor,28.3,Operations,Junior,4.0,4,-5.7,0.81,2,3.9,4.52,30,0.92,31,1,0,5,3,7.3,3.7,4.3,0,Middle,100.0,Medium
+EMP1165,25,Male,MBA,2.7,Sales,Junior,0.8,4,4.3,0.7,2,3.7,3.52,28,0.43,16,1,0,1,0,7.0,3.1,4.3,0,Upper Middle,100.0,Medium
+EMP1166,32,Male,Bachelor,6.3,Finance,Mid,0.4,7,-2.5,0.68,10,2.9,2.92,26,0.55,10,2,0,2,1,8.5,4.6,4.5,0,Middle,100.0,Medium
+EMP1167,38,Female,Bachelor,11.7,R&D,Senior,0.5,6,1.4,0.63,2,3.2,2.78,35,0.45,45,0,0,3,3,8.1,3.1,4.0,1,Low,100.0,Medium
+EMP1168,45,Male,Bachelor,11.3,HR,Junior,1.1,4,1.3,0.56,0,4.4,2.7,34,0.82,50,2,1,0,1,5.7,4.7,3.6,1,Middle,100.0,High
+EMP1169,26,Male,Bachelor,3.1,Marketing,Mid,0.6,4,-1.1,0.75,5,3.6,1.47,26,0.44,36,2,0,4,1,10.4,3.0,3.5,0,Middle,100.0,Medium
+EMP1170,55,Female,Master,24.2,Finance,Mid,0.8,6,-3.6,0.78,4,3.9,2.11,19,0.59,34,0,0,2,0,8.4,3.3,3.2,0,Upper Middle,100.0,Low
+EMP1171,27,Male,Master,3.9,Customer Support,Lead,0.3,4,0.1,0.65,5,4.1,2.46,21,0.68,0,0,0,3,1,8.2,3.3,3.6,0,Middle,100.0,Medium
+EMP1172,43,Female,MBA,13.2,Finance,Lead,0.7,2,9.6,0.86,3,4.1,3.15,27,0.61,37,1,0,4,2,9.6,3.4,3.5,1,Upper Middle,100.0,Medium
+EMP1173,32,Male,Master,9.9,Operations,Senior,1.7,6,-5.3,0.65,4,4.7,2.28,39,0.56,53,1,0,2,1,9.3,4.7,5.0,1,Low,100.0,High
+EMP1174,37,Female,Master,13.4,Customer Support,Junior,1.2,8,10.0,0.84,5,3.1,1.87,26,0.81,45,2,0,1,2,7.9,3.5,3.2,0,Low,100.0,Low
+EMP1175,54,Male,Bachelor,23.5,HR,Junior,0.9,4,0.2,0.63,7,4.3,3.99,23,0.75,44,2,0,3,1,6.1,3.6,4.6,0,High,100.0,Medium
+EMP1176,30,Female,Bachelor,6.2,Customer Support,Mid,2.7,2,1.7,0.68,5,4.4,3.48,14,0.56,2,0,0,0,3,8.8,3.2,3.7,0,Upper Middle,100.0,Low
+EMP1177,27,Male,Master,4.3,Finance,Junior,4.5,5,-3.9,0.9,1,4.6,2.3,40,0.83,17,0,0,3,2,7.1,3.6,3.8,0,Upper Middle,100.0,High
+EMP1178,37,Male,Bachelor,8.0,Operations,Mid,2.8,5,-2.4,0.66,6,2.9,3.66,33,0.6,26,1,0,0,1,9.6,4.0,4.2,0,Upper Middle,100.0,Low
+EMP1179,50,Male,MBA,17.3,Customer Support,Senior,0.8,9,-1.0,0.65,4,4.1,2.41,34,0.32,17,4,0,3,0,7.3,3.6,2.9,0,High,100.0,Medium
+EMP1180,24,Female,Bachelor,1.3,Sales,Senior,2.7,4,-3.7,0.63,6,5.0,3.08,36,0.82,9,0,0,1,0,7.7,3.7,3.3,0,Low,100.0,Medium
+EMP1181,41,Female,Bachelor,12.8,Operations,Senior,0.3,5,0.5,0.59,9,3.8,4.27,27,0.74,35,1,0,2,0,6.7,4.6,3.0,0,Low,100.0,Low
+EMP1182,57,Male,Bachelor,24.2,Sales,Mid,0.3,5,-0.5,0.72,4,4.2,2.22,29,0.76,44,0,0,2,4,6.8,4.0,3.6,0,Middle,100.0,Medium
+EMP1183,40,Female,Bachelor,9.8,Sales,Senior,0.8,9,10.8,0.51,5,4.4,1.48,40,0.89,6,0,0,2,2,8.1,2.9,3.3,1,Upper Middle,100.0,Medium
+EMP1184,47,Female,Bachelor,22.9,Customer Support,Mid,3.3,4,-4.3,0.67,4,3.2,2.81,29,0.56,45,1,0,5,0,8.0,3.7,4.8,0,Middle,100.0,Medium
+EMP1185,24,Female,Master,2.6,Customer Support,Junior,0.6,3,2.0,0.79,8,5.0,1.23,33,0.6,32,2,0,1,1,7.7,3.4,3.5,0,Middle,100.0,High
+EMP1186,40,Male,Bachelor,14.5,R&D,Senior,0.1,4,2.7,0.69,1,4.2,2.64,35,0.93,54,2,0,2,0,10.5,4.2,2.2,0,Upper Middle,100.0,Medium
+EMP1187,41,Female,Master,13.3,R&D,Junior,0.3,6,-3.9,0.67,5,4.3,2.64,33,0.71,41,2,0,0,2,8.9,3.9,3.7,1,Upper Middle,100.0,High
+EMP1188,53,Male,Bachelor,26.7,Finance,Mid,3.9,6,4.9,0.78,3,2.7,0.5,27,0.64,30,0,0,2,0,8.2,4.7,4.5,0,Low,100.0,High
+EMP1189,28,Male,Bachelor,3.3,Operations,Mid,2.0,7,-0.5,0.93,4,4.5,3.69,28,0.81,30,3,1,1,2,5.2,3.2,5.0,0,Middle,100.0,High
+EMP1190,54,Other,Bachelor,26.2,R&D,Senior,0.6,6,-11.0,0.87,5,4.3,2.76,34,0.6,28,1,0,4,1,9.1,3.6,3.7,0,Low,100.0,Medium
+EMP1191,39,Male,MBA,8.3,Sales,Senior,1.6,6,4.8,0.53,8,5.0,4.54,34,0.59,57,3,0,3,1,11.5,2.9,3.5,1,Middle,100.0,Medium
+EMP1192,22,Female,Bachelor,0.8,R&D,Mid,1.5,7,-4.1,0.83,3,3.7,3.28,37,0.67,38,1,0,2,1,8.0,3.8,3.9,0,Middle,100.0,Medium
+EMP1193,32,Female,Master,5.9,HR,Senior,2.1,1,-3.7,0.55,4,3.2,3.96,32,0.72,22,0,1,1,0,7.3,2.6,4.2,1,Low,100.0,Low
+EMP1194,49,Female,Bachelor,23.5,Finance,Mid,0.5,4,4.9,0.87,10,3.4,4.55,33,0.57,37,1,0,0,0,8.4,4.1,3.1,0,Upper Middle,100.0,Low
+EMP1195,46,Female,Master,21.8,Operations,Mid,4.0,2,-0.2,0.95,5,3.5,2.83,24,0.61,35,2,0,3,2,6.6,3.8,3.7,0,High,100.0,Medium
+EMP1196,44,Male,Bachelor,10.9,Operations,Senior,0.7,7,6.1,0.8,7,3.1,3.0,23,0.68,21,1,0,2,0,8.7,3.9,3.9,0,High,100.0,Low
+EMP1197,52,Male,Master,19.6,IT,Senior,2.4,2,7.6,0.76,1,4.8,0.95,34,0.61,15,1,0,4,3,9.9,4.4,3.9,0,Middle,100.0,High
+EMP1198,51,Female,Master,26.7,Operations,Lead,0.0,8,-1.7,0.71,2,4.8,4.61,23,0.69,47,3,1,2,1,7.5,4.0,3.8,0,Upper Middle,100.0,Medium
+EMP1199,56,Male,Diploma,22.5,Finance,Junior,0.9,4,5.5,0.8,1,3.8,2.81,28,0.89,24,0,0,4,2,7.5,2.8,3.2,0,Middle,100.0,Low
+EMP1200,28,Male,Bachelor,5.8,HR,Senior,0.9,4,-2.3,0.95,1,3.6,1.69,39,0.62,23,1,0,4,1,8.1,3.4,4.1,1,Upper Middle,100.0,High
+EMP1201,37,Male,Bachelor,11.1,Operations,Mid,1.6,4,12.7,0.71,6,2.6,3.96,38,0.81,37,1,0,2,1,7.6,3.7,3.9,1,Upper Middle,100.0,Low
+EMP1202,47,Male,Bachelor,15.3,IT,Lead,0.2,4,-2.0,0.48,3,4.4,0.5,30,0.51,20,1,0,1,0,6.5,3.5,3.9,0,High,100.0,High
+EMP1203,23,Male,MBA,1.1,Finance,Junior,3.1,5,6.6,0.72,5,5.0,2.44,26,0.78,32,1,0,2,0,7.8,3.6,3.1,0,Low,100.0,Medium
+EMP1204,22,Male,Master,0.5,Sales,Senior,0.5,6,5.7,0.75,7,3.5,4.18,27,0.65,22,1,1,0,0,7.6,5.0,4.3,1,Upper Middle,100.0,Medium
+EMP1205,33,Female,Master,9.4,Marketing,Mid,2.3,5,3.1,0.97,7,3.8,2.43,35,0.67,0,1,1,1,2,9.7,3.9,3.2,0,Upper Middle,100.0,Medium
+EMP1206,26,Female,Bachelor,3.0,Marketing,Junior,3.3,3,-1.9,0.79,3,4.2,2.07,28,0.64,34,2,1,4,0,9.5,4.1,5.0,0,Middle,100.0,High
+EMP1207,53,Female,Bachelor,21.0,Sales,Mid,1.7,4,0.7,0.84,2,5.0,2.46,24,0.8,32,3,0,0,0,9.7,2.2,3.1,0,Middle,100.0,Medium
+EMP1208,30,Male,Bachelor,5.8,R&D,Mid,2.7,5,-9.3,0.94,5,4.0,0.5,38,0.53,34,4,0,0,0,9.1,4.4,4.4,0,Low,100.0,High
+EMP1209,56,Male,Diploma,24.1,Operations,Mid,2.2,3,2.6,0.72,7,4.0,3.93,29,0.94,0,3,0,2,0,8.4,5.0,2.6,0,Upper Middle,100.0,Medium
+EMP1210,40,Male,Master,15.8,Customer Support,Lead,0.9,4,3.2,0.71,5,4.0,2.84,23,0.35,6,0,0,0,0,7.2,4.9,2.3,0,Upper Middle,100.0,Low
+EMP1211,37,Female,Diploma,14.2,Marketing,Mid,3.3,1,2.2,0.71,5,2.9,2.65,32,0.57,47,1,0,0,2,9.7,3.4,3.5,0,Middle,100.0,Low
+EMP1212,24,Female,Bachelor,1.8,R&D,Senior,0.7,9,-13.4,0.59,5,2.9,2.65,36,0.71,29,0,0,3,1,8.6,5.0,2.3,0,Middle,100.0,Low
+EMP1213,41,Male,Master,16.3,Marketing,Mid,1.7,5,-4.8,0.92,5,3.3,3.02,20,0.41,0,2,1,0,0,6.8,3.8,4.4,0,Middle,100.0,Medium
+EMP1214,45,Other,Master,18.8,Sales,Junior,2.7,4,-2.2,0.62,5,4.6,3.85,26,0.78,29,0,0,3,1,7.2,4.0,3.9,0,Upper Middle,100.0,Medium
+EMP1215,54,Male,Bachelor,22.7,Operations,Junior,1.0,9,3.0,0.64,1,3.7,2.93,26,0.57,3,1,0,1,0,6.8,3.6,4.9,0,Low,100.0,Medium
+EMP1216,45,Female,MBA,21.1,Operations,Mid,0.7,6,2.9,0.84,6,3.5,1.23,32,0.99,19,1,0,1,0,5.9,3.6,3.8,0,Middle,100.0,Medium
+EMP1217,32,Female,Diploma,5.5,R&D,Mid,1.2,4,0.6,0.42,4,3.5,3.75,33,0.7,32,3,0,6,2,8.6,2.0,4.1,0,Upper Middle,100.0,Low
+EMP1218,29,Female,MBA,3.6,Sales,Junior,3.4,6,4.7,0.73,4,3.8,3.65,24,0.6,32,2,0,3,1,6.8,4.4,3.7,1,Middle,100.0,Medium
+EMP1219,57,Female,Master,29.8,R&D,Mid,5.3,2,-3.6,0.78,6,5.0,3.27,16,0.71,44,1,0,1,2,7.4,3.6,3.3,0,Middle,100.0,Medium
+EMP1220,41,Female,Bachelor,12.4,Operations,Mid,1.6,5,4.6,0.85,2,3.8,4.4,36,0.67,35,1,0,1,4,8.2,3.6,3.6,0,Low,100.0,Low
+EMP1221,56,Male,Bachelor,28.8,Customer Support,Junior,2.2,4,3.9,0.93,5,3.3,3.04,19,0.86,36,2,0,0,0,8.0,4.0,3.1,0,Middle,100.0,Low
+EMP1222,46,Female,Diploma,21.2,Operations,Mid,4.7,2,3.4,0.26,4,3.9,4.44,30,0.82,22,0,0,2,0,7.4,3.5,4.2,0,Middle,100.0,Low
+EMP1223,56,Male,Bachelor,15.1,Finance,Junior,0.2,4,0.6,0.6,6,5.0,4.83,27,0.75,14,1,1,2,0,9.9,4.0,3.7,0,Low,100.0,Medium
+EMP1224,46,Female,Master,21.0,Customer Support,Lead,0.5,5,10.7,0.82,0,3.5,3.76,29,0.8,29,5,0,2,0,6.5,4.8,3.8,1,Middle,100.0,Medium
+EMP1225,50,Female,Master,18.1,R&D,Senior,2.5,2,4.0,0.67,9,3.1,2.03,41,0.44,44,1,0,2,0,6.6,4.1,5.0,0,Middle,100.0,High
+EMP1226,39,Female,Master,11.8,Finance,Senior,3.5,7,-3.3,0.71,6,3.5,2.83,52,0.36,41,1,0,2,0,8.7,3.7,3.6,0,Middle,100.0,Medium
+EMP1227,39,Female,Diploma,12.8,Sales,Junior,3.9,3,2.7,0.75,11,4.0,4.61,15,0.64,25,1,0,0,2,7.5,3.7,4.1,0,Middle,100.0,Medium
+EMP1228,23,Female,Bachelor,1.7,HR,Senior,1.1,5,5.3,0.67,4,4.4,1.05,36,0.88,27,1,0,3,0,7.5,4.0,3.9,0,Middle,100.0,High
+EMP1229,56,Female,Bachelor,14.3,Marketing,Senior,0.2,5,-1.4,0.36,4,4.6,2.49,27,0.83,14,1,0,3,0,7.0,3.1,4.7,0,Middle,100.0,Medium
+EMP1230,37,Female,Bachelor,10.2,Finance,Senior,1.2,7,6.9,0.86,7,3.2,2.55,36,0.71,46,3,0,5,3,8.6,4.0,4.1,1,Low,100.0,Medium
+EMP1231,57,Male,Bachelor,26.8,Marketing,Junior,0.5,4,3.4,0.55,6,3.2,1.88,36,0.66,54,0,0,3,1,8.4,4.3,3.7,0,Middle,100.0,Medium
+EMP1232,54,Male,Bachelor,25.1,IT,Senior,0.7,4,-10.2,0.47,1,3.7,4.13,39,0.67,35,2,0,1,2,8.3,3.9,5.0,0,Upper Middle,100.0,High
+EMP1233,25,Male,Bachelor,3.0,Sales,Senior,3.0,3,3.0,0.88,11,4.4,3.49,30,0.5,2,0,1,1,1,7.6,3.5,3.3,0,Middle,100.0,Medium
+EMP1234,54,Male,MBA,15.4,HR,Mid,0.2,8,-0.5,0.75,7,3.0,2.08,21,0.57,39,1,0,0,1,7.4,3.6,3.8,0,Middle,100.0,Medium
+EMP1235,35,Female,Diploma,7.7,IT,Senior,3.5,3,4.2,0.93,4,3.5,3.79,35,0.75,54,2,0,2,2,8.0,4.3,4.5,1,Middle,100.0,High
+EMP1236,42,Male,Bachelor,12.2,IT,Mid,1.1,5,6.2,0.91,5,3.5,2.79,29,0.56,10,0,0,2,4,9.3,2.9,3.3,0,Low,100.0,Low
+EMP1237,41,Other,Bachelor,16.0,Operations,Mid,1.8,6,2.5,0.66,7,4.6,1.84,26,0.55,42,3,0,2,1,9.9,3.1,4.4,1,Middle,100.0,High
+EMP1238,29,Male,Diploma,4.3,IT,Junior,0.2,3,9.8,0.87,5,4.3,2.07,24,0.56,25,1,0,1,0,9.4,2.5,3.6,0,Middle,100.0,Low
+EMP1239,28,Male,Bachelor,3.5,Sales,Senior,0.8,6,0.6,0.86,2,4.5,3.57,36,0.69,48,2,0,3,0,8.8,3.8,4.6,0,Middle,100.0,High
+EMP1240,24,Female,Bachelor,2.6,Finance,Junior,0.2,6,4.6,0.4,5,4.8,4.22,41,0.76,9,1,0,3,0,9.3,4.5,4.6,1,Middle,100.0,High
+EMP1241,38,Female,Bachelor,6.9,Sales,Mid,6.5,4,5.5,0.66,6,3.7,2.37,18,0.77,21,1,0,1,0,6.9,4.9,3.8,0,Low,100.0,Medium
+EMP1242,54,Female,Master,29.7,Finance,Mid,3.3,5,1.0,0.93,7,3.1,3.71,33,0.47,3,0,1,4,0,7.4,5.0,3.2,0,Low,100.0,Medium
+EMP1243,33,Female,Bachelor,8.9,IT,Mid,1.2,5,5.4,0.88,2,3.1,5.06,25,0.62,33,2,0,3,0,8.8,3.2,3.6,1,Middle,100.0,Low
+EMP1244,43,Female,Diploma,17.9,IT,Junior,0.5,3,-1.5,0.9,7,2.6,1.36,16,0.74,37,1,0,4,1,8.1,4.0,3.9,0,Middle,100.0,Low
+EMP1245,43,Male,Bachelor,12.0,Customer Support,Senior,5.4,4,-0.6,0.74,5,3.6,3.46,29,0.73,34,0,0,3,1,8.6,3.5,4.5,0,Upper Middle,100.0,Medium
+EMP1246,51,Other,Master,12.2,HR,Senior,0.8,4,-5.1,0.84,5,3.6,4.08,21,0.87,20,0,0,2,2,9.3,5.0,4.1,1,Low,100.0,Medium
+EMP1247,29,Other,Bachelor,6.2,Finance,Junior,0.4,4,2.7,0.87,6,4.5,2.88,15,0.8,21,0,0,1,2,9.1,4.8,4.3,0,High,100.0,High
+EMP1248,48,Female,Bachelor,22.1,IT,Junior,1.7,7,3.1,0.77,3,3.9,4.61,22,0.58,23,1,0,4,0,7.0,3.9,4.1,0,High,100.0,Medium
+EMP1249,48,Male,Master,20.8,Operations,Junior,5.8,2,7.4,0.74,3,3.6,5.86,20,0.74,42,0,0,5,2,8.2,3.3,4.5,0,Middle,100.0,Low
+EMP1250,55,Female,Master,16.0,Customer Support,Senior,0.0,3,5.5,0.76,8,3.8,3.45,23,0.77,5,1,0,5,5,7.2,1.0,3.8,1,Upper Middle,100.0,Low
+EMP1251,42,Male,Master,16.3,Marketing,Mid,0.5,4,0.1,0.92,3,3.2,2.7,17,0.54,23,1,1,2,2,7.3,2.7,4.0,0,High,100.0,Low
+EMP1252,51,Male,Master,23.5,Customer Support,Mid,5.6,2,-4.4,0.94,4,4.6,4.27,25,0.39,4,0,1,1,0,6.3,2.3,3.9,0,Middle,100.0,Medium
+EMP1253,54,Male,MBA,24.1,HR,Junior,0.4,7,3.7,0.67,5,3.3,4.09,22,0.76,21,1,0,2,0,8.3,2.6,3.6,1,Middle,100.0,Low
+EMP1254,49,Female,MBA,21.9,Sales,Senior,0.2,5,7.1,0.74,3,3.1,0.5,31,0.88,28,0,0,2,0,6.2,5.0,4.6,1,Low,100.0,High
+EMP1255,54,Female,Master,27.2,HR,Senior,1.7,4,5.3,0.74,5,4.5,3.0,33,0.5,62,1,0,3,0,8.6,2.8,4.6,0,Middle,100.0,Medium
+EMP1256,26,Female,Bachelor,3.5,Marketing,Senior,4.0,10,6.9,0.83,7,4.3,2.49,30,0.86,17,1,0,2,2,9.7,3.0,4.7,0,Low,100.0,High
+EMP1257,40,Female,Bachelor,8.4,Customer Support,Mid,1.3,6,0.4,0.69,7,2.7,3.52,26,0.74,44,1,0,1,2,8.8,3.1,3.4,0,High,100.0,Low
+EMP1258,25,Male,Bachelor,2.6,Finance,Junior,10.4,7,-0.8,0.59,4,4.5,2.75,26,0.42,1,2,1,3,0,8.3,5.0,4.1,0,Middle,100.0,High
+EMP1259,56,Male,Master,15.4,Sales,Junior,2.3,6,-2.2,0.77,4,3.4,2.89,21,0.63,29,3,0,1,0,9.9,3.8,4.7,0,Upper Middle,100.0,Medium
+EMP1260,38,Male,Bachelor,10.3,Sales,Junior,0.2,4,1.2,0.86,4,3.6,1.88,21,0.45,29,1,0,1,1,8.6,4.6,5.0,0,Middle,100.0,High
+EMP1261,49,Other,Bachelor,16.9,Finance,Junior,9.9,5,1.1,0.54,3,4.0,3.95,34,0.74,40,2,0,0,0,7.3,3.9,2.8,0,Upper Middle,100.0,Low
+EMP1262,51,Male,MBA,13.0,R&D,Junior,1.0,6,2.5,0.46,7,4.3,5.15,14,0.36,19,2,0,1,0,8.3,2.2,3.9,0,Middle,100.0,Low
+EMP1263,50,Female,MBA,16.7,R&D,Junior,0.7,8,0.9,0.78,5,4.2,1.9,27,0.49,15,3,0,2,2,10.4,5.0,3.8,1,Middle,100.0,High
+EMP1264,27,Female,MBA,2.7,HR,Mid,1.6,2,0.8,0.89,3,3.9,1.18,25,0.81,0,0,0,2,1,7.0,4.1,5.0,0,Upper Middle,100.0,High
+EMP1265,56,Male,Bachelor,28.1,IT,Lead,0.7,7,-2.4,0.85,3,3.6,3.03,33,0.74,33,0,0,2,1,6.7,3.7,2.4,0,Middle,100.0,Low
+EMP1266,45,Female,Master,21.0,R&D,Mid,0.2,4,6.2,0.65,1,4.2,2.96,17,0.46,18,0,0,4,0,8.9,5.0,3.2,1,Middle,100.0,Low
+EMP1267,50,Female,Bachelor,12.6,HR,Senior,0.0,6,1.9,0.83,3,3.8,4.52,28,0.5,44,2,0,3,2,8.0,3.5,4.9,0,High,100.0,Medium
+EMP1268,52,Female,Bachelor,27.2,R&D,Senior,1.2,4,0.6,0.47,5,5.0,1.4,31,0.75,36,0,0,2,0,7.6,3.7,3.6,0,Middle,100.0,Medium
+EMP1269,56,Other,Bachelor,23.1,Marketing,Junior,3.6,6,-2.2,0.86,4,4.3,2.3,13,0.79,47,0,0,1,0,6.8,3.5,3.0,1,Middle,100.0,Medium
+EMP1270,54,Male,Bachelor,18.1,Operations,Senior,1.7,5,-5.2,0.49,5,3.3,0.5,19,0.63,14,1,0,0,1,6.1,4.7,5.0,0,Middle,100.0,High
+EMP1271,42,Male,Bachelor,9.2,IT,Junior,14.3,7,8.0,0.37,6,3.6,4.79,27,0.71,31,3,0,2,2,6.6,4.5,2.9,0,Middle,100.0,Low
+EMP1272,53,Female,MBA,20.8,HR,Senior,0.7,5,4.3,0.44,4,3.9,3.33,32,0.82,31,1,0,1,1,10.0,4.0,4.6,0,Middle,100.0,Medium
+EMP1273,44,Other,Bachelor,18.3,Operations,Mid,0.7,7,-6.6,0.91,8,4.8,2.4,29,0.63,20,1,0,2,2,8.2,3.0,2.8,0,Middle,100.0,Medium
+EMP1274,54,Male,Master,24.9,Operations,Lead,0.3,6,5.3,0.94,5,4.9,1.28,32,0.8,48,1,0,1,0,6.0,3.5,2.9,0,Middle,100.0,High
+EMP1275,24,Female,Master,1.3,Customer Support,Junior,0.4,3,6.1,0.91,4,3.6,1.4,19,0.55,41,1,0,2,1,9.5,3.0,4.0,0,Low,100.0,Medium
+EMP1276,39,Female,Bachelor,7.9,R&D,Junior,0.7,2,2.1,0.93,3,3.2,3.54,15,0.86,60,0,0,1,1,9.6,4.7,3.3,1,Middle,100.0,Medium
+EMP1277,46,Female,Bachelor,15.0,Customer Support,Lead,3.1,2,9.5,0.38,4,3.2,1.56,29,0.45,39,3,1,2,1,9.6,2.5,4.1,0,Upper Middle,100.0,Low
+EMP1278,52,Male,Bachelor,17.0,Finance,Junior,4.7,4,2.6,0.88,5,4.1,3.14,18,0.63,58,0,0,3,1,7.7,5.0,5.0,1,Middle,100.0,High
+EMP1279,24,Female,Master,1.5,Marketing,Senior,7.4,6,-5.6,0.72,10,5.0,5.66,21,0.59,58,0,0,1,1,7.9,4.8,3.8,1,Low,100.0,High
+EMP1280,45,Other,Bachelor,13.0,Marketing,Senior,0.5,4,3.3,0.68,9,4.3,2.55,35,0.75,20,0,1,3,0,8.4,3.1,5.0,0,Middle,100.0,High
+EMP1281,53,Male,Bachelor,25.7,Marketing,Senior,4.3,6,2.7,0.72,3,2.8,1.75,30,0.8,4,3,0,4,1,9.7,3.5,4.1,0,High,100.0,Medium
+EMP1282,43,Male,Bachelor,19.0,IT,Lead,0.8,5,-1.5,0.88,5,3.4,3.5,23,0.59,55,2,0,2,0,7.6,3.2,4.6,0,Upper Middle,100.0,Medium
+EMP1283,44,Other,Master,13.9,Sales,Lead,0.2,4,4.4,0.6,6,3.5,1.41,22,0.7,39,2,0,0,1,7.4,4.1,2.3,0,Middle,100.0,Low
+EMP1284,23,Male,MBA,1.7,IT,Junior,4.1,7,-6.8,0.97,5,3.3,5.24,33,0.73,36,0,0,3,0,9.0,4.9,4.3,0,Low,100.0,High
+EMP1285,48,Female,Bachelor,15.1,HR,Senior,2.0,6,6.5,0.62,5,3.6,4.82,30,0.79,21,0,0,0,2,9.5,4.7,4.2,0,Middle,100.0,Medium
+EMP1286,23,Female,Master,1.3,Operations,Senior,0.4,7,-2.9,0.84,7,4.2,2.79,18,0.7,34,1,0,4,1,8.1,3.5,3.6,1,Low,100.0,Medium
+EMP1287,47,Male,Master,13.3,Operations,Senior,1.1,3,-3.4,0.68,3,4.4,1.83,12,0.63,44,1,0,1,2,8.9,4.8,5.0,0,Middle,100.0,High
+EMP1288,38,Female,Diploma,12.2,Customer Support,Junior,0.7,6,0.9,0.95,9,4.7,2.45,43,0.81,39,2,1,0,1,8.3,4.7,3.6,0,Upper Middle,100.0,High
+EMP1289,54,Male,MBA,29.4,Sales,Senior,2.7,7,3.7,0.78,3,4.3,2.62,18,0.75,18,2,0,1,1,7.9,3.6,2.8,0,Middle,100.0,Low
+EMP1290,30,Female,Master,6.3,HR,Lead,1.2,4,2.3,0.53,4,2.5,3.5,32,0.77,53,1,0,1,2,7.3,3.8,4.4,0,Low,100.0,Low
+EMP1291,50,Male,Master,16.8,Sales,Lead,9.1,6,-2.2,0.75,6,3.2,4.35,40,0.67,30,0,0,1,0,6.9,5.0,2.9,0,Middle,100.0,Low
+EMP1292,47,Female,MBA,18.8,Operations,Mid,0.1,6,-1.0,0.65,9,3.8,1.65,29,0.4,39,0,0,1,1,7.5,4.6,4.0,0,Upper Middle,100.0,Medium
+EMP1293,56,Male,Bachelor,16.2,R&D,Junior,0.9,7,-4.2,0.74,4,4.0,4.31,23,0.75,41,0,1,4,0,7.1,4.8,4.8,1,Middle,100.0,High
+EMP1294,46,Male,Bachelor,21.1,IT,Mid,1.3,4,0.4,0.8,4,4.5,3.8,17,0.86,62,2,0,1,0,8.5,5.0,4.2,1,Upper Middle,100.0,High
+EMP1295,45,Other,Bachelor,15.6,Marketing,Senior,1.4,7,6.9,0.66,6,3.9,2.34,16,0.73,35,0,0,2,1,9.5,4.2,3.7,0,Low,100.0,Medium
+EMP1296,34,Male,MBA,8.1,Operations,Senior,0.8,12,1.5,0.37,4,3.9,1.59,31,0.71,27,3,0,2,0,8.4,4.1,3.7,1,Upper Middle,100.0,Medium
+EMP1297,28,Female,MBA,4.9,Finance,Mid,2.6,6,5.8,0.71,0,4.1,3.15,40,0.87,59,5,0,4,2,7.2,4.9,4.8,0,Middle,100.0,High
+EMP1298,57,Male,Bachelor,25.6,Marketing,Junior,4.2,7,8.8,0.62,4,3.7,1.62,25,0.9,46,2,0,2,3,9.1,5.0,3.0,0,Middle,100.0,Medium
+EMP1299,41,Female,Master,8.7,Operations,Mid,5.6,6,-1.4,0.43,1,4.0,4.33,24,0.36,33,0,0,2,2,8.5,3.3,4.4,0,Upper Middle,100.0,Medium
+EMP1300,22,Male,Bachelor,0.7,IT,Mid,3.3,6,0.6,0.73,3,4.7,1.54,34,0.75,32,3,1,2,1,8.7,3.6,5.0,1,Middle,100.0,High
+EMP1301,29,Other,Bachelor,4.2,Sales,Lead,3.8,3,12.4,0.92,3,3.8,3.71,23,0.47,0,1,0,1,1,7.6,3.0,4.3,0,Middle,100.0,Low
+EMP1302,37,Female,Diploma,12.1,R&D,Senior,1.6,11,8.7,0.76,5,3.9,2.9,30,0.83,27,2,0,1,0,9.4,4.1,3.7,0,Middle,100.0,Medium
+EMP1303,35,Male,Bachelor,11.4,R&D,Mid,3.5,3,-6.9,0.71,8,3.9,2.27,28,0.42,6,0,0,0,0,9.4,4.5,3.8,0,Middle,100.0,Medium
+EMP1304,33,Male,Bachelor,9.6,Marketing,Mid,0.7,3,3.4,0.81,3,4.8,2.87,25,0.7,0,0,0,0,2,8.0,3.0,3.6,1,High,100.0,Medium
+EMP1305,44,Male,Master,15.6,IT,Junior,1.0,3,1.5,0.79,3,3.1,4.4,28,0.79,18,0,1,2,0,9.0,4.7,3.4,0,Middle,100.0,Medium
+EMP1306,36,Female,Master,9.9,R&D,Lead,0.8,4,5.6,0.73,3,5.0,1.45,42,0.54,6,1,1,2,3,9.4,3.4,4.0,0,Low,100.0,High
+EMP1307,49,Male,Bachelor,13.2,R&D,Mid,1.3,4,-2.2,0.73,3,3.1,2.46,33,0.72,22,1,0,2,2,7.7,3.4,4.4,1,Upper Middle,100.0,Medium
+EMP1308,55,Female,Master,26.8,HR,Mid,0.7,4,-2.7,0.51,7,3.4,2.02,37,0.47,33,1,0,3,0,8.1,4.7,5.0,0,Low,100.0,High
+EMP1309,23,Male,Master,1.1,Finance,Mid,6.5,4,-1.9,0.85,5,4.4,2.95,21,0.7,36,0,0,1,0,8.3,3.3,2.5,0,Middle,100.0,Low
+EMP1310,53,Male,Bachelor,20.7,Marketing,Senior,0.8,8,-1.4,0.79,7,4.6,2.11,37,0.57,26,3,0,0,0,7.0,2.7,2.2,0,Middle,100.0,Low
+EMP1311,44,Female,Bachelor,12.5,Sales,Senior,0.2,6,5.6,0.36,6,2.9,0.7,33,0.8,7,2,0,0,1,8.7,4.4,5.0,0,High,100.0,Medium
+EMP1312,43,Female,Master,10.3,R&D,Senior,1.5,7,-4.4,0.91,9,3.1,1.63,16,0.62,26,1,0,2,2,9.3,3.7,3.9,0,Middle,100.0,Medium
+EMP1313,46,Male,Bachelor,17.9,HR,Junior,0.1,2,-1.6,0.91,4,4.1,5.13,32,0.61,11,3,0,1,1,8.0,4.8,4.0,0,Upper Middle,100.0,High
+EMP1314,43,Male,Diploma,9.4,IT,Mid,0.2,5,-7.4,0.74,3,5.0,3.32,24,0.66,50,1,0,1,2,8.6,4.5,4.3,1,Middle,100.0,High
+EMP1315,43,Male,MBA,17.0,R&D,Junior,0.5,4,6.5,0.9,11,4.8,3.28,16,0.85,26,0,0,1,1,9.7,2.4,3.8,0,Low,100.0,Medium
+EMP1316,27,Female,Diploma,3.4,Customer Support,Senior,1.2,8,7.9,0.63,5,3.7,2.63,29,0.58,10,2,0,1,2,7.8,4.9,5.0,0,Middle,100.0,High
+EMP1317,36,Female,Bachelor,6.0,Finance,Junior,1.1,5,-0.1,0.4,6,2.2,2.93,32,0.69,11,1,0,2,0,8.6,5.0,4.2,0,Middle,100.0,Low
+EMP1318,54,Female,Diploma,21.6,Sales,Mid,3.2,4,0.0,0.92,8,4.0,2.44,29,0.48,28,4,1,2,2,7.6,4.6,3.6,0,High,100.0,Medium
+EMP1319,29,Female,Bachelor,3.4,IT,Senior,2.7,8,3.8,0.89,3,4.2,3.69,27,0.31,29,1,0,3,1,7.5,4.7,3.6,1,Upper Middle,100.0,Medium
+EMP1320,26,Female,Bachelor,2.7,IT,Lead,1.1,2,8.9,0.57,4,3.6,3.13,25,0.74,25,1,0,2,0,8.6,3.6,3.8,0,Upper Middle,100.0,Low
+EMP1321,25,Female,Bachelor,3.0,Marketing,Mid,0.8,5,3.5,0.69,8,3.3,1.48,48,0.72,44,1,0,3,1,8.5,3.4,3.4,0,Middle,100.0,Medium
+EMP1322,27,Female,Bachelor,2.6,R&D,Mid,0.8,4,-2.0,0.84,2,4.0,3.33,19,0.8,13,0,0,4,3,8.8,4.0,5.0,0,Middle,100.0,High
+EMP1323,53,Male,Master,26.2,Marketing,Junior,3.0,6,-6.6,0.69,9,3.2,0.5,35,0.63,44,0,0,2,0,8.3,4.5,4.0,0,Middle,100.0,Medium
+EMP1324,51,Male,Bachelor,12.1,Sales,Senior,0.1,3,-4.1,0.74,6,5.0,3.54,28,0.58,26,0,0,1,2,8.7,4.5,3.1,0,Middle,100.0,Medium
+EMP1325,56,Male,Bachelor,18.3,Customer Support,Senior,0.0,5,1.9,0.82,9,5.0,1.17,21,0.79,42,4,0,1,1,10.0,3.4,4.2,0,Upper Middle,100.0,High
+EMP1326,37,Male,Master,12.3,R&D,Junior,3.2,5,-1.8,0.85,1,4.4,2.88,28,0.67,18,2,0,3,2,9.4,3.4,4.9,0,Upper Middle,100.0,High
+EMP1327,34,Female,Bachelor,7.3,Operations,Mid,1.3,5,2.5,0.83,5,4.0,1.45,17,0.74,40,1,1,1,0,8.6,2.6,4.6,0,Upper Middle,100.0,Medium
+EMP1328,51,Other,Master,13.5,R&D,Senior,0.3,7,-1.3,0.94,5,3.4,3.0,23,0.63,15,4,1,1,0,8.8,4.3,3.4,0,Low,100.0,Medium
+EMP1329,40,Male,Bachelor,11.0,Customer Support,Senior,0.5,9,-3.8,0.87,5,3.9,3.75,28,0.59,54,2,0,2,0,7.9,3.5,3.1,1,Upper Middle,100.0,Medium
+EMP1330,38,Male,MBA,9.1,Operations,Junior,5.4,6,-4.4,0.84,6,5.0,4.95,16,0.61,27,1,0,1,2,8.0,3.6,4.9,1,Middle,100.0,High
+EMP1331,40,Female,MBA,15.6,IT,Mid,3.9,4,9.3,0.75,4,4.5,1.0,32,0.81,21,1,0,1,1,8.7,5.0,2.8,0,Middle,100.0,High
+EMP1332,49,Other,Bachelor,15.6,Marketing,Junior,2.5,5,5.9,0.94,10,4.0,4.27,20,0.64,9,3,0,1,2,8.3,4.3,4.2,0,Middle,100.0,Medium
+EMP1333,47,Male,Bachelor,20.7,Finance,Junior,1.3,5,10.2,0.8,3,4.5,3.17,16,0.93,31,2,0,3,0,9.1,4.1,3.5,0,Upper Middle,100.0,Medium
+EMP1334,47,Female,Bachelor,22.0,R&D,Lead,1.5,5,4.2,0.84,4,4.3,2.41,19,0.73,26,0,0,0,2,9.6,4.5,4.8,0,Middle,100.0,High
+EMP1335,44,Male,MBA,14.2,Finance,Senior,7.4,8,-0.6,0.69,4,4.2,3.99,45,0.73,7,2,1,0,1,8.1,4.9,3.2,1,Low,100.0,High
+EMP1336,30,Male,Bachelor,7.7,R&D,Senior,6.7,6,8.1,0.8,3,4.6,2.69,12,0.3,16,2,0,3,2,6.0,2.5,3.3,0,Middle,100.0,Low
+EMP1337,33,Other,Bachelor,7.1,IT,Junior,0.5,6,1.3,0.86,6,4.3,3.93,31,0.9,0,1,0,2,0,10.4,3.3,4.3,0,High,100.0,Medium
+EMP1338,22,Other,Bachelor,0.9,Marketing,Senior,3.3,7,2.6,0.83,4,4.5,1.71,22,0.39,10,0,0,4,1,7.5,3.6,4.5,0,Upper Middle,100.0,High
+EMP1339,22,Male,Bachelor,0.4,Sales,Mid,0.4,3,1.3,0.42,3,4.0,2.18,25,0.39,26,2,0,2,1,8.4,3.0,4.9,0,Middle,100.0,Medium
+EMP1340,55,Other,Bachelor,25.3,Sales,Mid,0.5,8,-13.2,0.76,3,3.7,4.23,33,0.52,34,1,0,4,2,9.0,3.6,4.2,0,Upper Middle,100.0,Medium
+EMP1341,53,Female,MBA,20.7,Sales,Mid,2.3,4,9.5,0.75,3,3.5,4.93,32,0.56,23,0,0,1,0,9.7,2.6,4.1,1,Middle,100.0,Low
+EMP1342,46,Female,Bachelor,14.8,R&D,Junior,1.0,6,4.0,0.58,4,3.4,2.95,23,0.76,36,0,0,3,0,10.2,4.5,4.6,0,Middle,100.0,Medium
+EMP1343,22,Female,Bachelor,0.7,R&D,Senior,5.4,3,3.1,0.8,4,2.8,0.5,17,0.56,13,0,1,2,0,7.8,3.4,2.9,1,Middle,100.0,Low
+EMP1344,37,Female,MBA,12.0,Finance,Mid,0.2,5,1.2,0.93,6,3.3,2.74,33,0.68,35,2,1,4,1,9.5,4.0,3.3,1,Middle,100.0,Medium
+EMP1345,26,Female,MBA,2.0,Marketing,Junior,1.4,7,2.3,0.59,6,3.2,3.04,32,0.72,27,1,0,2,1,8.4,3.8,3.0,0,Low,100.0,Low
+EMP1346,43,Female,Bachelor,10.6,Customer Support,Junior,5.0,7,-1.5,0.91,5,3.5,2.7,26,0.96,25,1,0,1,0,11.2,4.2,2.0,0,Upper Middle,100.0,Low
+EMP1347,50,Male,Bachelor,21.9,R&D,Junior,4.7,1,4.6,0.82,5,5.0,3.44,32,0.79,28,1,0,5,2,9.4,1.8,4.5,0,Upper Middle,100.0,Medium
+EMP1348,24,Male,Bachelor,2.2,Marketing,Junior,0.3,1,-5.0,0.91,8,3.8,2.38,24,0.54,18,1,1,3,1,8.0,4.2,4.9,1,Middle,100.0,High
+EMP1349,33,Male,Diploma,10.6,Finance,Mid,0.9,3,2.4,0.51,7,4.1,4.09,21,0.62,3,0,0,2,0,7.3,3.6,4.3,0,Low,100.0,Medium
+EMP1350,47,Female,Bachelor,20.3,R&D,Senior,1.9,5,4.3,0.73,4,4.1,1.48,28,0.77,11,1,0,1,0,5.3,4.1,4.2,0,Middle,100.0,Medium
+EMP1351,37,Male,Diploma,14.0,Sales,Junior,0.3,4,0.5,0.76,4,5.0,4.61,32,0.8,5,2,0,2,1,8.9,2.9,4.0,0,Low,100.0,Medium
+EMP1352,43,Female,Master,16.5,Sales,Junior,6.9,5,3.4,0.93,2,3.5,5.02,30,0.67,24,1,1,2,1,9.3,4.1,3.9,0,Low,100.0,Medium
+EMP1353,50,Other,Master,15.9,IT,Mid,4.9,4,-3.5,0.9,4,3.7,1.81,32,0.79,39,3,0,4,1,9.0,4.8,5.0,0,Upper Middle,100.0,High
+EMP1354,35,Male,Bachelor,6.3,Operations,Senior,0.4,9,-3.3,0.67,4,3.8,1.81,22,0.68,52,1,0,3,0,5.6,4.0,5.0,0,Middle,100.0,High
+EMP1355,49,Female,Bachelor,22.1,HR,Mid,0.3,7,2.7,0.72,3,4.7,3.53,41,0.96,21,1,0,0,1,6.8,3.2,3.5,0,Low,100.0,Medium
+EMP1356,26,Male,Bachelor,3.6,Customer Support,Mid,0.2,4,4.9,0.82,3,4.8,1.46,25,0.76,25,1,1,0,1,8.7,3.3,4.7,0,Middle,100.0,High
+EMP1357,51,Female,Bachelor,12.7,Operations,Mid,4.8,1,-7.9,0.8,2,4.2,2.36,27,0.54,58,1,0,0,2,10.2,4.3,4.8,0,High,100.0,High
+EMP1358,26,Male,Master,2.9,R&D,Junior,0.4,3,4.1,0.68,5,4.8,4.43,17,0.66,22,2,0,1,0,8.1,4.3,4.4,1,Middle,100.0,Medium
+EMP1359,33,Female,Diploma,10.5,Marketing,Junior,1.1,4,-1.2,0.71,5,4.0,3.96,26,0.78,18,4,0,0,1,9.4,4.1,4.2,0,Middle,100.0,Medium
+EMP1360,37,Female,Master,10.4,R&D,Senior,1.2,7,0.5,0.82,7,3.8,5.57,32,0.54,26,1,0,4,2,7.1,3.8,4.1,0,Middle,100.0,Medium
+EMP1361,47,Other,Master,16.0,Marketing,Mid,1.8,4,-5.2,0.75,7,4.7,3.22,34,0.83,21,0,1,5,0,8.4,4.0,2.9,1,Low,100.0,Medium
+EMP1362,47,Female,Bachelor,16.4,Marketing,Mid,0.1,5,-2.8,0.68,0,4.2,2.21,40,0.86,17,0,1,1,1,7.9,3.7,2.8,1,High,100.0,Medium
+EMP1363,42,Female,Bachelor,10.6,Operations,Senior,0.5,10,6.3,0.69,7,3.4,3.07,32,0.94,5,0,0,4,0,9.5,3.5,4.4,0,Low,100.0,Medium
+EMP1364,57,Female,Bachelor,21.0,HR,Senior,5.4,8,1.7,0.6,5,4.6,2.8,30,0.45,53,1,0,0,1,7.6,4.4,3.1,0,Upper Middle,100.0,Medium
+EMP1365,54,Female,Master,19.3,IT,Junior,4.8,4,-0.4,0.68,2,3.8,2.82,24,0.82,37,1,0,2,1,10.0,4.0,2.9,0,Low,100.0,Low
+EMP1366,51,Female,Diploma,12.8,Operations,Mid,3.0,3,0.9,0.63,8,3.7,2.97,23,0.52,54,1,1,1,2,7.9,4.8,2.4,1,Middle,100.0,Low
+EMP1367,44,Male,Master,18.0,HR,Junior,0.0,3,3.9,0.74,3,4.5,1.79,36,0.3,43,0,0,1,2,7.0,4.7,3.6,0,Upper Middle,100.0,High
+EMP1368,31,Other,Bachelor,6.1,Sales,Junior,0.8,3,3.7,0.55,2,3.8,3.37,36,0.69,28,3,0,2,1,7.1,4.0,4.2,0,Upper Middle,100.0,Medium
+EMP1369,26,Female,Bachelor,4.1,Sales,Senior,2.0,5,1.1,0.92,7,4.2,1.17,19,0.66,1,0,0,2,0,7.5,4.3,4.2,1,Middle,100.0,High
+EMP1370,57,Female,Master,29.7,Marketing,Senior,0.6,7,7.0,0.53,3,4.4,2.07,34,0.77,13,0,0,2,0,8.6,3.0,4.5,0,Middle,100.0,High
+EMP1371,55,Male,Bachelor,17.2,Finance,Lead,4.8,4,6.4,0.75,4,3.4,2.85,33,0.51,22,1,0,2,1,7.5,3.7,3.6,0,Low,100.0,Medium
+EMP1372,52,Female,MBA,22.6,R&D,Mid,2.0,4,3.6,0.84,6,4.2,0.5,19,0.88,13,1,0,5,1,7.3,4.1,4.0,1,High,100.0,High
+EMP1373,31,Male,MBA,6.4,R&D,Junior,0.1,6,1.8,0.8,7,4.8,4.0,32,0.95,0,2,0,3,3,9.2,2.5,4.5,0,Upper Middle,100.0,Medium
+EMP1374,40,Female,Master,16.0,Marketing,Junior,4.8,6,4.8,0.57,3,3.2,0.5,20,0.51,14,1,1,3,1,5.0,4.1,4.2,0,Middle,100.0,Medium
+EMP1375,53,Male,Bachelor,16.3,Finance,Senior,6.3,6,3.1,0.68,4,4.2,3.87,9,0.77,25,0,0,1,1,7.7,3.0,3.5,1,Middle,100.0,Low
+EMP1376,22,Female,Bachelor,0.7,Customer Support,Mid,0.2,8,6.8,0.45,6,3.3,1.32,27,0.44,53,3,0,0,1,6.7,3.1,4.1,0,Middle,100.0,Low
+EMP1377,26,Other,Bachelor,3.5,HR,Mid,1.5,4,6.0,0.65,3,4.6,2.47,30,0.31,17,1,0,2,3,7.2,3.4,2.5,0,Upper Middle,100.0,Low
+EMP1378,25,Male,Bachelor,2.2,Customer Support,Senior,0.7,3,-3.6,0.74,5,4.6,3.67,27,0.35,38,2,0,0,0,8.5,3.8,3.9,0,Middle,100.0,Medium
+EMP1379,37,Other,Bachelor,7.5,Customer Support,Senior,1.0,2,-3.9,0.71,4,3.7,5.86,51,0.59,12,0,0,1,1,8.0,2.7,3.5,0,Middle,100.0,Low
+EMP1380,45,Male,Master,17.4,Sales,Senior,0.4,7,-2.0,0.69,5,5.0,3.15,31,0.88,24,0,0,1,0,7.9,4.5,5.0,0,Upper Middle,100.0,High
+EMP1381,37,Female,Master,12.3,Customer Support,Junior,1.7,5,6.4,0.82,6,4.7,0.5,29,0.73,27,2,0,1,0,9.5,3.9,3.2,0,Low,100.0,High
+EMP1382,23,Female,Bachelor,1.1,R&D,Senior,6.3,5,-6.4,0.55,10,4.4,4.24,31,0.63,54,3,1,1,1,8.2,5.0,4.0,0,Middle,100.0,High
+EMP1383,49,Female,Bachelor,20.2,Operations,Senior,1.4,7,3.5,0.81,5,4.4,2.7,24,0.86,0,1,0,1,2,10.2,4.0,3.6,1,Middle,100.0,Medium
+EMP1384,53,Female,Bachelor,19.1,Finance,Mid,0.2,2,3.3,0.39,4,4.6,3.09,35,0.59,15,2,0,4,0,9.0,4.3,3.5,0,Middle,100.0,Medium
+EMP1385,48,Female,Bachelor,20.4,HR,Senior,1.9,5,7.3,0.89,5,3.2,3.73,31,0.63,32,1,0,3,1,7.1,3.1,4.2,0,Middle,100.0,Low
+EMP1386,41,Male,MBA,10.0,Sales,Mid,0.8,4,2.4,0.58,5,4.0,0.5,31,0.76,35,0,0,2,0,10.3,2.9,3.6,0,Middle,100.0,Medium
+EMP1387,45,Male,Bachelor,20.3,Customer Support,Lead,3.9,5,-5.2,0.97,9,4.2,3.01,23,0.72,9,0,1,2,0,8.5,4.3,5.0,0,Low,100.0,High
+EMP1388,33,Female,Bachelor,6.5,Operations,Junior,1.1,5,-3.3,0.81,3,3.6,2.47,15,0.78,27,2,0,2,0,10.3,2.9,2.5,1,Low,100.0,Low
+EMP1389,56,Female,Bachelor,20.4,Finance,Mid,0.4,5,-4.4,0.75,5,4.2,4.59,24,0.74,28,0,0,1,2,7.9,4.3,4.3,0,Middle,100.0,Medium
+EMP1390,54,Female,MBA,14.2,Marketing,Junior,0.4,3,-1.2,0.77,5,4.8,3.95,30,0.62,52,1,0,1,3,8.5,5.0,3.8,0,Low,100.0,High
+EMP1391,54,Female,Master,15.0,Marketing,Senior,2.9,3,0.6,0.77,4,3.6,0.88,24,0.41,31,4,0,4,0,8.7,4.6,3.9,0,Low,100.0,High
+EMP1392,33,Male,Bachelor,7.9,Marketing,Junior,0.6,8,-4.3,0.65,5,3.9,4.64,30,0.75,26,0,0,4,0,8.0,4.3,4.1,0,Middle,100.0,Medium
+EMP1393,24,Female,Master,1.6,R&D,Junior,2.9,8,8.9,0.47,6,3.3,3.58,26,0.58,17,2,0,3,0,9.6,4.0,4.6,0,Middle,100.0,Medium
+EMP1394,22,Male,Master,0.8,HR,Mid,0.5,3,-5.1,0.74,3,2.6,0.99,31,0.69,38,1,0,2,1,10.3,3.5,4.1,0,Upper Middle,100.0,Medium
+EMP1395,54,Female,Diploma,13.4,Marketing,Lead,0.8,6,8.2,0.8,5,4.4,3.07,20,0.89,24,3,1,0,0,5.7,3.7,4.6,0,Middle,100.0,Medium
+EMP1396,31,Male,Bachelor,5.9,R&D,Junior,1.3,4,7.4,0.49,3,3.9,4.35,30,0.55,19,2,0,2,1,9.1,3.3,3.9,1,Middle,100.0,Low
+EMP1397,50,Male,MBA,16.5,IT,Junior,5.7,5,6.0,0.8,4,3.9,1.42,23,0.61,12,1,0,3,0,7.2,2.7,3.2,1,Low,100.0,Medium
+EMP1398,34,Male,Diploma,5.3,R&D,Senior,5.4,2,-2.0,0.84,9,3.2,4.79,16,0.8,23,2,0,0,0,5.3,3.8,3.8,1,Middle,100.0,Low
+EMP1399,33,Male,MBA,5.5,Sales,Mid,0.5,4,3.2,0.76,3,3.8,1.03,27,0.79,39,0,0,1,2,8.8,4.7,4.7,0,Upper Middle,100.0,High
+EMP1400,52,Female,Master,18.8,R&D,Lead,0.9,6,-4.9,0.59,4,4.7,1.97,40,0.56,20,0,0,2,2,8.8,2.8,3.6,0,Middle,100.0,Medium
+EMP1401,23,Male,Master,1.3,HR,Junior,0.3,3,6.1,0.57,2,3.9,1.77,16,0.86,29,2,1,1,0,8.9,4.9,3.1,0,Middle,100.0,Medium
+EMP1402,56,Male,Bachelor,21.1,Operations,Senior,1.4,5,1.1,0.7,6,3.9,4.79,29,0.69,19,0,0,2,4,8.6,4.8,4.3,0,Middle,100.0,Medium
+EMP1403,44,Male,Master,15.3,Customer Support,Junior,1.2,6,-0.5,0.59,3,4.0,2.36,34,0.53,31,0,0,3,1,9.2,4.1,4.1,0,Upper Middle,100.0,High
+EMP1404,38,Male,Master,11.9,R&D,Junior,4.6,3,-4.6,0.72,7,3.0,1.49,46,0.53,29,1,0,1,0,7.5,4.1,3.4,0,Middle,100.0,Medium
+EMP1405,47,Male,Master,10.5,Marketing,Senior,5.3,6,-10.9,0.82,5,4.3,3.58,24,0.84,15,2,0,0,0,8.5,3.7,3.7,0,Middle,100.0,Medium
+EMP1406,29,Male,Bachelor,5.1,Sales,Mid,1.0,5,-3.7,0.5,2,3.0,3.86,23,0.73,41,2,1,0,1,9.0,3.8,3.8,0,High,100.0,Low
+EMP1407,50,Female,Master,25.6,Finance,Senior,1.4,4,7.1,0.4,4,3.2,3.87,19,0.85,5,1,0,2,1,9.7,3.4,3.9,1,Middle,100.0,Low
+EMP1408,47,Female,MBA,17.1,Marketing,Mid,4.5,5,-0.5,0.86,2,3.2,2.65,37,0.72,46,1,0,2,1,8.2,3.8,4.4,1,Upper Middle,100.0,Medium
+EMP1409,31,Female,Bachelor,7.4,Sales,Mid,3.3,6,0.7,0.69,2,3.8,3.33,21,0.7,33,1,0,2,2,8.0,3.9,3.6,0,Low,100.0,Medium
+EMP1410,47,Female,MBA,14.5,IT,Mid,0.0,6,4.8,0.9,6,3.7,2.15,25,0.5,37,0,0,3,1,8.1,5.0,4.4,0,Middle,100.0,High
+EMP1411,55,Male,Master,26.8,Customer Support,Lead,0.8,7,10.5,0.78,6,3.9,5.18,13,0.67,2,0,0,1,0,6.9,4.3,3.5,0,Middle,100.0,Low
+EMP1412,28,Female,MBA,5.5,Finance,Mid,1.1,1,8.1,0.62,5,3.3,4.49,35,0.87,27,1,0,2,1,9.0,3.6,5.0,0,Middle,100.0,Low
+EMP1413,25,Female,Bachelor,2.6,IT,Mid,0.5,4,-3.4,0.64,4,4.6,4.41,37,0.51,53,1,0,3,1,6.6,3.7,5.0,0,Middle,100.0,High
+EMP1414,32,Female,Bachelor,9.8,Operations,Mid,0.4,5,-8.2,0.67,4,4.5,4.03,35,0.77,26,1,0,1,0,8.6,3.2,3.3,1,Middle,100.0,Medium
+EMP1415,50,Male,MBA,13.4,Sales,Mid,0.1,3,13.3,0.57,2,3.8,3.68,15,0.69,30,0,0,1,2,8.3,3.4,3.0,0,Upper Middle,100.0,Low
+EMP1416,57,Male,Bachelor,14.7,IT,Junior,2.1,7,12.8,0.73,5,3.6,1.38,33,0.63,10,1,0,1,4,6.5,4.5,4.6,0,Middle,100.0,High
+EMP1417,46,Male,MBA,19.6,Customer Support,Lead,0.6,4,2.4,0.38,9,3.5,3.82,15,0.64,5,2,1,3,2,6.6,3.4,4.1,1,Upper Middle,100.0,Low
+EMP1418,42,Male,Bachelor,16.9,Customer Support,Junior,0.1,6,-4.9,0.85,3,3.7,3.15,28,0.56,32,2,0,2,0,7.3,3.3,4.3,0,Middle,100.0,Medium
+EMP1419,57,Female,Master,16.6,Operations,Lead,0.5,2,6.3,0.92,3,2.9,4.64,30,0.51,17,0,0,1,0,7.8,3.3,3.4,0,Middle,100.0,Low
+EMP1420,31,Female,Bachelor,5.3,Customer Support,Junior,3.2,3,1.0,0.8,3,3.2,4.05,30,0.48,19,0,0,3,1,9.8,3.2,3.8,0,Low,100.0,Low
+EMP1421,30,Female,Master,3.7,Sales,Senior,3.8,4,0.9,0.78,5,4.5,3.72,32,0.81,29,1,0,1,0,8.1,4.7,3.7,0,Middle,100.0,High
+EMP1422,45,Female,Bachelor,13.1,Sales,Lead,1.3,4,6.0,0.52,7,4.1,0.81,28,0.59,39,3,1,1,2,8.8,3.9,4.1,1,Middle,100.0,Medium
+EMP1423,56,Female,Bachelor,27.5,Customer Support,Junior,1.1,4,3.2,0.72,5,5.0,2.88,12,0.77,36,3,0,5,0,9.6,3.6,3.0,0,Upper Middle,100.0,Medium
+EMP1424,56,Female,Bachelor,23.1,IT,Lead,7.6,4,-4.4,0.78,6,3.7,2.27,32,0.56,30,0,0,3,0,9.4,3.8,3.8,0,Middle,100.0,Medium
+EMP1425,57,Other,Bachelor,20.7,Sales,Mid,0.4,5,-0.1,0.73,1,3.6,3.33,29,0.84,42,0,0,1,0,8.2,4.0,3.0,0,Middle,100.0,Low
+EMP1426,39,Male,Diploma,10.5,Marketing,Lead,0.5,8,4.8,0.82,2,3.6,2.46,21,0.35,45,1,0,1,2,7.4,3.2,3.5,1,Upper Middle,100.0,Low
+EMP1427,53,Male,Diploma,12.8,Customer Support,Senior,0.7,5,4.1,0.79,5,3.7,2.64,15,0.8,26,0,0,2,0,8.7,2.7,3.8,0,Low,100.0,Low
+EMP1428,45,Male,Bachelor,13.2,Sales,Mid,0.4,7,2.8,0.93,6,3.4,3.6,40,0.62,55,4,0,2,1,7.4,4.9,4.3,0,Middle,100.0,High
+EMP1429,44,Female,Master,16.6,HR,Junior,1.0,6,6.2,0.93,6,4.1,2.44,38,0.64,11,4,0,1,0,10.2,4.6,4.3,1,Middle,100.0,High
+EMP1430,53,Female,Bachelor,28.4,Operations,Mid,4.8,2,-0.3,0.87,9,3.9,3.16,34,0.79,3,0,0,6,1,9.2,4.1,4.4,1,High,100.0,High
+EMP1431,33,Male,Master,9.9,Customer Support,Junior,1.9,3,2.4,0.47,5,3.5,1.02,23,0.38,50,1,0,2,1,8.4,4.5,2.9,0,Upper Middle,100.0,Medium
+EMP1432,34,Other,MBA,5.4,Sales,Junior,1.1,7,-15.4,0.79,7,4.8,1.92,8,0.47,17,0,0,5,0,8.8,5.0,4.8,0,Upper Middle,100.0,High
+EMP1433,44,Male,Diploma,19.5,HR,Junior,5.4,4,-0.7,0.71,7,5.0,3.85,34,0.57,0,1,0,5,1,8.4,3.4,3.4,0,Middle,100.0,Medium
+EMP1434,46,Other,Bachelor,19.8,Sales,Mid,0.1,7,5.3,0.51,3,4.7,1.4,31,0.89,23,1,1,3,0,7.8,2.9,3.5,1,Middle,100.0,Medium
+EMP1435,56,Male,Master,27.7,Sales,Senior,0.5,8,-0.5,0.85,3,4.3,4.62,25,0.7,48,0,0,1,1,8.7,4.3,4.1,0,Low,100.0,Medium
+EMP1436,51,Male,Bachelor,18.9,IT,Junior,1.7,6,-0.8,0.92,3,4.4,4.27,37,0.61,23,2,0,2,3,7.9,2.6,3.7,0,Middle,100.0,Medium
+EMP1437,38,Female,Diploma,10.2,Marketing,Junior,1.9,8,-3.7,0.71,3,5.0,2.65,35,0.78,0,1,1,1,1,10.3,3.8,4.2,0,Middle,100.0,High
+EMP1438,41,Male,Bachelor,11.0,Customer Support,Senior,0.1,3,6.5,0.82,4,4.4,6.9,29,0.74,23,0,0,4,0,7.4,3.6,4.3,0,Middle,100.0,Medium
+EMP1439,46,Male,Master,10.8,Operations,Junior,1.0,9,4.2,0.96,7,3.5,4.62,28,0.76,25,1,0,0,0,8.8,4.3,3.4,0,Middle,100.0,Medium
+EMP1440,43,Male,Master,11.3,Customer Support,Junior,2.1,8,5.6,0.66,4,4.2,1.77,28,0.81,23,1,0,2,1,7.3,3.4,3.8,0,Upper Middle,100.0,Medium
+EMP1441,34,Female,Master,6.8,Marketing,Junior,2.4,5,-7.1,0.84,4,4.3,3.97,33,0.69,16,0,0,1,1,7.3,4.8,3.8,0,Low,100.0,High
+EMP1442,40,Female,Bachelor,12.2,Finance,Lead,2.0,6,0.7,0.57,3,3.2,3.09,21,0.4,17,2,0,1,1,6.2,3.2,4.6,0,Upper Middle,100.0,Low
+EMP1443,57,Male,Diploma,27.9,IT,Senior,0.8,2,0.1,0.7,4,3.7,1.99,31,0.69,40,1,0,2,1,8.7,4.4,3.6,0,Low,100.0,Medium
+EMP1444,33,Female,Bachelor,7.6,IT,Mid,0.2,4,0.1,0.6,1,4.7,1.61,21,0.69,19,0,0,3,1,7.6,3.3,3.5,0,Low,100.0,Medium
+EMP1445,40,Female,Master,8.1,Marketing,Senior,1.1,4,-1.6,0.95,5,2.6,4.29,39,0.83,31,1,0,5,2,9.4,4.2,3.2,0,Upper Middle,100.0,Low
+EMP1446,33,Male,Bachelor,10.5,R&D,Mid,0.3,3,-0.2,0.37,8,3.0,2.22,32,0.42,31,1,0,0,0,8.7,3.0,3.3,0,Middle,100.0,Low
+EMP1447,30,Male,Bachelor,7.8,IT,Senior,5.9,6,5.7,0.6,6,3.8,2.87,22,0.8,18,0,0,1,1,8.4,3.8,3.0,0,High,100.0,Low
+EMP1448,28,Male,Master,5.5,Customer Support,Senior,1.3,6,-8.1,0.4,4,4.1,1.8,29,0.66,16,2,0,3,1,6.6,4.9,3.4,0,Middle,100.0,Medium
+EMP1449,49,Male,Bachelor,25.1,Marketing,Mid,0.8,3,10.4,0.35,1,2.9,2.03,21,0.73,29,0,0,1,1,8.8,3.9,5.0,0,High,100.0,Medium
+EMP1450,35,Female,Bachelor,9.4,IT,Junior,2.9,7,3.9,0.64,4,3.8,2.83,40,0.91,2,0,0,1,1,7.5,4.7,4.4,0,Middle,100.0,High
+EMP1451,52,Male,Bachelor,27.3,Sales,Junior,1.4,2,1.3,0.8,3,4.7,3.5,41,0.48,60,1,0,1,1,6.6,3.8,4.8,0,Middle,100.0,High
+EMP1452,40,Female,Bachelor,8.3,Marketing,Mid,0.7,5,6.0,0.71,4,3.9,0.5,34,0.72,19,2,0,2,1,8.7,3.4,3.2,1,High,100.0,Medium
+EMP1453,37,Female,Master,9.3,Marketing,Lead,3.3,2,-5.8,0.63,2,4.6,3.02,40,0.75,22,1,0,4,1,6.8,3.9,2.5,0,Middle,100.0,Medium
+EMP1454,26,Male,MBA,2.6,Customer Support,Mid,4.0,2,-1.8,0.85,5,3.5,2.03,29,0.56,40,1,0,2,0,5.9,4.3,4.1,0,Low,100.0,Medium
+EMP1455,56,Female,Bachelor,17.4,HR,Senior,2.2,4,0.9,0.87,5,3.3,4.82,34,0.71,25,1,1,4,2,9.6,2.3,5.0,0,Low,100.0,Medium
+EMP1456,33,Male,Bachelor,5.6,IT,Lead,0.1,4,8.3,0.91,9,4.5,6.83,38,0.76,21,2,0,1,0,7.6,4.2,3.6,0,Upper Middle,100.0,Medium
+EMP1457,46,Other,Bachelor,17.8,IT,Junior,1.7,2,1.3,0.8,2,4.2,2.53,28,0.56,7,1,0,1,1,6.3,3.0,4.0,0,Middle,100.0,Medium
+EMP1458,42,Female,Bachelor,16.6,Marketing,Senior,2.9,6,3.8,0.68,6,3.1,0.76,29,0.87,30,0,0,2,1,7.1,2.8,2.8,0,Middle,100.0,Low
+EMP1459,57,Female,Master,24.8,Sales,Senior,0.3,7,-1.4,0.45,4,3.3,3.15,35,0.74,19,0,0,1,0,7.4,4.2,3.9,0,Upper Middle,100.0,Medium
+EMP1460,44,Female,Master,10.9,Sales,Lead,0.5,1,3.9,0.96,4,5.0,2.73,33,0.57,61,1,0,1,0,9.5,4.9,3.8,0,Upper Middle,100.0,High
+EMP1461,37,Male,Bachelor,12.9,Operations,Lead,4.3,3,9.9,0.82,4,3.3,5.56,22,0.39,25,1,0,2,2,6.4,4.0,2.4,1,Middle,100.0,Low
+EMP1462,35,Female,Bachelor,10.1,Sales,Senior,0.0,6,6.5,0.9,4,4.6,5.17,11,0.63,0,3,0,0,1,6.7,2.7,3.2,0,Upper Middle,100.0,Low
+EMP1463,52,Other,Bachelor,18.4,IT,Junior,2.8,4,1.1,0.77,8,3.6,4.12,27,0.62,43,1,0,1,3,9.3,3.3,3.1,0,Middle,100.0,Low
+EMP1464,26,Female,MBA,3.7,R&D,Senior,1.3,6,4.9,0.88,4,3.9,2.24,11,0.55,12,1,0,1,1,7.7,3.5,2.8,0,Middle,100.0,Low
+EMP1465,56,Female,Diploma,18.5,HR,Junior,1.2,3,4.4,0.48,5,4.1,3.88,20,0.6,30,1,0,0,1,8.5,4.0,3.4,0,Low,100.0,Low
+EMP1466,44,Female,Bachelor,13.2,Marketing,Senior,0.0,7,4.0,0.86,5,2.4,3.34,21,0.62,50,0,1,4,2,7.7,3.7,4.3,0,Low,100.0,Low
+EMP1467,50,Male,Bachelor,24.9,Finance,Lead,3.4,5,7.1,0.75,2,2.9,3.31,23,0.54,23,0,1,1,0,10.4,4.2,3.5,0,Upper Middle,100.0,Low
+EMP1468,32,Male,MBA,6.0,HR,Mid,0.9,3,7.0,0.77,0,4.0,0.97,35,0.9,25,0,0,1,0,6.8,4.6,4.7,0,Middle,100.0,High
+EMP1469,39,Female,Diploma,11.4,Customer Support,Senior,1.6,5,0.9,0.84,3,3.4,4.38,36,0.72,43,1,0,3,3,8.5,4.1,3.6,1,Middle,100.0,Medium
+EMP1470,33,Male,Bachelor,10.1,Customer Support,Mid,2.3,7,4.7,0.68,5,4.6,3.14,32,0.65,51,3,0,0,1,9.9,4.5,4.1,0,Middle,100.0,High
+EMP1471,30,Female,Bachelor,6.8,R&D,Mid,2.4,6,-0.4,0.85,2,2.8,2.87,33,0.6,26,1,0,0,0,7.8,3.6,4.2,0,Middle,100.0,Medium
+EMP1472,31,Other,Bachelor,4.3,Finance,Mid,6.2,6,-3.1,0.58,4,4.3,2.22,33,0.61,60,3,0,5,1,7.4,5.0,5.0,0,Low,100.0,High
+EMP1473,38,Male,Master,8.1,HR,Senior,1.5,7,0.2,0.69,3,2.9,1.97,8,0.81,0,0,0,3,3,9.0,4.2,3.4,0,Upper Middle,100.0,Low
+EMP1474,28,Male,Bachelor,2.8,Sales,Lead,1.0,5,1.1,0.46,6,3.7,3.41,28,0.79,14,1,0,1,2,9.3,4.3,4.2,1,Middle,100.0,Medium
+EMP1475,34,Female,Bachelor,9.3,IT,Lead,6.1,9,-6.8,0.59,8,3.2,0.73,14,0.73,20,2,0,3,0,7.3,5.0,3.2,0,Upper Middle,100.0,Medium
+EMP1476,30,Male,Master,5.6,R&D,Junior,2.1,1,5.8,0.66,4,5.0,4.03,32,0.88,45,1,0,4,2,9.8,3.9,5.0,0,Middle,100.0,High
+EMP1477,48,Female,Bachelor,12.6,Finance,Senior,0.7,3,-12.3,0.92,7,3.0,1.63,11,0.73,32,1,1,4,0,8.3,3.3,3.2,1,Middle,100.0,Low
+EMP1478,23,Male,Master,1.8,R&D,Senior,0.3,2,15.1,0.6,6,3.8,0.5,27,0.45,17,1,0,0,1,8.8,4.8,4.2,0,Middle,100.0,Medium
+EMP1479,26,Female,Bachelor,3.3,HR,Junior,3.7,2,9.0,0.56,5,2.7,5.37,32,0.73,10,0,0,3,0,9.8,4.9,5.0,0,Low,100.0,Medium
+EMP1480,50,Male,Bachelor,15.1,IT,Junior,0.9,7,0.2,0.77,5,5.0,1.88,19,0.85,4,0,0,4,0,9.0,3.9,3.1,1,Low,100.0,Medium
+EMP1481,40,Female,Master,12.4,R&D,Junior,2.2,9,1.5,0.5,3,4.2,2.06,36,0.48,36,2,0,3,1,8.2,5.0,4.3,0,Low,100.0,High
+EMP1482,29,Female,Bachelor,5.9,Finance,Lead,1.3,4,3.0,0.49,4,4.0,4.47,32,0.6,22,3,0,3,0,7.5,3.7,3.2,0,High,100.0,Low
+EMP1483,22,Female,Diploma,0.4,Marketing,Senior,0.4,4,-1.4,0.87,4,4.9,5.41,31,0.56,44,0,0,2,0,11.2,4.5,5.0,1,Upper Middle,100.0,High
+EMP1484,43,Male,Master,11.8,HR,Senior,1.8,9,2.5,0.7,8,4.0,1.01,34,0.86,5,0,0,2,3,7.3,5.0,2.6,0,Middle,100.0,Medium
+EMP1485,38,Female,Bachelor,13.7,Marketing,Junior,0.1,5,0.8,0.89,1,4.1,1.76,25,0.65,35,0,1,2,1,8.5,3.9,2.8,1,Middle,100.0,Medium
+EMP1486,28,Female,Master,4.4,Sales,Senior,1.1,4,1.0,0.54,8,4.0,1.85,29,0.64,27,1,0,2,1,8.8,4.2,3.1,0,Low,100.0,Medium
+EMP1487,46,Male,Bachelor,16.8,Marketing,Junior,1.6,10,2.4,0.71,1,4.3,4.22,28,0.82,18,1,0,5,1,8.8,4.6,3.1,1,Middle,100.0,Medium
+EMP1488,25,Male,MBA,2.5,Marketing,Mid,1.1,3,-5.1,0.72,2,3.6,5.13,28,0.72,19,0,0,2,2,10.5,3.5,4.3,0,Upper Middle,100.0,Low
+EMP1489,57,Male,Bachelor,15.2,Operations,Mid,2.8,6,1.7,0.71,7,3.7,1.6,23,0.43,30,2,1,1,2,8.3,3.1,5.0,1,Middle,100.0,High
+EMP1490,27,Female,Master,2.9,HR,Junior,3.5,6,2.3,0.83,3,4.5,4.84,18,0.59,27,3,0,2,1,8.1,4.9,4.7,0,Upper Middle,100.0,High
+EMP1491,52,Female,Bachelor,19.3,Sales,Senior,3.0,5,2.1,0.72,3,4.1,2.08,25,0.76,14,0,0,3,0,9.9,4.0,4.1,0,Middle,100.0,High
+EMP1492,40,Female,Bachelor,9.6,Marketing,Junior,0.1,4,0.4,0.97,5,3.8,3.44,25,0.71,36,4,0,0,0,8.1,3.4,3.9,1,Middle,100.0,Medium
+EMP1493,48,Male,MBA,11.5,Customer Support,Senior,0.4,7,7.2,0.82,9,2.9,1.35,22,0.35,47,0,0,0,0,9.2,3.9,3.5,0,Middle,100.0,Low
+EMP1494,31,Male,MBA,8.2,IT,Mid,1.5,4,-0.3,0.79,6,4.9,2.84,35,0.63,24,1,0,1,2,8.4,4.2,4.2,0,Low,100.0,High
+EMP1495,47,Female,Bachelor,23.2,Finance,Mid,5.5,3,2.6,0.5,4,3.4,2.86,19,0.72,37,3,0,5,0,9.2,2.5,3.8,0,Middle,100.0,Low
+EMP1496,40,Female,Bachelor,15.1,Marketing,Junior,3.6,2,8.0,0.28,3,4.6,2.59,27,0.66,25,1,0,3,1,9.0,4.4,4.0,0,Upper Middle,100.0,Medium
+EMP1497,24,Other,MBA,2.5,Sales,Junior,3.7,3,1.1,0.81,8,4.0,3.5,37,0.83,67,1,0,3,1,7.8,4.1,3.4,0,Middle,100.0,Medium
+EMP1498,34,Male,Diploma,6.8,Marketing,Lead,0.7,2,2.6,0.83,4,3.0,1.69,35,0.76,28,2,0,2,1,6.2,5.0,3.1,1,Middle,100.0,Medium
+EMP1499,49,Female,Bachelor,24.6,Finance,Junior,1.1,4,1.0,0.71,1,4.8,1.85,38,0.76,39,2,0,1,0,6.4,3.6,3.9,0,Middle,100.0,High
+EMP1500,41,Male,Bachelor,10.0,Sales,Senior,1.3,9,7.7,0.77,4,4.1,3.57,23,0.8,47,1,0,1,1,6.2,4.9,3.9,0,Middle,100.0,Medium
+EMP1501,49,Male,Bachelor,24.5,HR,Lead,0.3,2,0.2,0.83,2,4.8,4.74,34,0.71,18,2,1,0,1,8.1,3.8,3.5,1,Middle,100.0,Medium
+EMP1502,29,Female,MBA,7.2,Sales,Junior,0.1,5,7.9,0.35,11,3.8,2.97,19,0.31,39,1,0,3,1,5.6,3.9,3.4,0,Low,100.0,Low
+EMP1503,22,Female,Bachelor,0.8,HR,Junior,5.9,9,1.0,0.78,3,4.4,3.65,26,0.85,42,0,0,1,3,8.0,4.0,4.3,0,High,100.0,High
+EMP1504,24,Other,Bachelor,2.7,Sales,Senior,0.6,4,-2.8,0.72,6,2.7,3.99,27,0.68,35,2,0,3,2,8.3,5.0,4.2,0,Low,100.0,Medium
+EMP1505,34,Male,Master,8.9,Customer Support,Lead,0.5,4,4.9,0.56,7,3.5,4.08,23,0.59,40,1,0,1,0,9.1,2.8,5.0,0,Middle,100.0,Medium
+EMP1506,49,Male,Bachelor,14.8,R&D,Lead,0.2,8,-0.0,0.81,7,3.0,1.76,25,0.6,18,1,0,1,2,8.8,4.2,4.9,0,Middle,100.0,High
+EMP1507,46,Female,Bachelor,15.5,Finance,Mid,5.3,5,4.6,0.78,5,3.6,1.99,24,0.58,62,1,1,1,2,9.2,3.8,3.1,0,Low,100.0,Low
+EMP1508,54,Female,Bachelor,23.0,Finance,Senior,1.7,3,-12.1,0.39,5,4.2,2.1,20,0.78,0,1,0,0,0,8.7,3.8,3.8,0,Middle,100.0,Medium
+EMP1509,27,Male,Bachelor,2.6,Sales,Junior,2.2,2,1.5,0.5,3,3.5,5.51,35,0.53,15,1,0,0,1,7.8,4.3,2.9,0,High,100.0,Low
+EMP1510,53,Male,Bachelor,22.8,R&D,Lead,4.9,8,-0.8,0.77,2,4.5,3.66,27,0.69,7,1,0,2,2,8.1,4.7,2.6,0,Upper Middle,100.0,Medium
+EMP1511,42,Male,Master,18.7,Marketing,Lead,0.8,6,-3.8,0.7,2,3.3,3.6,30,0.83,56,0,0,2,0,7.3,4.2,5.0,0,Middle,100.0,Medium
+EMP1512,37,Female,Bachelor,7.9,Finance,Junior,1.9,3,-1.3,0.6,4,4.5,3.48,29,0.89,26,1,1,2,0,8.5,4.8,4.9,1,Middle,100.0,High
+EMP1513,42,Male,Master,16.7,Customer Support,Mid,0.1,7,-1.4,0.61,5,4.8,1.28,28,0.85,13,1,1,1,1,6.5,3.6,3.5,0,Low,100.0,Medium
+EMP1514,32,Male,MBA,9.4,HR,Junior,0.4,4,1.3,0.8,5,4.6,5.52,29,0.74,18,1,0,2,1,9.4,3.8,4.8,0,Middle,100.0,High
+EMP1515,57,Male,Master,31.4,HR,Junior,3.6,4,-5.3,0.58,6,3.7,3.62,26,0.65,4,2,0,2,3,7.1,3.0,4.9,0,Low,100.0,Medium
+EMP1516,56,Male,Bachelor,30.8,IT,Senior,2.9,2,3.1,0.7,7,2.4,3.94,39,0.65,38,3,1,3,1,8.4,5.0,2.6,0,Upper Middle,100.0,Low
+EMP1517,40,Male,Bachelor,12.6,Operations,Mid,0.9,6,8.3,0.75,7,4.3,0.7,34,0.79,40,1,0,3,3,8.6,3.7,4.5,0,Low,100.0,High
+EMP1518,41,Female,Bachelor,17.8,R&D,Junior,0.9,4,2.9,0.76,2,3.8,4.01,28,0.78,33,0,1,1,0,9.5,3.6,3.6,0,Low,100.0,Low
+EMP1519,39,Male,Bachelor,14.0,Operations,Mid,1.5,5,5.5,0.74,6,3.2,2.54,24,0.48,17,0,0,3,1,6.4,4.3,4.2,0,Upper Middle,100.0,Medium
+EMP1520,35,Female,Bachelor,6.7,Operations,Lead,0.0,5,7.0,0.92,6,3.5,1.28,27,0.64,52,0,0,2,0,7.8,4.7,5.0,0,High,100.0,High
+EMP1521,36,Male,Master,9.6,HR,Mid,0.6,8,7.7,0.74,4,4.9,1.76,31,0.52,41,0,0,3,2,8.8,3.2,5.0,0,Low,100.0,High
+EMP1522,52,Female,Bachelor,23.5,Customer Support,Mid,0.5,5,10.9,0.74,6,3.1,1.36,40,0.68,0,0,0,4,0,10.1,4.7,3.8,0,Middle,100.0,Medium
+EMP1523,22,Female,Bachelor,0.5,Customer Support,Junior,0.6,4,-1.0,0.86,7,4.2,1.33,17,0.85,25,0,0,2,1,8.2,3.6,4.9,0,Upper Middle,100.0,High
+EMP1524,24,Female,Bachelor,2.2,IT,Lead,3.3,3,-2.1,0.64,5,4.1,3.08,33,0.59,9,0,0,5,1,7.5,4.9,2.6,0,Middle,100.0,Medium
+EMP1525,37,Female,Master,11.7,Operations,Senior,0.7,3,5.4,0.88,3,3.6,2.5,37,0.75,52,1,0,1,1,10.4,3.4,4.3,0,High,100.0,Medium
+EMP1526,44,Male,Bachelor,11.1,Operations,Mid,0.4,3,5.0,0.73,3,4.4,3.43,16,0.47,21,1,1,1,3,9.1,4.4,4.3,0,Middle,100.0,Medium
+EMP1527,32,Male,Master,7.5,Sales,Junior,1.4,5,5.4,0.67,8,5.0,5.18,27,0.61,6,3,0,3,3,9.7,3.8,4.4,0,Low,100.0,Medium
+EMP1528,33,Female,Bachelor,9.4,Sales,Junior,4.0,5,10.9,0.56,6,3.7,2.83,19,0.63,26,1,0,1,2,6.9,2.9,3.5,0,Low,100.0,Low
+EMP1529,31,Other,MBA,6.5,Sales,Junior,0.6,5,1.6,0.77,3,3.7,0.5,31,0.66,53,1,0,0,3,8.8,2.7,4.2,0,Middle,100.0,Medium
+EMP1530,53,Female,MBA,13.0,Marketing,Mid,0.2,5,3.6,0.55,7,4.3,2.69,25,0.76,42,1,0,1,0,7.0,3.2,4.5,0,Upper Middle,100.0,Medium
+EMP1531,37,Female,Bachelor,6.5,Operations,Lead,0.9,6,-3.4,0.75,3,4.5,4.55,27,0.75,20,3,0,1,1,6.8,4.6,2.3,0,Upper Middle,100.0,Low
+EMP1532,29,Female,Bachelor,4.6,Customer Support,Mid,2.8,4,12.2,0.78,4,3.8,2.89,25,0.85,25,1,0,5,0,8.8,2.2,3.7,0,Upper Middle,100.0,Low
+EMP1533,33,Female,Bachelor,10.4,Customer Support,Senior,1.6,4,-0.2,0.63,6,3.7,4.99,34,0.41,44,0,0,2,1,8.9,4.1,3.3,0,Middle,100.0,Low
+EMP1534,45,Male,Bachelor,12.3,Marketing,Mid,3.4,2,-0.0,0.68,7,2.3,3.59,30,0.69,50,2,0,2,3,7.7,4.0,4.4,1,Upper Middle,100.0,Medium
+EMP1535,49,Female,Master,20.1,Customer Support,Senior,6.4,7,-0.2,0.83,2,3.4,0.61,30,0.73,3,1,0,3,1,9.8,2.5,4.9,0,Upper Middle,100.0,Medium
+EMP1536,29,Other,MBA,4.1,IT,Senior,3.1,7,-1.7,0.83,5,3.1,3.14,29,0.94,30,2,0,4,2,7.8,3.2,3.5,1,Upper Middle,100.0,Low
+EMP1537,49,Male,Master,15.7,R&D,Junior,1.9,6,-2.1,0.9,3,4.4,3.39,33,0.5,22,3,0,1,3,7.9,3.2,3.1,0,Middle,100.0,Low
+EMP1538,57,Female,MBA,29.7,HR,Mid,1.4,5,-1.1,0.76,2,3.7,4.4,26,0.88,20,2,0,2,3,8.2,3.8,4.0,1,Middle,100.0,Medium
+EMP1539,47,Male,Bachelor,19.9,Operations,Senior,0.1,4,-5.3,0.92,2,3.7,5.37,42,0.87,49,0,0,2,1,7.9,5.0,3.1,0,Middle,100.0,Medium
+EMP1540,29,Female,Bachelor,3.6,Customer Support,Junior,8.3,3,-2.4,0.84,7,3.9,4.18,18,0.63,6,0,0,0,0,9.6,4.7,3.7,0,Middle,100.0,Medium
+EMP1541,49,Male,Master,17.2,HR,Mid,1.0,4,11.2,0.71,4,3.3,3.57,14,0.31,41,1,0,2,3,7.1,3.5,3.7,0,Middle,100.0,Low
+EMP1542,49,Female,Bachelor,11.6,Customer Support,Mid,0.3,5,5.2,0.81,5,5.0,3.88,14,0.82,0,2,1,3,2,7.4,3.1,4.3,1,Upper Middle,100.0,Medium
+EMP1543,57,Female,Master,23.1,R&D,Lead,2.2,5,6.1,0.77,6,4.8,2.78,11,0.58,16,1,0,2,0,6.9,2.6,4.1,0,Upper Middle,100.0,Low
+EMP1544,48,Male,Bachelor,19.7,Sales,Mid,0.7,5,7.4,0.89,3,5.0,1.1,33,0.77,29,1,0,2,0,10.3,3.5,4.0,0,Middle,100.0,High
+EMP1545,38,Female,Bachelor,7.8,Operations,Senior,1.8,9,10.7,0.82,5,4.4,3.05,32,0.86,7,1,0,3,1,7.8,3.1,5.0,1,Middle,100.0,High
+EMP1546,30,Female,Diploma,4.9,Finance,Mid,1.8,4,-7.4,0.4,5,3.9,3.47,38,0.56,63,1,0,1,0,7.4,3.8,4.1,0,Middle,100.0,Medium
+EMP1547,54,Other,Bachelor,19.8,Marketing,Senior,1.2,5,-4.6,0.86,4,5.0,1.44,20,0.7,17,1,1,0,2,7.9,3.8,3.6,0,Upper Middle,100.0,High
+EMP1548,41,Male,Diploma,17.2,Marketing,Mid,3.6,4,-2.5,0.84,5,3.4,4.72,34,0.58,15,1,0,2,0,9.1,3.4,3.7,0,Middle,100.0,Low
+EMP1549,34,Male,Diploma,11.7,Operations,Lead,0.6,6,-0.8,0.53,8,3.3,4.31,28,0.84,17,0,0,1,1,8.9,3.4,3.4,0,Middle,100.0,Low
+EMP1550,49,Male,Master,11.8,R&D,Mid,1.2,7,-0.0,0.68,5,3.5,1.22,29,0.78,37,4,0,3,0,7.6,3.2,3.2,1,Middle,100.0,Medium
+EMP1551,50,Other,Master,22.6,Sales,Mid,1.5,8,-0.7,0.59,3,4.3,4.78,33,0.64,43,3,0,2,0,7.8,3.4,2.9,0,Middle,100.0,Low
+EMP1552,34,Other,Master,7.6,Marketing,Senior,2.2,8,2.6,0.83,7,3.4,2.6,22,0.85,21,6,0,0,5,6.6,4.9,4.7,0,Middle,100.0,High
+EMP1553,56,Female,MBA,20.9,Sales,Mid,3.1,4,1.7,0.76,7,3.8,1.99,49,0.84,33,2,1,2,1,8.4,4.2,3.4,0,Middle,100.0,High
+EMP1554,27,Female,Bachelor,4.7,IT,Junior,1.0,4,-2.1,0.76,4,2.8,4.4,39,0.71,34,3,0,4,1,9.6,4.2,4.1,0,Low,100.0,Medium
+EMP1555,39,Female,Bachelor,15.5,HR,Junior,2.1,4,-9.4,0.7,5,4.2,2.93,24,0.76,5,1,0,2,0,7.6,4.6,3.7,0,Upper Middle,100.0,Medium
+EMP1556,26,Female,Master,4.4,R&D,Junior,0.3,4,-3.5,0.66,5,2.8,5.47,19,0.69,26,2,0,1,1,8.9,4.5,3.9,0,High,100.0,Low
+EMP1557,46,Male,Bachelor,17.2,Finance,Senior,5.4,8,-1.2,0.82,2,3.2,1.89,27,0.45,18,1,1,1,0,7.6,4.9,4.7,1,Middle,100.0,High
+EMP1558,23,Female,Bachelor,1.2,HR,Junior,1.0,5,0.3,0.48,8,4.8,0.75,29,0.38,3,1,0,2,1,7.0,4.3,4.0,0,High,100.0,High
+EMP1559,31,Male,Bachelor,7.9,HR,Junior,2.6,6,-4.1,0.5,7,4.7,2.64,37,0.54,31,1,1,1,0,8.9,4.0,3.3,0,Middle,100.0,Medium
+EMP1560,51,Female,Master,15.8,IT,Senior,0.0,3,-1.0,0.74,4,4.2,4.03,19,0.61,44,0,0,1,0,10.8,3.3,3.5,1,Middle,100.0,Low
+EMP1561,26,Female,MBA,3.4,Marketing,Mid,0.5,6,-4.2,0.36,4,4.1,1.79,30,0.79,29,2,1,3,1,8.8,3.1,4.5,0,Low,100.0,Medium
+EMP1562,54,Female,Bachelor,19.1,Finance,Mid,1.3,7,0.9,0.82,6,3.5,1.27,16,0.64,0,3,1,2,1,7.7,4.5,4.2,0,Upper Middle,100.0,High
+EMP1563,22,Male,Diploma,0.7,Marketing,Junior,4.2,11,-3.9,0.95,4,3.4,3.3,31,0.53,21,1,0,2,0,7.8,3.7,4.5,0,Upper Middle,100.0,Medium
+EMP1564,39,Male,Master,9.4,Operations,Lead,1.5,3,-2.7,0.46,5,3.6,1.1,27,0.62,14,0,0,0,3,10.3,2.7,3.7,0,Middle,100.0,Low
+EMP1565,53,Male,MBA,15.9,HR,Senior,5.3,7,-5.0,0.82,4,2.8,3.4,43,0.79,56,3,0,2,0,8.5,2.1,2.9,0,Middle,100.0,Low
+EMP1566,32,Male,Master,9.5,Operations,Senior,1.3,8,0.7,0.92,2,4.1,2.56,16,0.79,23,0,0,3,1,7.4,5.0,4.3,0,Upper Middle,100.0,High
+EMP1567,42,Male,Master,9.5,Sales,Mid,1.3,4,-2.8,0.76,4,3.9,3.64,39,0.69,2,1,0,5,2,8.1,3.0,4.1,1,Low,100.0,Medium
+EMP1568,47,Other,Bachelor,17.0,HR,Senior,0.3,6,6.0,0.71,2,3.2,1.2,14,0.75,27,3,0,1,1,8.4,3.3,4.1,1,Upper Middle,100.0,Medium
+EMP1569,46,Female,MBA,12.8,Marketing,Junior,3.2,3,3.5,0.84,2,5.0,4.69,17,0.78,38,2,0,5,0,8.7,4.8,2.9,1,Low,100.0,Medium
+EMP1570,43,Male,Bachelor,9.2,HR,Junior,0.6,5,1.2,0.44,2,4.3,2.76,15,0.44,30,1,0,2,2,9.9,2.8,3.5,0,Middle,100.0,Low
+EMP1571,48,Male,MBA,11.3,Sales,Junior,4.6,4,-2.5,0.83,5,4.4,3.99,30,0.63,15,1,0,1,1,9.6,4.2,3.2,0,Middle,100.0,Medium
+EMP1572,34,Male,Diploma,6.3,IT,Mid,4.8,4,3.4,0.47,1,3.6,4.25,19,0.74,21,0,1,1,1,8.4,5.0,4.2,0,Middle,100.0,Medium
+EMP1573,54,Female,Bachelor,27.5,Operations,Mid,5.7,2,5.0,0.71,9,3.9,1.5,17,0.73,40,3,0,0,4,8.2,5.0,4.2,0,Middle,100.0,High
+EMP1574,55,Female,Bachelor,18.4,Customer Support,Mid,1.5,7,2.2,0.69,5,4.3,4.15,30,0.67,30,1,0,2,0,8.6,3.4,3.9,0,Middle,100.0,Medium
+EMP1575,56,Other,Master,30.6,Operations,Junior,2.3,4,9.5,0.66,4,4.0,1.15,32,0.74,60,3,0,3,2,7.5,3.8,4.6,1,Upper Middle,100.0,High
+EMP1576,22,Female,Bachelor,0.7,Marketing,Mid,3.0,8,3.8,0.53,1,5.0,1.22,28,0.62,30,1,0,1,2,9.3,3.5,4.9,0,Middle,100.0,High
+EMP1577,42,Other,MBA,13.0,HR,Senior,0.3,7,6.1,0.78,6,3.8,5.55,27,0.63,4,4,0,2,2,8.0,3.8,4.1,0,Middle,100.0,Medium
+EMP1578,27,Female,Bachelor,4.1,Marketing,Mid,1.8,4,2.2,0.55,5,3.5,4.45,43,0.91,25,0,0,1,0,8.7,4.8,4.4,0,Upper Middle,100.0,Medium
+EMP1579,49,Male,Bachelor,18.4,IT,Senior,0.1,4,4.9,0.66,5,4.3,5.7,29,0.75,19,4,0,1,0,10.1,2.7,3.5,0,Upper Middle,100.0,Low
+EMP1580,38,Other,Diploma,13.2,HR,Junior,1.4,3,-2.5,0.39,4,3.0,2.52,34,0.59,3,0,0,3,2,8.8,4.3,3.4,0,Low,100.0,Low
+EMP1581,26,Male,Master,2.7,Customer Support,Senior,0.3,5,-0.8,0.78,5,4.5,3.13,29,0.35,30,0,0,2,1,8.5,3.6,4.6,0,Middle,100.0,High
+EMP1582,52,Female,MBA,17.9,HR,Mid,0.4,6,3.2,0.74,4,3.0,3.69,19,0.7,21,0,0,1,2,7.6,4.9,3.3,0,Middle,100.0,Low
+EMP1583,26,Male,Bachelor,4.2,Customer Support,Junior,0.9,7,3.2,0.45,6,4.3,2.98,32,0.7,30,2,0,4,2,8.1,4.9,4.4,0,Middle,100.0,High
+EMP1584,24,Female,Master,2.6,Marketing,Junior,1.1,6,4.0,0.6,2,3.4,2.03,23,0.85,57,2,0,0,1,7.0,3.5,5.0,0,Middle,100.0,Medium
+EMP1585,44,Female,Master,19.5,Marketing,Mid,2.0,2,7.0,0.73,5,4.2,1.84,27,0.7,26,1,0,2,1,8.8,3.7,4.4,1,Middle,100.0,High
+EMP1586,31,Female,Master,6.1,Sales,Senior,0.2,9,-5.6,0.69,5,4.5,3.28,30,0.69,44,2,0,3,1,5.9,4.5,3.8,1,Middle,100.0,High
+EMP1587,31,Female,Master,7.9,R&D,Mid,1.4,9,-3.4,0.97,5,4.0,1.61,12,0.73,25,3,0,4,2,9.3,4.6,3.0,0,Upper Middle,100.0,Medium
+EMP1588,40,Male,Master,12.1,R&D,Junior,0.4,4,2.6,0.81,2,3.1,1.58,15,0.59,35,0,0,3,1,9.0,1.8,4.0,0,Upper Middle,100.0,Low
+EMP1589,38,Male,Bachelor,11.0,IT,Senior,1.7,7,-2.1,0.81,2,3.3,3.51,35,0.71,30,0,0,0,0,8.3,4.5,4.6,0,Upper Middle,100.0,High
+EMP1590,42,Male,Bachelor,10.5,R&D,Senior,2.0,5,18.4,0.74,4,3.4,2.88,23,0.78,32,0,0,2,2,7.6,5.0,3.8,0,Middle,100.0,Medium
+EMP1591,35,Male,Master,9.7,Sales,Mid,1.6,4,4.1,0.79,5,2.6,4.22,23,0.77,26,1,0,1,1,8.2,4.0,4.6,1,High,100.0,Low
+EMP1592,30,Female,Bachelor,4.4,Operations,Mid,2.7,8,1.1,0.56,3,4.7,2.45,29,0.69,51,2,0,0,1,6.2,4.6,4.2,1,Middle,100.0,High
+EMP1593,22,Male,Master,0.6,Customer Support,Junior,0.8,4,-1.1,0.42,2,4.0,2.24,25,0.48,38,0,0,1,0,9.1,4.8,4.1,0,Middle,100.0,High
+EMP1594,34,Other,Bachelor,10.8,HR,Mid,2.9,5,-0.9,0.89,4,3.1,3.55,31,0.61,30,1,1,0,3,8.0,4.0,3.7,1,Upper Middle,100.0,Medium
+EMP1595,25,Female,Master,2.0,Marketing,Mid,1.1,8,1.7,0.96,6,4.9,1.94,28,0.65,43,0,0,3,2,9.9,4.5,2.9,0,Middle,100.0,High
+EMP1596,22,Female,Master,0.4,HR,Lead,1.3,5,2.1,0.93,5,3.4,2.14,30,0.9,30,1,1,2,0,8.6,3.8,3.6,0,Low,100.0,Medium
+EMP1597,53,Male,Bachelor,13.9,HR,Mid,2.1,7,-0.8,0.88,2,4.1,2.2,22,0.71,46,0,0,1,2,8.5,3.8,3.6,0,Upper Middle,100.0,Medium
+EMP1598,55,Female,Bachelor,29.6,Finance,Mid,0.0,6,0.1,0.35,3,3.3,2.73,30,0.79,9,1,0,2,0,8.6,3.3,4.3,0,Upper Middle,100.0,Low
+EMP1599,49,Other,Bachelor,18.3,Operations,Mid,2.1,12,8.2,0.8,2,2.5,5.3,37,0.81,62,3,1,3,2,7.1,3.9,3.9,0,Low,100.0,Low
+EMP1600,52,Female,Master,18.7,Finance,Lead,1.9,4,8.4,0.27,3,2.9,1.21,23,0.83,31,2,0,4,2,7.7,5.0,4.7,0,Upper Middle,100.0,Medium
+EMP1601,29,Female,MBA,6.4,R&D,Senior,0.7,5,2.8,0.77,5,3.6,4.68,35,0.77,10,4,1,1,1,8.3,3.1,4.1,0,Middle,100.0,Low
+EMP1602,47,Female,Bachelor,21.3,HR,Mid,0.2,3,-5.2,0.87,6,4.5,3.96,28,0.63,40,1,1,2,1,7.9,4.3,3.5,0,Upper Middle,100.0,Medium
+EMP1603,55,Male,Master,19.2,Customer Support,Senior,0.2,4,4.2,0.78,3,4.1,5.04,34,0.6,49,0,1,1,0,7.6,4.1,3.3,0,Low,100.0,Low
+EMP1604,24,Female,Bachelor,2.2,Marketing,Mid,5.1,1,9.3,0.85,4,4.0,7.08,29,0.54,12,3,1,1,1,7.9,5.0,3.5,0,High,100.0,Medium
+EMP1605,33,Male,Bachelor,9.4,Customer Support,Mid,2.3,6,8.3,0.59,6,2.5,4.86,28,0.81,20,1,0,4,1,8.2,5.0,4.0,0,Upper Middle,100.0,Low
+EMP1606,22,Male,Diploma,0.7,HR,Junior,0.3,6,5.2,0.38,6,4.8,4.2,31,0.52,44,0,1,3,1,10.8,3.1,3.6,0,Middle,100.0,Low
+EMP1607,26,Male,Bachelor,2.4,Operations,Mid,0.9,3,8.6,0.35,4,4.1,1.29,38,0.53,37,3,0,2,1,7.8,3.3,3.1,0,Upper Middle,100.0,Low
+EMP1608,51,Male,Bachelor,25.1,Customer Support,Junior,1.8,4,1.8,0.72,6,3.8,1.46,30,0.71,21,2,0,2,1,7.5,3.4,4.6,1,Upper Middle,100.0,Medium
+EMP1609,51,Male,Bachelor,20.1,Finance,Lead,3.6,7,4.6,0.64,7,4.7,3.47,32,0.68,24,1,0,0,0,8.0,3.4,4.0,0,Middle,100.0,Medium
+EMP1610,38,Male,Bachelor,9.2,Marketing,Mid,0.1,4,-1.9,0.81,3,4.8,0.79,25,0.55,8,1,0,1,1,9.9,3.5,4.1,0,High,100.0,High
+EMP1611,44,Other,Bachelor,14.1,HR,Lead,0.5,5,3.0,0.8,1,4.7,3.8,41,0.78,12,2,0,1,1,9.9,4.1,3.3,0,High,100.0,Medium
+EMP1612,36,Female,Bachelor,6.3,IT,Mid,4.4,6,8.1,0.68,3,3.7,0.5,33,0.3,1,3,0,1,0,10.3,3.1,3.2,0,Middle,100.0,Low
+EMP1613,42,Other,Master,9.7,Operations,Senior,0.0,3,-1.4,0.53,4,3.2,4.5,29,0.66,22,0,0,2,1,8.3,3.2,3.8,0,Low,100.0,Low
+EMP1614,35,Male,Bachelor,11.0,Operations,Mid,0.4,5,-2.8,0.81,5,4.6,2.58,27,0.78,39,1,0,1,0,8.9,3.2,2.5,1,Middle,100.0,Low
+EMP1615,23,Male,Master,0.8,IT,Junior,6.4,5,2.0,0.54,6,2.9,3.16,36,0.79,24,1,0,1,0,7.0,4.2,4.4,0,Middle,100.0,Medium
+EMP1616,32,Female,Bachelor,6.7,Customer Support,Mid,1.9,7,0.4,0.86,9,5.0,2.03,23,0.73,46,1,0,0,0,7.8,3.7,3.4,1,Low,100.0,High
+EMP1617,55,Male,Bachelor,22.5,HR,Junior,0.6,4,4.7,0.55,3,3.9,0.53,14,0.68,18,0,0,1,0,7.0,3.6,3.7,1,Low,100.0,Medium
+EMP1618,55,Male,Master,14.5,Operations,Mid,0.1,4,-0.8,0.84,5,3.2,4.61,29,0.85,4,3,0,2,0,8.7,3.1,4.2,0,High,100.0,Low
+EMP1619,39,Female,Diploma,16.0,Marketing,Mid,0.1,6,10.1,0.84,5,3.0,4.74,38,0.42,46,4,0,6,0,8.2,2.5,3.7,0,Upper Middle,100.0,Low
+EMP1620,51,Male,Bachelor,15.4,HR,Senior,0.6,5,-4.9,0.6,4,3.0,2.54,41,0.81,34,0,0,0,1,8.4,5.0,3.1,0,Upper Middle,100.0,Medium
+EMP1621,36,Female,MBA,8.3,HR,Junior,4.3,6,7.8,0.74,6,4.0,3.86,27,0.87,48,3,0,3,2,7.3,3.6,5.0,0,High,100.0,High
+EMP1622,48,Female,Master,14.9,Finance,Junior,1.1,7,-2.3,0.88,8,3.9,2.49,28,0.53,23,3,0,1,0,9.1,5.0,2.8,1,Middle,100.0,Medium
+EMP1623,55,Male,Master,17.5,Operations,Mid,2.5,6,-7.5,0.81,8,3.0,3.38,32,0.81,53,0,0,1,0,5.6,4.4,2.3,1,Upper Middle,100.0,Low
+EMP1624,54,Male,Master,13.2,Operations,Lead,5.0,2,2.7,0.68,2,3.7,3.99,26,0.82,11,0,0,0,2,7.9,5.0,4.5,0,Middle,100.0,High
+EMP1625,45,Female,Bachelor,18.4,IT,Senior,1.0,6,0.2,0.8,3,2.9,3.72,32,0.87,23,2,0,2,1,8.1,4.6,2.9,0,Middle,100.0,Low
+EMP1626,36,Female,Bachelor,13.3,Finance,Mid,0.4,5,-4.0,0.56,8,4.3,4.74,27,0.67,35,0,0,4,1,6.0,3.9,4.8,0,Middle,100.0,Medium
+EMP1627,51,Male,Master,15.4,Customer Support,Mid,1.5,1,-6.9,0.75,5,3.9,3.67,36,0.42,20,1,0,3,2,8.6,3.3,4.2,0,Low,100.0,Medium
+EMP1628,38,Other,Bachelor,12.4,R&D,Junior,4.8,6,1.5,0.67,8,3.6,3.04,34,0.71,32,2,0,2,2,8.0,3.0,4.1,0,Low,100.0,Medium
+EMP1629,26,Male,MBA,3.9,Customer Support,Lead,3.3,4,6.4,0.48,4,3.0,2.01,34,0.77,48,1,0,2,1,8.8,4.7,3.5,0,Middle,100.0,Medium
+EMP1630,50,Female,Bachelor,23.9,Customer Support,Senior,0.1,5,4.4,0.89,6,3.7,2.38,26,0.6,34,1,1,3,2,10.4,4.0,3.3,0,High,100.0,Low
+EMP1631,25,Other,Bachelor,2.4,Finance,Mid,2.4,5,1.8,0.8,3,3.6,4.05,43,0.69,25,2,0,1,3,8.6,4.3,3.6,0,Low,100.0,Medium
+EMP1632,31,Male,Master,5.5,Operations,Mid,1.7,7,3.9,0.65,4,4.1,1.05,32,0.51,48,0,0,2,0,9.3,4.5,3.3,0,Middle,100.0,Medium
+EMP1633,38,Male,Bachelor,9.6,HR,Junior,4.8,6,1.4,0.82,3,4.0,4.44,30,0.38,36,0,0,2,1,9.7,4.1,4.7,0,Upper Middle,100.0,High
+EMP1634,31,Male,Master,7.6,Finance,Lead,0.3,3,-5.6,0.87,2,4.5,2.63,22,0.82,28,1,0,0,0,8.7,3.4,3.4,0,Middle,100.0,Medium
+EMP1635,38,Male,Master,13.7,IT,Junior,1.5,3,-5.6,0.34,5,3.6,1.94,27,0.48,27,2,0,1,1,7.2,4.6,4.3,1,Upper Middle,100.0,Medium
+EMP1636,41,Male,MBA,9.8,Finance,Senior,4.2,5,0.5,0.68,7,2.6,1.57,29,0.56,22,2,0,3,0,6.4,3.6,4.6,1,Low,100.0,Medium
+EMP1637,45,Female,Master,14.1,IT,Junior,1.1,7,0.7,0.94,3,4.6,3.88,22,0.56,41,0,0,0,3,8.6,3.9,3.3,0,Low,100.0,Medium
+EMP1638,26,Male,Master,4.3,Customer Support,Senior,1.3,6,5.8,0.87,2,3.2,2.98,26,0.75,42,0,0,3,0,7.8,4.4,4.2,1,Middle,100.0,Medium
+EMP1639,55,Female,Master,27.3,R&D,Senior,0.1,6,5.3,0.52,6,3.1,5.07,27,0.75,48,1,0,4,2,9.6,3.8,3.3,0,Middle,100.0,Low
+EMP1640,27,Other,Diploma,5.4,Finance,Senior,0.7,7,4.5,0.91,3,3.9,1.36,28,0.75,35,0,0,0,1,7.7,2.3,3.8,1,Middle,100.0,Medium
+EMP1641,23,Female,Bachelor,1.6,IT,Mid,0.8,5,0.1,0.76,4,4.1,2.25,14,0.43,19,1,0,1,1,8.2,4.6,3.6,0,Low,100.0,Medium
+EMP1642,34,Female,Bachelor,7.8,Finance,Lead,5.8,4,-5.4,0.62,5,3.5,2.88,27,0.79,33,2,0,4,1,6.9,4.8,3.4,1,Upper Middle,100.0,Medium
+EMP1643,32,Male,Bachelor,7.6,R&D,Junior,0.7,4,3.6,0.42,4,3.5,2.02,25,0.81,19,3,1,2,0,7.8,2.3,4.0,0,Middle,100.0,Low
+EMP1644,44,Female,Bachelor,16.8,Customer Support,Mid,1.2,6,4.1,0.79,7,3.6,3.01,28,0.7,31,1,0,1,1,7.2,3.0,3.1,1,Middle,100.0,Low
+EMP1645,37,Female,Master,7.0,Finance,Junior,2.2,5,-10.4,0.71,7,4.9,3.42,36,0.67,51,0,0,4,1,7.3,5.0,4.6,0,High,100.0,High
+EMP1646,52,Male,Master,20.8,Marketing,Lead,0.4,5,-2.7,0.54,2,3.9,3.63,44,0.71,47,1,0,1,1,8.1,4.0,3.1,0,Middle,100.0,Low
+EMP1647,32,Male,Master,8.3,IT,Mid,1.3,4,-2.0,0.63,4,3.2,4.96,33,0.76,42,0,0,1,2,7.5,3.8,3.0,0,Middle,100.0,Low
+EMP1648,37,Female,Bachelor,7.7,R&D,Senior,2.7,4,2.1,0.62,7,3.2,1.31,18,0.88,28,0,0,2,0,11.1,3.5,3.7,0,Middle,100.0,Low
+EMP1649,29,Male,Master,6.3,IT,Senior,4.0,2,-2.5,0.69,2,3.7,3.44,25,0.65,42,0,0,1,4,9.1,3.0,3.6,0,Middle,100.0,Low
+EMP1650,25,Male,Bachelor,2.8,IT,Junior,2.0,3,1.3,0.32,3,4.1,2.16,33,0.82,18,2,1,2,2,9.4,3.6,4.1,0,Upper Middle,100.0,Medium
+EMP1651,25,Male,Master,3.5,Sales,Junior,2.2,8,0.4,0.85,5,4.2,3.56,32,0.53,5,1,0,2,3,8.1,4.6,4.0,0,Upper Middle,100.0,High
+EMP1652,46,Male,Master,10.5,R&D,Mid,0.3,3,0.7,0.91,11,4.0,3.56,36,0.3,32,1,1,1,0,8.3,3.8,2.8,1,Middle,100.0,Medium
+EMP1653,24,Female,Bachelor,1.6,Finance,Mid,5.8,5,-2.1,0.76,4,3.3,1.72,27,0.89,22,5,0,3,1,7.7,4.3,4.6,1,Upper Middle,100.0,High
+EMP1654,53,Female,Bachelor,22.4,IT,Junior,0.3,4,-1.7,0.85,2,3.6,1.83,25,0.73,57,1,0,0,1,11.1,5.0,3.7,0,Low,100.0,Medium
+EMP1655,24,Female,Bachelor,1.6,Operations,Junior,3.0,4,-3.9,0.33,4,4.4,3.67,42,0.93,54,1,1,2,1,8.1,3.3,4.1,0,Low,100.0,Medium
+EMP1656,48,Male,MBA,20.4,Sales,Senior,0.6,8,3.4,0.57,9,3.1,3.03,28,0.71,17,2,0,5,1,7.5,4.0,5.0,0,Upper Middle,100.0,Medium
+EMP1657,50,Male,MBA,22.6,Marketing,Lead,5.4,4,4.4,0.78,8,3.6,2.71,20,0.64,39,0,0,1,0,7.4,4.6,4.8,0,Middle,100.0,High
+EMP1658,53,Female,Master,14.4,IT,Mid,2.5,3,-2.4,0.69,6,4.3,3.86,40,0.75,0,6,0,1,1,8.6,3.1,4.0,1,Upper Middle,100.0,Medium
+EMP1659,40,Male,Bachelor,12.5,Customer Support,Mid,2.8,2,9.1,0.86,4,4.5,3.95,16,0.54,33,1,1,2,1,9.8,3.9,2.9,0,Middle,100.0,Low
+EMP1660,42,Male,Bachelor,13.7,IT,Junior,0.5,5,-0.1,0.69,3,3.8,2.31,5,0.52,33,4,0,3,0,9.4,5.0,3.0,0,Middle,100.0,Medium
+EMP1661,26,Female,Master,2.9,Sales,Senior,1.2,3,9.2,0.48,2,3.6,1.89,34,0.76,12,1,0,1,2,7.4,3.5,4.7,0,Upper Middle,100.0,Medium
+EMP1662,39,Male,Master,15.6,Finance,Senior,1.9,5,-1.7,0.36,2,3.0,1.36,35,0.71,31,1,0,0,0,7.3,4.7,3.6,0,Upper Middle,100.0,Medium
+EMP1663,49,Female,Bachelor,22.8,Operations,Junior,2.9,8,-8.6,0.91,3,4.3,3.04,31,0.71,13,3,0,2,0,9.6,3.7,3.8,1,Upper Middle,100.0,Medium
+EMP1664,43,Male,Bachelor,16.5,Customer Support,Junior,0.2,5,3.5,0.87,4,4.8,1.15,18,0.79,42,0,0,4,0,10.5,5.0,3.1,0,Upper Middle,100.0,High
+EMP1665,42,Male,Master,15.9,Marketing,Senior,6.6,6,2.7,0.49,2,5.0,3.13,28,0.8,31,0,1,6,0,8.0,2.5,4.2,1,Middle,100.0,Medium
+EMP1666,27,Male,Bachelor,3.8,Customer Support,Mid,4.4,9,1.7,0.74,1,4.2,4.58,26,0.58,52,2,0,3,2,9.5,3.9,4.7,0,High,100.0,Medium
+EMP1667,22,Other,Bachelor,0.9,IT,Junior,0.6,5,-1.7,0.76,7,3.9,2.54,24,0.3,4,0,0,2,3,6.6,2.6,5.0,0,Upper Middle,100.0,Medium
+EMP1668,26,Female,Bachelor,3.7,Finance,Mid,3.5,4,1.3,0.53,5,3.3,2.3,39,0.79,14,1,0,4,3,7.3,3.2,3.6,1,Middle,100.0,Medium
+EMP1669,33,Other,Master,9.2,R&D,Mid,1.5,8,-1.1,0.62,6,2.6,5.6,20,0.52,20,0,0,0,0,7.1,3.2,4.4,0,Upper Middle,100.0,Low
+EMP1670,47,Female,MBA,21.6,Operations,Mid,1.2,5,-0.0,0.72,6,4.0,4.96,31,0.67,36,2,0,2,2,8.7,3.6,3.8,0,Upper Middle,100.0,Low
+EMP1671,55,Male,Diploma,18.3,R&D,Senior,0.8,6,5.7,0.89,4,5.0,2.01,38,0.66,32,3,0,0,1,8.0,2.8,4.5,0,Middle,100.0,High
+EMP1672,35,Female,Master,11.2,Operations,Senior,1.7,9,2.4,0.91,1,4.8,3.18,31,0.54,35,0,0,1,0,8.5,3.7,3.9,0,Middle,100.0,Medium
+EMP1673,47,Female,Master,12.9,Marketing,Mid,2.6,5,4.5,0.93,6,4.7,3.43,38,0.79,18,0,0,4,1,9.5,4.2,3.3,0,Middle,100.0,High
+EMP1674,48,Female,Bachelor,15.5,HR,Lead,1.1,4,0.3,0.7,5,4.1,3.26,33,0.83,0,1,1,1,1,7.5,2.6,4.8,1,Low,100.0,Medium
+EMP1675,30,Male,Master,5.1,Operations,Mid,2.0,2,-0.2,0.64,6,4.2,5.36,31,0.57,16,3,0,3,2,8.3,3.3,4.0,0,Low,100.0,Low
+EMP1676,47,Female,Bachelor,23.1,HR,Senior,2.4,2,-4.3,0.77,7,2.2,3.11,31,0.65,51,1,0,4,0,6.7,5.0,3.7,0,Upper Middle,100.0,Low
+EMP1677,43,Male,Master,18.2,R&D,Mid,2.5,9,-0.4,0.9,5,4.4,3.31,33,0.7,18,1,1,3,0,9.5,4.1,4.0,0,Middle,100.0,High
+EMP1678,51,Male,Bachelor,22.5,Operations,Lead,0.1,6,-15.1,0.91,6,3.5,3.9,25,0.85,31,0,0,2,3,9.4,2.3,3.4,0,Low,100.0,Low
+EMP1679,38,Female,Bachelor,13.0,Marketing,Lead,3.9,4,-1.5,0.43,4,3.4,4.55,18,0.65,29,0,0,2,1,8.6,2.7,4.2,0,Middle,100.0,Low
+EMP1680,47,Female,Bachelor,17.7,Sales,Junior,1.2,6,1.1,0.72,4,3.7,4.22,36,0.67,31,0,0,2,0,8.3,4.0,3.8,0,Middle,100.0,Medium
+EMP1681,57,Male,Bachelor,31.4,Marketing,Lead,0.6,5,4.3,0.46,4,3.7,3.7,37,0.68,7,1,0,6,0,7.6,3.9,3.3,0,Upper Middle,100.0,Low
+EMP1682,22,Male,Bachelor,0.6,Marketing,Senior,0.6,4,0.2,0.84,1,3.4,0.97,30,0.84,41,2,0,7,0,6.7,3.3,5.0,0,Middle,100.0,Medium
+EMP1683,29,Female,Bachelor,4.7,Sales,Senior,1.3,2,3.2,0.65,3,3.9,2.37,24,0.67,26,2,0,2,1,8.5,5.0,3.2,0,Middle,100.0,Medium
+EMP1684,56,Female,Diploma,16.9,Sales,Junior,4.4,6,-9.4,0.67,6,3.5,4.07,16,0.55,65,2,0,2,0,9.0,5.0,4.1,0,Middle,100.0,Medium
+EMP1685,36,Female,Bachelor,11.9,Finance,Senior,1.0,4,1.2,0.84,6,4.0,3.33,29,0.67,22,1,0,1,0,10.4,3.6,3.9,0,Upper Middle,100.0,Medium
+EMP1686,43,Other,Master,16.9,Operations,Senior,2.8,5,-6.9,0.37,2,2.9,4.07,17,0.72,44,1,0,0,4,7.8,4.5,3.2,0,High,100.0,Low
+EMP1687,35,Female,MBA,8.3,R&D,Mid,0.2,10,-4.5,0.65,5,3.8,5.45,16,0.75,22,0,0,4,1,8.5,4.5,3.7,0,Upper Middle,100.0,Low
+EMP1688,47,Male,Diploma,10.7,Finance,Lead,1.3,8,0.6,0.46,2,3.1,1.47,28,0.81,59,0,0,2,1,9.4,4.6,3.0,0,Middle,100.0,Low
+EMP1689,49,Female,Master,22.9,Sales,Junior,9.6,6,7.9,0.59,5,3.5,4.48,22,0.91,40,0,1,3,1,9.5,3.3,5.0,0,Upper Middle,100.0,Medium
+EMP1690,44,Male,MBA,9.3,HR,Junior,2.9,5,3.4,0.83,8,4.0,2.57,31,0.59,7,3,0,2,1,7.5,5.0,3.7,1,Middle,100.0,High
+EMP1691,35,Male,Bachelor,10.5,R&D,Mid,0.5,2,1.6,0.86,5,2.8,4.22,27,0.83,51,1,0,1,0,7.9,3.7,3.8,0,Low,100.0,Low
+EMP1692,45,Female,Bachelor,21.2,HR,Mid,1.4,8,1.4,0.92,8,3.3,2.95,23,0.55,40,2,0,1,1,7.6,4.1,5.0,0,Middle,100.0,Medium
+EMP1693,23,Male,Bachelor,1.2,Marketing,Senior,0.5,3,-2.1,0.77,5,4.3,5.77,14,0.72,21,6,0,2,1,7.2,3.8,3.3,0,Middle,100.0,Low
+EMP1694,47,Other,Master,13.5,IT,Junior,1.1,8,-1.2,0.79,2,2.9,3.17,21,0.79,2,1,0,1,0,9.8,3.7,4.8,0,Middle,100.0,Medium
+EMP1695,35,Female,Master,10.5,Marketing,Lead,3.0,5,3.6,0.6,4,5.0,2.17,21,0.55,47,2,0,2,2,8.3,4.0,4.3,0,Middle,100.0,High
+EMP1696,28,Female,Bachelor,5.7,Marketing,Junior,3.0,7,-5.4,0.34,3,4.7,3.55,18,0.4,56,3,0,1,2,8.1,2.9,2.5,0,Middle,100.0,Low
+EMP1697,24,Female,Bachelor,2.0,IT,Junior,0.5,6,4.5,0.68,4,3.6,3.42,25,0.88,46,1,1,3,0,8.5,2.2,3.6,0,Upper Middle,100.0,Low
+EMP1698,44,Female,Master,20.3,Operations,Junior,5.1,7,-0.4,0.72,5,3.3,4.48,19,0.75,42,1,0,0,2,8.3,3.6,4.2,1,Middle,100.0,Medium
+EMP1699,39,Female,Bachelor,7.7,Sales,Mid,1.8,7,5.6,0.68,3,4.0,3.58,27,0.7,37,1,0,3,0,8.0,3.1,3.9,0,High,100.0,Medium
+EMP1700,56,Female,Master,22.8,HR,Lead,1.0,3,6.3,0.81,4,2.9,6.22,30,0.78,45,0,0,2,0,7.4,4.2,3.9,0,Middle,100.0,Low
+EMP1701,36,Male,Master,11.4,Marketing,Senior,1.4,6,-6.9,0.74,2,2.5,2.86,21,0.65,24,0,0,1,0,9.9,4.1,3.5,0,Middle,100.0,Low
+EMP1702,46,Female,Master,20.8,IT,Senior,1.9,6,-1.4,0.58,5,3.6,2.87,31,0.62,0,0,1,2,0,7.6,3.8,3.4,0,Low,100.0,Low
+EMP1703,49,Male,Master,13.7,Finance,Junior,1.6,8,-2.8,0.77,6,3.8,2.21,17,0.9,40,0,1,3,3,7.2,5.0,3.7,0,Middle,100.0,High
+EMP1704,31,Female,MBA,8.0,Marketing,Mid,1.3,4,-7.6,0.82,4,4.0,3.11,19,0.56,34,2,0,1,0,8.1,3.8,5.0,0,High,100.0,Medium
+EMP1705,38,Female,Bachelor,11.5,HR,Mid,1.4,3,-3.7,0.82,5,3.5,3.3,27,0.86,6,2,0,0,0,10.6,2.6,3.3,0,Upper Middle,100.0,Low
+EMP1706,43,Female,Master,13.2,Sales,Mid,0.4,6,13.7,0.77,7,4.8,3.37,33,0.84,0,2,0,2,1,7.3,3.6,3.6,0,Middle,100.0,Medium
+EMP1707,47,Male,Master,12.1,Marketing,Junior,3.4,8,4.5,0.84,7,2.9,3.09,35,0.69,29,0,0,0,0,9.0,4.7,3.9,0,Middle,100.0,Medium
+EMP1708,46,Male,Bachelor,20.8,Marketing,Senior,1.6,5,11.1,0.53,2,3.1,2.21,41,0.6,26,3,0,2,0,7.9,2.3,2.9,0,Middle,100.0,Low
+EMP1709,38,Female,Bachelor,8.1,Operations,Mid,0.3,6,5.6,0.69,9,4.2,1.85,25,0.82,24,2,0,2,2,8.5,3.7,4.2,1,Low,100.0,Medium
+EMP1710,34,Male,Bachelor,7.2,Customer Support,Senior,2.9,5,-2.2,0.45,6,3.1,2.51,27,0.68,37,2,1,2,2,9.2,4.3,3.0,1,Upper Middle,100.0,Low
+EMP1711,41,Male,Bachelor,10.9,IT,Mid,5.4,7,-0.4,0.82,2,3.1,4.48,20,0.78,16,2,1,1,0,6.3,5.0,3.1,0,Middle,100.0,Low
+EMP1712,46,Male,Master,20.9,Finance,Junior,5.9,3,4.4,0.82,3,4.0,4.76,18,0.69,39,1,1,0,1,7.2,4.8,3.1,1,Middle,100.0,Medium
+EMP1713,25,Other,MBA,2.9,Finance,Senior,0.9,6,3.7,0.77,5,3.2,2.9,30,0.71,39,0,0,5,1,9.2,3.9,2.8,0,Middle,100.0,Low
+EMP1714,31,Female,Bachelor,8.0,R&D,Junior,0.3,4,-1.4,0.5,5,3.8,1.78,22,0.52,0,1,0,0,1,8.3,4.2,4.8,1,Low,100.0,Medium
+EMP1715,24,Male,Bachelor,1.6,Sales,Senior,1.5,7,-6.0,0.77,3,3.4,2.89,38,0.86,27,1,0,4,2,8.4,2.3,4.3,0,Upper Middle,100.0,Medium
+EMP1716,39,Male,Diploma,12.8,R&D,Mid,0.2,5,17.9,0.82,6,3.3,5.72,16,0.77,31,1,0,1,0,9.0,3.0,4.5,1,Low,100.0,Low
+EMP1717,57,Male,Bachelor,24.7,HR,Junior,5.4,5,0.8,0.8,4,2.4,4.3,32,0.63,40,1,0,3,0,7.2,4.3,4.5,0,Middle,100.0,Medium
+EMP1718,43,Female,Bachelor,18.0,Sales,Lead,0.4,8,-0.1,0.67,5,4.0,3.72,20,0.55,37,3,0,5,2,9.4,3.9,3.8,0,Upper Middle,100.0,Medium
+EMP1719,55,Female,Master,29.0,Marketing,Mid,0.6,2,2.1,0.65,4,3.0,4.25,21,0.68,0,1,0,3,2,9.1,4.0,3.9,0,Middle,100.0,Low
+EMP1720,29,Male,Master,3.2,Customer Support,Junior,1.0,3,0.3,0.56,4,3.8,5.0,32,0.35,30,5,0,1,1,8.5,3.8,4.6,1,Middle,100.0,Medium
+EMP1721,40,Male,Bachelor,14.0,Marketing,Mid,1.0,6,2.1,0.52,6,3.5,1.5,23,0.43,24,4,0,3,1,8.7,3.8,5.0,1,Middle,100.0,High
+EMP1722,27,Male,Bachelor,2.6,Finance,Junior,3.2,3,7.9,0.89,0,3.8,2.49,24,0.62,45,1,0,1,3,9.5,3.9,3.0,0,High,100.0,Medium
+EMP1723,47,Female,Bachelor,17.5,HR,Senior,1.2,6,0.9,0.93,2,3.8,2.31,22,0.64,9,1,0,2,3,7.5,3.0,5.0,0,Upper Middle,100.0,Medium
+EMP1724,55,Female,Master,18.5,IT,Senior,0.4,5,-4.3,0.46,8,4.0,3.76,42,0.75,28,3,0,2,3,8.9,3.6,3.0,0,High,100.0,Low
+EMP1725,27,Male,Master,3.3,HR,Lead,0.6,1,0.7,0.69,5,3.4,3.21,23,0.82,42,1,1,4,1,10.1,2.8,3.6,0,Upper Middle,100.0,Low
+EMP1726,54,Male,Bachelor,19.0,Marketing,Mid,1.4,4,-0.8,0.83,5,4.8,3.98,28,0.9,40,0,0,1,0,8.9,3.3,4.0,1,Middle,100.0,High
+EMP1727,43,Male,Master,15.6,IT,Mid,0.3,4,8.6,0.86,12,2.6,2.34,26,0.72,26,0,0,3,0,8.0,4.8,4.0,0,Middle,100.0,Medium
+EMP1728,42,Other,MBA,11.9,HR,Senior,1.9,2,7.4,0.39,3,3.7,4.78,30,0.73,47,1,0,0,2,10.8,3.7,5.0,0,Upper Middle,100.0,Medium
+EMP1729,27,Male,Bachelor,4.6,Customer Support,Junior,1.7,4,2.0,0.76,6,4.5,2.91,23,0.59,16,0,0,1,5,8.5,4.3,4.6,0,Middle,100.0,High
+EMP1730,27,Female,Bachelor,3.6,Customer Support,Mid,2.5,6,-4.9,0.84,3,4.2,3.9,26,0.64,40,5,0,3,1,9.7,3.9,4.2,0,Middle,100.0,High
+EMP1731,25,Female,Master,1.7,HR,Mid,5.6,7,-4.6,0.51,3,3.2,4.55,31,0.49,42,2,1,1,2,7.7,3.5,4.6,0,High,100.0,Medium
+EMP1732,51,Male,Bachelor,23.8,IT,Junior,4.9,3,1.6,0.86,3,3.3,4.45,21,0.7,6,3,0,4,1,9.4,3.0,4.1,0,Low,100.0,Low
+EMP1733,32,Male,Bachelor,6.0,Marketing,Mid,5.8,4,3.2,0.79,8,3.2,3.47,37,0.84,49,2,0,4,0,7.6,3.5,3.4,0,Middle,100.0,Low
+EMP1734,51,Male,Master,18.5,HR,Senior,0.6,5,-0.4,0.77,3,4.3,4.07,37,0.71,2,2,0,3,0,8.6,3.9,4.2,0,Upper Middle,100.0,Medium
+EMP1735,52,Female,MBA,23.0,IT,Senior,0.3,5,-0.9,0.59,2,3.4,5.26,33,0.58,34,1,0,3,1,7.5,4.3,3.9,0,Upper Middle,100.0,Medium
+EMP1736,45,Female,MBA,13.6,Operations,Junior,0.7,5,-1.5,0.91,0,4.1,3.67,29,0.81,20,3,0,3,2,10.3,3.9,3.3,0,Middle,100.0,Medium
+EMP1737,30,Female,Master,3.9,Customer Support,Junior,4.5,6,1.4,0.88,6,4.1,2.05,5,0.74,44,1,0,2,2,8.0,4.3,4.8,1,Middle,100.0,High
+EMP1738,24,Female,Master,1.8,Operations,Junior,7.2,1,-10.4,0.73,4,5.0,3.76,31,0.79,33,2,0,1,0,7.0,2.6,3.9,0,Low,100.0,Medium
+EMP1739,52,Male,Bachelor,27.0,Marketing,Senior,3.9,4,-4.0,0.25,5,4.1,2.95,25,0.72,57,2,0,2,1,8.3,4.5,3.1,1,Middle,100.0,Medium
+EMP1740,57,Other,Master,26.0,IT,Junior,0.2,6,-1.6,0.53,6,3.3,0.5,26,0.76,46,1,1,3,0,8.8,2.9,3.2,0,Middle,100.0,Low
+EMP1741,45,Female,Bachelor,17.7,Operations,Senior,5.9,7,7.5,0.72,3,2.9,3.6,13,0.52,30,0,0,0,1,8.2,4.6,4.3,0,Upper Middle,100.0,Medium
+EMP1742,52,Male,Bachelor,22.2,IT,Junior,1.1,9,-2.6,0.85,1,3.7,3.15,32,0.64,47,1,0,4,3,7.3,4.2,4.6,0,Middle,100.0,High
+EMP1743,27,Other,Master,3.0,HR,Mid,0.0,4,2.4,0.55,3,3.8,4.5,16,0.58,26,0,0,3,2,9.3,2.3,4.2,0,Upper Middle,100.0,Low
+EMP1744,23,Female,Master,1.2,Marketing,Mid,1.2,5,2.6,0.72,3,2.4,2.02,29,0.38,11,1,0,0,0,9.6,4.4,4.2,1,Upper Middle,100.0,Medium
+EMP1745,41,Female,Bachelor,15.5,Operations,Senior,0.1,4,8.0,0.77,6,3.4,1.04,35,0.52,21,0,0,4,2,6.4,4.6,3.3,1,Middle,100.0,Medium
+EMP1746,49,Female,MBA,12.6,R&D,Junior,1.6,5,7.8,0.87,4,4.1,3.22,24,0.61,26,0,0,5,0,7.2,4.8,4.0,0,Middle,100.0,Medium
+EMP1747,32,Female,Bachelor,5.9,HR,Senior,0.8,5,1.2,0.62,3,3.5,3.49,38,0.54,0,0,0,1,2,8.0,3.2,3.7,1,Middle,100.0,Low
+EMP1748,25,Female,Bachelor,2.2,Customer Support,Junior,1.3,6,-0.9,0.85,7,4.6,3.12,22,0.57,50,0,1,1,1,7.6,3.9,3.8,0,Upper Middle,100.0,High
+EMP1749,36,Male,Bachelor,9.2,R&D,Senior,1.9,4,-1.8,0.78,1,2.8,3.03,33,0.71,26,0,0,1,2,8.8,4.4,3.8,0,High,100.0,Medium
+EMP1750,27,Male,Master,5.3,R&D,Senior,4.1,3,0.3,0.72,8,4.4,1.61,18,0.79,43,1,0,1,3,10.2,4.4,3.4,0,Middle,100.0,Medium
+EMP1751,51,Other,Master,13.0,Sales,Junior,2.2,6,-0.7,0.94,3,4.5,2.82,36,0.74,31,1,1,2,0,7.8,4.1,4.4,0,Upper Middle,100.0,High
+EMP1752,23,Male,Bachelor,1.3,Sales,Senior,1.1,7,4.3,0.75,5,4.6,2.55,35,0.48,3,1,0,3,3,9.9,3.5,3.2,0,Middle,100.0,Medium
+EMP1753,36,Male,Master,7.3,Marketing,Mid,3.4,2,3.6,0.5,5,2.8,4.39,32,0.62,29,0,0,1,2,6.6,4.6,3.0,0,Upper Middle,100.0,Low
+EMP1754,32,Male,Bachelor,9.7,Operations,Junior,4.7,7,4.5,0.86,1,4.1,3.49,25,0.75,26,2,0,1,3,8.7,4.6,3.4,1,Middle,100.0,Medium
+EMP1755,29,Male,Master,3.7,Operations,Mid,0.3,7,7.8,0.75,5,3.4,2.64,17,0.63,17,0,0,0,0,7.5,3.7,4.5,1,Upper Middle,100.0,Medium
+EMP1756,47,Female,Bachelor,15.6,Operations,Junior,1.5,6,10.8,0.72,3,2.9,5.24,25,0.6,22,1,0,1,2,8.7,3.2,4.1,1,Upper Middle,100.0,Low
+EMP1757,26,Other,Bachelor,3.8,IT,Senior,0.7,4,2.1,0.44,4,3.6,2.65,37,0.69,28,1,0,3,0,6.3,3.2,2.7,0,Upper Middle,100.0,Low
+EMP1758,27,Male,Diploma,4.5,HR,Senior,0.1,4,7.0,0.8,6,3.3,3.73,29,0.86,0,0,0,2,0,6.8,4.9,4.3,0,Upper Middle,100.0,High
+EMP1759,47,Male,Bachelor,15.9,Operations,Junior,2.2,5,-0.3,0.94,5,4.5,2.78,16,0.92,34,0,0,4,1,8.7,4.6,3.9,1,Middle,100.0,High
+EMP1760,25,Male,Bachelor,2.3,HR,Mid,4.0,4,7.4,0.76,2,4.3,5.12,19,0.63,38,2,0,2,0,7.5,3.8,3.6,0,Middle,100.0,Medium
+EMP1761,40,Female,Master,11.4,Marketing,Senior,0.4,4,6.8,0.61,3,3.1,3.11,38,0.58,36,2,0,5,1,7.8,3.6,3.7,1,Middle,100.0,Medium
+EMP1762,41,Female,Diploma,10.6,R&D,Lead,3.3,2,6.5,0.76,3,3.4,3.15,32,0.5,23,2,1,2,1,10.2,2.4,3.0,0,Middle,100.0,Low
+EMP1763,54,Male,Bachelor,16.6,Operations,Mid,3.8,7,2.0,0.99,6,3.6,2.82,18,0.71,59,1,0,4,2,8.4,3.7,4.0,0,Middle,100.0,Medium
+EMP1764,41,Female,Bachelor,12.8,Marketing,Lead,4.9,6,-1.8,0.84,6,3.8,3.26,14,0.65,36,1,0,3,1,9.2,2.8,3.0,0,Middle,100.0,Low
+EMP1765,33,Female,Bachelor,6.4,Operations,Mid,0.6,7,-5.5,0.73,3,4.6,4.56,23,0.84,21,0,0,1,3,7.4,3.9,3.7,1,Upper Middle,100.0,Medium
+EMP1766,22,Female,Master,0.5,Sales,Mid,4.7,5,1.3,0.62,3,4.4,4.1,13,0.81,8,1,0,3,0,6.7,4.7,3.7,0,Middle,100.0,Medium
+EMP1767,47,Other,Bachelor,18.9,Finance,Senior,0.8,7,9.2,0.59,4,3.9,3.04,27,0.81,6,0,0,1,1,8.1,3.0,4.4,1,Middle,100.0,Low
+EMP1768,35,Male,Master,12.4,Marketing,Mid,1.6,6,-0.0,0.81,2,3.7,5.21,48,0.52,34,1,0,1,1,6.6,4.0,3.9,0,Upper Middle,100.0,Medium
+EMP1769,32,Female,Diploma,7.7,Operations,Mid,0.1,4,5.4,0.6,4,2.7,4.13,15,0.61,40,2,0,2,0,7.4,4.6,4.4,0,Middle,100.0,Low
+EMP1770,57,Female,Bachelor,15.8,Customer Support,Mid,0.1,5,5.7,0.9,6,4.8,2.43,27,0.62,30,1,0,3,0,8.5,4.0,3.1,0,Middle,100.0,Medium
+EMP1771,34,Female,Bachelor,5.7,Finance,Senior,2.5,3,0.1,0.92,6,3.6,1.21,38,0.7,27,1,0,0,2,8.1,3.4,3.8,0,Upper Middle,100.0,Medium
+EMP1772,24,Female,Bachelor,2.6,Marketing,Senior,1.2,2,8.1,0.87,7,5.0,2.46,34,0.57,23,1,0,1,0,8.6,3.8,4.3,0,Middle,100.0,High
+EMP1773,54,Female,Bachelor,18.1,Customer Support,Mid,0.6,6,-13.0,0.66,6,4.0,3.54,27,0.84,36,0,1,2,1,8.9,4.6,4.8,1,Middle,100.0,High
+EMP1774,27,Female,MBA,2.7,Customer Support,Mid,0.4,4,-4.6,0.81,2,5.0,3.78,27,0.7,16,1,0,2,5,6.9,4.0,3.1,0,Middle,100.0,Medium
+EMP1775,31,Male,Bachelor,7.0,IT,Mid,2.2,8,-3.1,0.78,6,4.3,4.77,19,0.6,28,2,1,2,2,7.2,3.8,3.3,0,Middle,100.0,Low
+EMP1776,26,Female,Bachelor,3.6,Customer Support,Mid,0.0,9,-2.6,0.93,5,2.9,1.58,26,0.94,29,0,0,3,1,5.8,4.7,4.3,1,Middle,100.0,High
+EMP1777,44,Other,Master,16.7,Operations,Junior,3.3,8,3.2,0.77,3,3.5,2.43,30,0.67,37,0,0,4,2,7.8,4.2,5.0,0,Low,100.0,High
+EMP1778,31,Other,Bachelor,5.3,IT,Senior,0.2,7,3.0,0.59,6,3.8,1.47,37,0.42,15,2,1,2,0,9.0,2.8,4.1,0,Middle,100.0,Medium
+EMP1779,23,Male,Master,0.8,Sales,Mid,0.4,1,3.5,0.46,5,3.3,1.26,23,0.72,12,0,0,1,3,9.8,4.3,3.1,0,Upper Middle,100.0,Low
+EMP1780,34,Male,Bachelor,11.5,Operations,Mid,1.0,4,4.5,0.86,10,3.6,2.18,26,0.66,29,1,0,5,0,8.4,4.6,3.1,0,Low,100.0,Low
+EMP1781,23,Male,MBA,1.1,R&D,Junior,1.3,3,-3.3,0.73,6,2.9,3.48,20,0.38,31,1,0,3,4,9.7,2.8,4.0,0,Low,100.0,Low
+EMP1782,41,Female,Diploma,14.8,Customer Support,Junior,0.9,7,-4.6,0.81,5,3.9,4.0,30,0.77,28,1,1,4,1,8.6,2.0,4.2,0,Low,100.0,Medium
+EMP1783,22,Female,Master,0.8,Sales,Lead,0.8,7,3.5,0.66,3,4.1,1.77,34,0.72,0,1,0,2,0,8.3,3.0,3.7,0,Middle,100.0,Medium
+EMP1784,30,Male,Diploma,6.3,Finance,Mid,6.6,8,-1.7,0.37,4,3.2,1.95,33,0.6,33,0,0,1,1,7.5,3.7,3.1,0,Middle,100.0,Low
+EMP1785,38,Female,Bachelor,9.5,Marketing,Junior,2.1,3,-6.4,0.78,4,5.0,0.69,19,0.63,69,1,1,2,2,5.6,4.6,4.7,1,Middle,100.0,High
+EMP1786,30,Female,Bachelor,4.8,Customer Support,Mid,0.0,8,6.4,0.9,1,3.9,3.28,29,0.48,43,0,0,1,0,9.5,3.1,3.7,0,High,100.0,Low
+EMP1787,32,Female,Master,7.7,HR,Mid,1.1,2,8.5,0.71,7,3.3,2.05,23,0.38,0,0,0,2,0,8.1,4.2,4.3,0,Middle,100.0,Medium
+EMP1788,36,Female,Master,12.5,Sales,Junior,4.2,4,9.3,0.82,4,2.8,5.16,36,0.35,22,0,0,1,1,9.7,1.5,2.7,0,Middle,100.0,Low
+EMP1789,45,Female,Bachelor,21.0,HR,Mid,0.7,4,2.4,0.7,5,3.9,3.53,27,0.72,25,0,0,3,1,7.2,3.9,4.7,0,High,100.0,Medium
+EMP1790,56,Female,Bachelor,15.9,Customer Support,Mid,0.2,3,4.6,0.88,5,3.7,2.78,16,0.82,23,1,1,1,0,10.9,3.5,3.4,1,Low,100.0,Medium
+EMP1791,51,Male,Bachelor,14.3,HR,Mid,2.8,3,8.3,0.82,2,4.4,2.17,26,0.84,8,1,0,2,0,7.9,5.0,4.8,0,Upper Middle,100.0,High
+EMP1792,52,Female,Bachelor,27.0,Customer Support,Mid,1.9,2,-1.7,0.86,3,3.8,1.06,32,0.77,14,2,0,4,1,7.4,2.3,4.3,1,Middle,100.0,Medium
+EMP1793,26,Female,Bachelor,3.8,Marketing,Mid,1.7,4,7.1,0.76,2,3.1,1.22,30,0.63,43,0,0,5,2,8.0,3.8,2.9,0,Upper Middle,100.0,Low
+EMP1794,35,Female,Master,11.8,Finance,Lead,0.1,8,2.9,0.65,10,5.0,2.19,24,0.9,40,0,0,2,2,8.4,2.3,4.1,0,Upper Middle,100.0,Medium
+EMP1795,32,Female,Bachelor,5.5,Marketing,Mid,0.3,8,6.1,0.74,5,4.2,2.09,23,0.61,26,0,0,1,2,8.1,3.4,5.0,0,Middle,100.0,High
+EMP1796,30,Female,Bachelor,6.2,Operations,Junior,1.9,3,2.4,0.82,1,3.7,1.7,20,0.57,43,1,0,1,0,7.6,2.4,3.5,0,Middle,100.0,Low
+EMP1797,55,Male,Master,25.5,Sales,Junior,0.5,1,8.0,0.73,2,4.0,3.49,25,0.47,17,1,0,1,1,6.2,5.0,5.0,0,Middle,100.0,High
+EMP1798,33,Female,Master,8.9,HR,Mid,1.4,4,2.6,0.6,10,4.2,3.67,21,0.68,23,0,0,0,1,7.3,3.5,4.2,1,High,100.0,Medium
+EMP1799,56,Male,MBA,21.1,Marketing,Senior,1.6,7,-5.9,0.79,7,2.9,2.4,36,0.55,22,4,0,2,0,9.4,3.6,4.8,0,Middle,100.0,Medium
+EMP1800,56,Male,Master,14.3,Customer Support,Junior,0.7,10,8.8,0.6,3,4.0,5.52,21,0.53,3,0,0,0,3,7.2,3.8,4.0,0,High,100.0,Low
+EMP1801,22,Female,Bachelor,0.7,Marketing,Senior,5.9,3,-3.2,0.61,6,3.6,0.73,29,0.46,24,0,0,0,0,6.3,2.9,3.8,0,Upper Middle,100.0,Medium
+EMP1802,43,Other,MBA,11.6,Marketing,Junior,3.7,3,7.8,0.88,1,4.3,3.08,28,0.81,54,0,0,4,2,7.0,4.6,5.0,0,Middle,100.0,High
+EMP1803,50,Male,Master,18.1,Sales,Mid,2.6,5,1.0,0.93,5,3.4,2.72,36,0.3,52,1,0,0,1,8.1,4.3,4.4,0,Upper Middle,100.0,High
+EMP1804,29,Male,Bachelor,7.0,Finance,Senior,0.2,5,7.4,0.56,3,3.5,2.28,37,0.83,30,0,0,3,3,7.4,4.5,3.7,0,Low,100.0,Medium
+EMP1805,32,Female,Master,6.6,R&D,Mid,0.2,3,7.2,0.85,8,5.0,2.09,34,0.89,25,0,0,1,2,7.9,2.8,4.2,0,Middle,100.0,High
+EMP1806,35,Male,MBA,11.5,Marketing,Mid,1.4,7,3.7,0.64,7,4.8,2.99,31,0.73,56,1,0,2,0,7.3,4.7,3.5,0,Middle,100.0,High
+EMP1807,51,Female,Bachelor,14.8,Sales,Junior,0.4,5,4.0,0.73,5,1.6,2.71,20,0.45,24,1,0,2,0,9.3,4.6,4.0,0,Middle,100.0,Low
+EMP1808,56,Female,Bachelor,25.8,HR,Senior,7.7,3,3.6,0.38,5,4.7,2.49,19,0.75,20,2,0,0,2,8.7,3.6,4.7,1,Middle,100.0,Medium
+EMP1809,42,Female,Bachelor,18.7,Customer Support,Junior,0.3,7,-8.6,0.91,4,3.8,1.31,21,0.95,43,0,0,3,0,10.6,4.5,3.8,0,Middle,100.0,High
+EMP1810,26,Male,Bachelor,2.3,Operations,Senior,1.3,4,2.1,0.95,8,3.4,0.9,34,0.49,1,1,0,4,2,7.8,4.0,3.3,0,Middle,100.0,Medium
+EMP1811,40,Male,Bachelor,7.7,R&D,Junior,0.9,4,-4.1,0.93,5,3.2,2.62,29,0.51,26,3,0,2,0,7.9,2.5,3.2,0,Upper Middle,100.0,Low
+EMP1812,35,Female,Master,8.6,IT,Senior,2.0,4,2.4,0.87,2,3.2,2.48,35,0.59,27,0,0,0,1,9.5,3.7,4.0,0,High,100.0,Medium
+EMP1813,47,Female,Bachelor,11.6,R&D,Mid,0.3,6,-4.2,0.61,4,3.4,2.74,36,0.66,36,2,0,2,0,8.6,3.4,3.3,0,Upper Middle,100.0,Medium
+EMP1814,25,Male,Diploma,3.1,Customer Support,Senior,1.1,3,-4.4,0.7,6,3.1,2.86,22,0.55,19,2,0,3,1,7.2,3.9,2.9,0,Upper Middle,100.0,Low
+EMP1815,46,Female,Master,21.4,R&D,Mid,0.6,7,9.5,0.6,4,3.0,2.32,28,0.9,25,1,0,3,0,8.8,4.6,3.1,0,Middle,100.0,Low
+EMP1816,46,Male,Master,15.4,Customer Support,Lead,4.4,4,6.8,0.84,5,3.2,2.72,28,0.73,29,0,0,0,1,8.6,2.5,4.7,0,Low,100.0,Medium
+EMP1817,39,Female,MBA,9.5,Sales,Junior,0.1,4,1.5,0.78,4,4.1,1.89,25,0.65,24,0,0,1,0,6.2,3.4,3.8,0,Low,100.0,Medium
+EMP1818,29,Male,Bachelor,4.9,IT,Junior,4.9,2,2.4,0.75,5,3.9,4.98,24,0.63,25,2,0,1,0,7.5,3.1,3.9,0,Middle,100.0,Low
+EMP1819,35,Other,Bachelor,10.7,Marketing,Mid,3.6,5,0.3,0.77,6,4.3,1.96,37,0.64,41,1,0,1,1,8.4,3.2,3.2,0,Middle,100.0,Medium
+EMP1820,53,Male,Master,12.9,Marketing,Junior,0.7,8,4.3,0.61,6,3.9,2.52,28,0.46,37,2,0,6,3,9.8,3.1,3.5,0,Middle,100.0,Low
+EMP1821,54,Male,MBA,22.9,R&D,Junior,3.1,5,-1.9,0.67,2,3.0,2.06,28,0.63,36,4,1,1,0,9.0,3.9,3.5,0,High,100.0,Medium
+EMP1822,44,Male,Master,16.3,Sales,Lead,0.1,2,6.5,0.58,2,4.2,2.04,22,0.67,2,2,0,3,0,7.6,4.2,3.7,1,Middle,100.0,Medium
+EMP1823,36,Male,Bachelor,10.8,IT,Lead,6.8,2,0.2,0.71,4,3.2,3.03,33,0.52,35,1,0,2,0,7.4,4.1,2.7,0,Middle,100.0,Low
+EMP1824,54,Female,Diploma,17.2,Marketing,Mid,1.5,3,-0.6,0.67,1,4.4,2.87,20,0.54,15,0,0,2,0,9.1,3.9,4.7,0,Upper Middle,100.0,Medium
+EMP1825,46,Other,Bachelor,18.9,HR,Lead,0.7,5,1.6,0.61,3,3.1,2.4,32,0.57,60,0,0,2,0,5.5,4.3,3.9,1,Middle,100.0,Medium
+EMP1826,38,Male,MBA,7.6,Finance,Mid,0.9,9,-1.5,0.85,9,3.4,2.63,32,0.83,28,1,0,2,3,7.3,5.0,4.0,0,Middle,100.0,High
+EMP1827,54,Male,Diploma,16.5,Finance,Junior,0.1,4,3.1,0.91,4,3.6,2.06,25,0.88,25,2,0,1,1,9.8,3.9,4.5,0,High,100.0,Medium
+EMP1828,23,Female,Bachelor,1.7,Marketing,Senior,9.1,5,-1.2,0.91,7,4.4,3.52,31,0.59,52,1,0,3,0,8.5,4.6,4.5,1,Middle,100.0,High
+EMP1829,35,Female,Master,10.8,IT,Senior,0.1,4,3.8,0.79,3,4.0,5.67,29,0.82,47,0,0,1,0,7.4,4.6,3.5,0,Upper Middle,100.0,Medium
+EMP1830,27,Female,Bachelor,2.4,Operations,Lead,2.1,5,7.6,0.64,8,3.9,1.86,28,0.67,24,2,0,4,1,6.9,5.0,4.3,0,High,100.0,High
+EMP1831,27,Male,Bachelor,3.1,Marketing,Junior,1.2,3,-2.1,0.78,5,5.0,3.51,28,0.59,9,1,0,3,0,9.1,4.2,4.3,0,Middle,100.0,High
+EMP1832,24,Male,Master,1.5,Operations,Senior,5.9,5,0.8,0.58,5,2.6,3.06,28,0.3,0,1,0,2,0,8.3,3.1,4.1,1,Low,100.0,Low
+EMP1833,28,Female,Master,3.7,Operations,Junior,0.6,4,3.8,0.91,6,3.2,3.87,29,0.55,11,2,0,1,1,8.0,4.0,4.6,0,Upper Middle,100.0,Medium
+EMP1834,29,Male,Diploma,4.2,Customer Support,Junior,1.5,8,-0.7,0.71,6,3.1,3.91,28,0.79,33,3,0,2,0,8.6,4.0,4.5,1,Upper Middle,100.0,Medium
+EMP1835,36,Female,Master,6.5,Customer Support,Junior,1.3,4,3.8,0.89,7,2.7,3.27,19,0.58,26,0,0,3,1,8.4,4.5,4.4,0,Low,100.0,Medium
+EMP1836,50,Male,Bachelor,18.3,IT,Lead,2.4,6,4.3,0.86,6,3.4,2.95,27,0.83,13,1,0,4,1,8.3,3.1,4.9,1,Middle,100.0,High
+EMP1837,54,Female,MBA,25.3,Operations,Senior,0.1,4,6.9,0.74,3,4.4,2.44,30,0.74,22,1,0,3,1,6.7,4.8,3.9,1,Middle,100.0,High
+EMP1838,51,Male,Diploma,21.1,HR,Senior,0.4,1,-1.5,0.75,9,3.5,2.01,29,0.78,55,1,0,5,1,7.1,3.8,3.9,0,Upper Middle,100.0,Medium
+EMP1839,48,Female,Bachelor,19.9,IT,Mid,0.5,7,-3.2,0.91,2,3.7,2.87,36,0.78,46,1,0,2,2,9.0,4.5,4.5,1,Middle,100.0,High
+EMP1840,57,Female,Diploma,15.9,Marketing,Mid,2.7,8,-0.0,0.61,3,2.7,1.33,33,0.72,56,0,0,2,3,8.8,4.0,3.8,0,Middle,100.0,Medium
+EMP1841,50,Female,Bachelor,25.4,R&D,Junior,0.4,6,-3.3,0.67,2,3.3,2.23,21,0.78,17,0,0,3,2,8.6,3.9,4.2,1,Middle,100.0,Medium
+EMP1842,54,Male,MBA,27.0,HR,Mid,1.7,5,4.3,0.58,4,3.6,4.44,27,0.9,41,0,0,3,2,7.6,4.0,3.5,1,Middle,100.0,Medium
+EMP1843,48,Female,Bachelor,21.7,Sales,Mid,0.5,2,-4.3,0.9,6,4.3,3.13,26,0.7,39,1,0,2,1,9.0,4.3,2.3,0,High,100.0,Medium
+EMP1844,54,Female,Bachelor,26.8,Finance,Senior,4.0,9,13.2,0.74,2,2.7,4.16,28,0.87,51,0,0,3,3,7.8,5.0,4.3,0,High,100.0,Medium
+EMP1845,25,Female,Bachelor,3.5,Marketing,Mid,5.7,5,8.0,0.93,6,3.6,4.91,28,0.62,28,2,0,4,0,9.6,2.2,2.8,0,Low,100.0,Low
+EMP1846,43,Female,Master,14.8,Marketing,Junior,1.5,1,1.6,0.94,6,4.7,2.77,33,0.68,15,1,0,1,0,7.4,4.2,3.4,0,Middle,100.0,Medium
+EMP1847,23,Female,Bachelor,1.0,Marketing,Junior,0.9,4,5.8,0.61,5,3.6,3.27,29,0.55,14,2,0,3,0,7.6,3.8,4.5,0,Low,100.0,Medium
+EMP1848,31,Female,Bachelor,7.1,HR,Junior,0.5,4,-6.7,0.58,5,2.4,2.61,38,0.5,28,1,1,3,0,8.0,3.7,4.5,0,Middle,100.0,Medium
+EMP1849,26,Male,Master,3.9,Sales,Mid,0.1,4,14.1,0.89,4,4.8,1.94,30,0.76,29,1,0,1,0,9.1,1.9,4.7,0,Middle,100.0,High
+EMP1850,31,Female,MBA,7.7,R&D,Lead,0.6,4,-1.5,0.78,2,4.4,1.76,21,0.66,32,0,0,4,0,8.2,4.3,2.5,0,Middle,100.0,Medium
+EMP1851,54,Female,Bachelor,21.8,IT,Senior,2.1,4,0.9,0.25,6,4.5,4.1,24,0.89,6,2,0,1,2,8.2,3.7,4.1,1,Low,100.0,Medium
+EMP1852,34,Male,Bachelor,5.6,Customer Support,Senior,1.5,6,-7.8,0.71,4,2.7,3.27,33,0.82,49,0,0,1,3,7.8,3.1,3.7,0,Middle,100.0,Low
+EMP1853,52,Male,Bachelor,18.2,Sales,Mid,5.8,10,3.9,0.7,8,5.0,5.4,15,0.54,6,0,1,3,0,8.5,3.8,4.6,0,Low,100.0,Medium
+EMP1854,57,Male,Bachelor,31.0,HR,Mid,1.0,5,-4.0,0.84,3,3.4,4.26,17,0.67,49,0,1,1,0,8.1,3.6,4.9,0,Middle,100.0,Medium
+EMP1855,45,Female,MBA,16.6,Marketing,Junior,2.4,2,2.0,0.51,3,3.5,2.05,28,0.52,23,0,0,0,0,7.3,2.4,3.0,0,Middle,100.0,Low
+EMP1856,36,Female,MBA,10.0,Finance,Senior,1.3,2,-1.2,0.97,5,3.4,4.09,36,0.9,58,0,0,1,1,8.3,3.9,3.9,1,Middle,100.0,Medium
+EMP1857,50,Female,Master,15.5,Marketing,Senior,1.4,4,-3.9,0.84,4,4.6,2.6,38,0.75,0,0,0,2,1,8.4,4.3,4.5,0,Low,100.0,High
+EMP1858,29,Female,Bachelor,4.7,IT,Junior,0.6,3,-2.5,0.98,3,3.8,4.58,26,0.8,47,0,0,4,1,10.8,3.4,3.7,0,Upper Middle,100.0,Medium
+EMP1859,26,Male,Master,4.2,Operations,Mid,1.2,4,2.6,0.82,4,4.2,2.37,36,0.55,12,3,1,0,2,7.5,4.0,5.0,0,Upper Middle,100.0,High
+EMP1860,50,Male,Master,21.3,Finance,Mid,1.3,2,-4.9,0.27,4,4.0,1.63,29,0.65,10,0,0,1,0,7.3,3.9,3.6,0,Middle,100.0,Medium
+EMP1861,25,Male,MBA,3.2,Marketing,Mid,2.5,6,-2.2,0.7,7,3.8,1.97,16,0.85,54,1,0,3,0,8.5,4.6,3.7,0,Middle,100.0,Medium
+EMP1862,33,Male,Master,7.5,R&D,Lead,5.6,5,4.8,0.74,5,3.2,2.03,28,0.8,40,1,0,3,0,7.1,3.7,3.1,0,Low,100.0,Medium
+EMP1863,23,Male,Master,1.4,Finance,Mid,0.8,11,14.5,0.43,3,5.0,1.91,23,0.48,4,1,0,0,1,7.0,4.4,4.0,0,Middle,100.0,Medium
+EMP1864,48,Male,Master,14.2,Operations,Mid,0.1,5,3.9,0.45,6,2.9,2.26,35,0.64,31,2,0,0,1,6.6,3.5,1.8,0,Upper Middle,100.0,Low
+EMP1865,52,Female,Bachelor,23.3,Customer Support,Junior,1.4,4,-3.1,0.79,4,4.2,4.11,28,0.71,50,2,0,1,0,7.3,5.0,3.7,1,Middle,100.0,High
+EMP1866,57,Female,Diploma,22.1,Sales,Junior,1.6,6,-0.3,0.43,5,4.2,5.33,18,0.9,37,3,0,7,1,7.4,3.5,4.8,0,Middle,100.0,Low
+EMP1867,57,Other,Master,22.4,HR,Junior,0.4,3,1.7,0.87,1,4.7,1.27,16,0.71,28,1,0,3,0,6.8,3.3,2.9,0,High,100.0,Medium
+EMP1868,47,Other,Master,18.8,Customer Support,Junior,2.9,4,-0.2,0.78,2,4.9,4.64,28,0.47,46,2,0,3,2,7.9,3.7,2.8,0,Upper Middle,100.0,Low
+EMP1869,48,Female,Bachelor,23.4,Marketing,Senior,8.4,5,6.0,0.81,4,3.8,2.38,9,0.82,34,1,1,4,0,5.6,3.2,4.7,1,Middle,100.0,High
+EMP1870,26,Male,Master,2.2,IT,Senior,5.8,3,2.6,0.73,5,4.3,3.45,24,0.51,1,1,0,4,2,8.7,2.8,4.8,1,Middle,100.0,Medium
+EMP1871,41,Female,Master,16.2,Sales,Junior,0.4,2,6.0,0.82,7,5.0,0.85,30,0.52,30,2,0,3,2,7.6,4.4,3.0,0,Middle,100.0,High
+EMP1872,32,Female,Bachelor,6.0,Customer Support,Senior,4.2,6,-0.1,0.54,3,3.9,3.68,20,0.58,36,2,0,0,0,7.7,1.3,5.0,1,Upper Middle,100.0,Low
+EMP1873,31,Male,Bachelor,6.2,Marketing,Junior,2.4,7,8.1,0.82,9,3.2,0.5,36,0.67,32,1,0,3,1,8.8,3.2,4.2,1,Low,100.0,Medium
+EMP1874,27,Male,Master,2.5,Sales,Mid,1.2,8,0.7,0.97,2,3.6,3.41,38,0.74,22,1,0,1,0,8.6,2.7,4.6,0,Low,100.0,Medium
+EMP1875,29,Female,Master,4.4,Customer Support,Junior,1.6,3,-3.4,0.83,3,3.0,3.33,20,0.76,35,1,1,3,0,7.5,3.9,3.3,0,Low,100.0,Low
+EMP1876,44,Male,Master,15.0,IT,Mid,3.8,6,12.4,0.39,6,4.2,3.25,26,0.33,31,1,0,1,0,8.7,2.0,4.9,0,Middle,100.0,Low
+EMP1877,47,Female,Bachelor,11.1,Marketing,Junior,1.3,6,-7.6,0.6,5,4.6,2.04,36,0.74,0,0,0,3,0,9.9,4.2,3.7,0,Middle,100.0,High
+EMP1878,33,Female,Master,7.7,Operations,Mid,0.9,8,-2.2,0.9,7,3.8,3.71,28,0.76,7,1,0,0,2,7.1,4.3,3.7,0,Upper Middle,100.0,Medium
+EMP1879,47,Male,Bachelor,22.5,Operations,Mid,1.4,6,-1.6,0.84,2,2.8,3.51,17,0.74,33,0,0,1,0,9.0,2.5,4.2,0,High,100.0,Low
+EMP1880,34,Male,Bachelor,5.9,IT,Lead,1.7,5,14.0,0.9,7,4.6,2.73,27,0.58,40,1,1,0,2,7.0,4.0,3.6,1,Upper Middle,100.0,Medium
+EMP1881,39,Male,Bachelor,14.1,Finance,Junior,0.4,8,10.5,0.59,7,2.7,3.87,21,0.74,16,2,0,7,2,9.5,4.2,2.8,1,Low,100.0,Low
+EMP1882,46,Male,Bachelor,15.1,IT,Junior,4.6,10,9.0,0.54,2,2.8,2.88,37,0.84,40,2,0,1,0,7.4,4.6,4.0,0,Middle,100.0,Medium
+EMP1883,54,Male,Bachelor,24.0,Finance,Junior,2.2,4,-0.2,0.74,5,3.8,3.69,33,0.64,36,1,0,3,0,7.4,2.6,3.7,0,Low,100.0,Low
+EMP1884,33,Female,Bachelor,6.4,Marketing,Mid,2.0,6,13.6,0.65,4,4.1,2.84,25,0.44,25,1,0,3,3,9.5,2.5,3.4,0,Low,100.0,Low
+EMP1885,57,Male,Bachelor,17.3,Customer Support,Junior,0.2,4,3.3,0.67,5,4.2,3.28,29,0.73,35,3,0,5,0,9.0,5.0,4.8,0,Middle,100.0,High
+EMP1886,25,Female,Bachelor,1.9,Finance,Senior,1.9,2,6.4,0.95,5,3.9,3.75,18,0.76,34,2,1,0,1,7.5,3.1,5.0,0,Upper Middle,100.0,Medium
+EMP1887,26,Male,Master,2.2,Marketing,Mid,0.3,6,2.4,0.75,4,5.0,2.48,22,0.45,42,1,0,2,1,8.3,3.4,3.3,0,Upper Middle,100.0,Medium
+EMP1888,29,Other,Bachelor,3.9,Marketing,Mid,0.2,4,1.3,0.74,6,3.9,1.4,40,0.86,43,0,1,1,0,7.4,4.3,4.0,0,Upper Middle,100.0,High
+EMP1889,49,Male,Bachelor,20.5,R&D,Mid,1.5,5,0.2,0.95,5,4.6,3.36,28,0.7,11,0,0,2,3,6.4,2.9,3.6,0,Middle,100.0,Medium
+EMP1890,52,Male,MBA,26.1,HR,Junior,1.0,7,0.5,0.81,5,4.5,4.55,35,0.86,16,1,0,3,3,8.4,3.6,5.0,0,Middle,100.0,High
+EMP1891,30,Female,Bachelor,7.3,Marketing,Junior,1.8,4,4.5,0.71,3,3.0,3.39,30,0.6,52,2,0,2,1,7.8,4.5,4.2,0,High,100.0,Medium
+EMP1892,50,Female,Master,21.5,Finance,Mid,0.2,5,3.3,0.47,2,3.8,3.41,39,0.69,42,0,0,3,0,7.2,2.7,4.5,0,Upper Middle,100.0,Low
+EMP1893,35,Male,Bachelor,6.4,HR,Mid,1.1,9,1.3,0.71,5,5.0,2.95,12,0.76,38,2,0,1,2,9.6,3.4,4.7,0,Middle,100.0,Medium
+EMP1894,43,Female,Bachelor,12.0,HR,Junior,0.4,7,9.0,0.89,4,3.5,3.96,26,0.72,41,1,0,2,0,7.2,2.9,4.0,1,Middle,100.0,Low
+EMP1895,32,Female,Master,6.1,Marketing,Junior,8.7,3,-13.3,0.67,2,3.4,2.76,41,0.74,46,1,0,3,1,8.4,3.2,3.8,0,Low,100.0,Medium
+EMP1896,44,Female,Master,12.1,IT,Lead,1.6,4,4.0,0.53,6,4.0,2.41,36,0.63,30,1,0,3,0,9.4,4.7,5.0,1,Upper Middle,100.0,High
+EMP1897,22,Male,MBA,0.7,IT,Junior,2.3,7,5.1,0.63,4,3.6,4.44,39,0.87,22,0,0,0,1,7.9,4.9,4.4,0,Low,100.0,Medium
+EMP1898,42,Male,Master,14.0,Operations,Senior,0.8,2,7.2,0.85,4,3.3,2.31,28,0.88,37,0,0,2,0,7.4,4.0,3.3,1,Middle,100.0,Low
+EMP1899,47,Female,Diploma,15.0,HR,Senior,0.2,3,1.2,0.78,5,3.6,4.16,24,0.67,28,2,0,1,1,8.5,4.2,3.4,0,Middle,100.0,Low
+EMP1900,57,Female,Bachelor,20.8,Marketing,Mid,7.4,5,2.5,0.78,3,4.9,4.44,20,0.71,53,2,0,3,0,8.7,4.2,3.6,0,Upper Middle,100.0,Medium
+EMP1901,44,Male,Bachelor,18.7,R&D,Junior,0.7,1,6.4,0.78,6,3.8,3.74,19,0.69,53,2,0,1,2,9.2,3.3,4.7,0,Low,100.0,Medium
+EMP1902,22,Female,Bachelor,0.8,IT,Junior,1.1,3,9.0,0.86,4,3.0,1.38,34,0.65,42,0,0,1,0,10.3,4.0,4.9,0,Low,100.0,High
+EMP1903,36,Female,Bachelor,8.3,R&D,Senior,2.1,5,-0.0,0.63,4,2.8,3.04,32,0.63,8,1,1,2,1,7.7,2.8,5.0,1,Upper Middle,100.0,Medium
+EMP1904,42,Male,Master,18.0,Marketing,Senior,0.1,8,2.8,0.91,4,5.0,2.74,27,0.52,10,0,1,1,1,8.4,3.0,3.4,0,Middle,100.0,Medium
+EMP1905,30,Female,Master,7.9,Marketing,Senior,3.3,4,9.9,0.83,4,3.7,2.36,32,0.85,7,0,0,2,3,6.8,3.7,4.0,0,Middle,100.0,Medium
+EMP1906,30,Male,Bachelor,5.1,Customer Support,Lead,1.5,4,-9.1,0.74,3,4.2,3.19,29,0.61,31,3,1,2,1,8.9,3.0,3.6,1,High,100.0,Medium
+EMP1907,31,Female,Diploma,5.8,HR,Senior,0.7,4,-2.0,0.67,5,3.4,4.0,36,0.35,43,0,0,2,2,8.4,2.8,3.8,0,Upper Middle,100.0,Low
+EMP1908,47,Female,MBA,17.0,Customer Support,Junior,0.1,7,8.8,0.49,5,4.1,2.4,36,0.48,23,1,0,2,1,8.0,3.2,4.6,1,Middle,100.0,Medium
+EMP1909,56,Other,Bachelor,30.5,R&D,Junior,0.4,6,7.0,0.91,8,4.9,2.78,19,0.81,18,1,0,2,0,7.5,4.7,3.9,0,Upper Middle,100.0,High
+EMP1910,46,Male,Bachelor,21.0,Customer Support,Senior,4.5,5,4.1,0.57,7,3.4,2.69,30,0.51,30,2,0,2,1,7.8,5.0,4.8,1,Low,100.0,High
+EMP1911,47,Male,Bachelor,11.7,Operations,Junior,2.3,3,-0.7,0.71,5,4.2,4.51,15,0.36,15,2,0,0,1,8.5,3.8,3.5,0,High,100.0,Low
+EMP1912,32,Male,Bachelor,6.6,HR,Junior,0.6,6,-2.9,0.75,1,2.9,2.67,29,0.72,32,1,0,0,2,7.1,4.3,4.4,0,High,100.0,Medium
+EMP1913,23,Male,Bachelor,1.4,Sales,Senior,0.1,7,-1.5,0.66,5,5.0,1.4,33,0.72,24,0,0,1,0,7.9,3.3,3.6,0,Middle,100.0,Medium
+EMP1914,28,Male,Master,4.6,Customer Support,Mid,2.3,3,9.2,0.79,5,4.1,0.95,17,0.73,17,0,0,4,0,8.2,2.1,2.6,0,Middle,100.0,Low
+EMP1915,39,Other,Bachelor,8.9,R&D,Lead,1.7,5,-1.6,0.92,7,3.6,3.47,25,0.69,30,3,0,2,2,6.5,3.1,3.2,0,Upper Middle,100.0,Low
+EMP1916,48,Male,Bachelor,22.4,IT,Senior,1.0,3,2.0,0.98,3,3.7,2.01,28,0.45,42,0,0,1,0,7.0,3.6,4.0,0,Middle,100.0,Medium
+EMP1917,55,Male,Diploma,25.1,IT,Junior,0.9,4,-2.3,0.98,6,3.5,3.87,30,0.47,4,3,0,1,2,7.5,3.9,5.0,0,Middle,100.0,High
+EMP1918,48,Female,Master,22.1,IT,Lead,0.5,7,5.7,0.67,6,3.6,1.27,26,0.42,31,2,0,1,4,9.9,3.7,3.6,0,Middle,100.0,Low
+EMP1919,38,Male,Diploma,14.1,Finance,Junior,2.2,4,-1.2,0.7,3,2.2,2.3,19,0.68,0,2,1,1,1,7.3,3.6,3.8,0,Middle,100.0,Low
+EMP1920,45,Female,Bachelor,18.6,Marketing,Mid,7.1,2,1.0,1.0,5,3.8,1.27,28,0.93,24,2,0,1,0,8.1,3.3,4.2,1,Middle,100.0,High
+EMP1921,46,Male,Bachelor,15.5,HR,Mid,0.4,4,-6.9,0.46,7,3.8,3.56,15,0.96,39,0,0,1,1,7.1,4.1,3.5,0,Middle,100.0,Low
+EMP1922,28,Female,Master,4.9,IT,Junior,1.8,8,-6.6,0.73,4,4.2,3.84,26,0.71,44,1,0,2,2,7.3,2.7,3.6,0,Middle,100.0,Medium
+EMP1923,27,Male,Bachelor,2.9,Sales,Mid,1.1,7,1.5,0.58,3,3.5,3.44,24,0.62,20,2,1,2,0,6.6,4.4,4.0,1,Upper Middle,100.0,Medium
+EMP1924,45,Male,Bachelor,17.7,IT,Junior,1.2,2,-5.1,0.36,5,3.4,1.59,27,0.88,19,1,0,2,0,8.9,3.3,3.6,0,Middle,100.0,Low
+EMP1925,54,Other,Master,16.2,Operations,Mid,0.6,4,12.0,0.83,4,3.9,2.03,24,0.3,24,1,0,2,0,6.7,5.0,2.7,0,Middle,100.0,Medium
+EMP1926,50,Male,Master,21.7,Marketing,Mid,3.5,8,-8.8,0.68,3,2.8,3.3,16,0.92,10,0,1,3,1,9.2,3.5,3.4,0,Low,100.0,Low
+EMP1927,43,Female,Bachelor,11.3,R&D,Senior,1.3,5,-2.5,0.95,5,4.0,0.81,25,0.44,31,5,0,1,1,8.7,3.4,4.3,1,Middle,100.0,High
+EMP1928,47,Male,Bachelor,11.9,Marketing,Senior,1.6,4,1.6,0.68,5,2.6,2.69,35,0.47,12,0,0,0,1,8.1,3.3,4.4,0,Upper Middle,100.0,Low
+EMP1929,49,Male,Bachelor,13.5,Customer Support,Junior,0.7,1,-0.3,0.59,7,4.7,4.97,38,0.67,37,1,0,0,1,9.2,3.4,4.8,0,Middle,100.0,Medium
+EMP1930,42,Female,Bachelor,8.4,R&D,Mid,0.4,7,-4.0,0.86,3,4.4,2.77,48,0.66,17,0,0,1,0,11.5,4.3,4.8,0,Middle,100.0,High
+EMP1931,28,Male,Bachelor,5.3,R&D,Mid,0.2,5,-3.3,0.85,4,3.3,1.06,42,0.35,23,0,0,4,2,8.7,3.8,3.3,0,Upper Middle,100.0,Medium
+EMP1932,38,Female,Bachelor,13.0,Customer Support,Junior,2.5,7,-3.5,0.52,6,4.4,2.21,18,0.56,36,0,1,2,0,7.0,4.6,3.4,1,Middle,100.0,Medium
+EMP1933,41,Other,Bachelor,13.1,HR,Senior,0.4,7,0.1,0.82,8,4.0,2.18,25,0.59,38,1,0,1,2,9.8,4.2,3.4,0,Middle,100.0,Medium
+EMP1934,41,Female,Diploma,9.6,Customer Support,Senior,2.3,3,11.3,0.9,5,3.2,5.78,28,0.63,37,2,0,0,0,8.4,3.8,3.8,0,Low,100.0,Low
+EMP1935,43,Other,Master,9.7,Finance,Junior,1.0,6,1.9,0.82,7,2.5,5.17,27,0.78,32,2,0,2,0,10.5,4.1,3.5,1,Middle,100.0,Low
+EMP1936,49,Male,Master,11.5,R&D,Mid,1.1,5,7.4,0.57,3,4.1,3.95,29,0.78,11,0,0,5,0,7.6,4.8,3.8,0,Upper Middle,100.0,Medium
+EMP1937,28,Male,Bachelor,3.4,R&D,Junior,1.3,7,4.0,0.86,6,3.3,2.55,47,0.76,27,2,0,1,0,9.6,4.3,3.3,0,Middle,100.0,Medium
+EMP1938,22,Male,Bachelor,0.8,Customer Support,Mid,0.9,5,7.1,0.82,8,4.7,4.56,19,0.69,25,2,0,5,0,8.2,4.0,4.4,0,Middle,100.0,Medium
+EMP1939,53,Female,Bachelor,16.7,HR,Junior,0.2,5,-12.5,0.7,6,3.9,1.53,22,0.66,21,2,0,1,1,11.1,4.1,3.2,1,Middle,100.0,Medium
+EMP1940,34,Other,Bachelor,7.5,IT,Lead,0.7,3,-0.0,0.68,4,3.4,4.4,41,0.76,29,2,0,1,0,7.9,2.9,3.2,0,Low,100.0,Low
+EMP1941,51,Male,Bachelor,13.6,Operations,Senior,2.2,6,8.0,0.91,5,5.0,4.21,23,0.63,14,0,1,3,1,11.5,5.0,4.3,0,Low,100.0,High
+EMP1942,44,Female,Master,11.8,Sales,Mid,2.2,6,-1.4,0.75,5,4.3,2.8,31,0.52,27,1,1,6,0,8.7,4.2,4.4,0,Middle,100.0,High
+EMP1943,40,Male,Master,12.5,HR,Mid,0.7,4,10.3,0.41,1,1.3,4.48,36,0.58,23,0,0,1,1,9.1,4.3,3.7,1,Low,100.0,Low
+EMP1944,53,Female,Master,22.5,Finance,Lead,1.2,5,8.9,0.56,3,3.6,2.42,32,0.65,21,2,0,5,1,10.1,3.8,4.5,0,Upper Middle,100.0,High
+EMP1945,51,Female,Bachelor,15.7,HR,Mid,0.4,6,-0.8,0.83,6,2.9,1.36,30,0.52,10,3,0,1,1,7.3,2.0,4.5,0,High,100.0,Low
+EMP1946,50,Other,Diploma,12.4,Marketing,Junior,0.5,7,-1.0,0.77,2,3.3,4.27,36,0.75,10,2,0,2,1,9.3,3.6,5.0,0,Low,100.0,Medium
+EMP1947,50,Female,Bachelor,17.3,IT,Mid,0.0,6,-3.6,0.3,2,3.8,2.89,21,0.69,49,1,0,4,0,7.9,3.9,4.4,1,Upper Middle,100.0,Medium
+EMP1948,51,Male,Bachelor,15.5,IT,Senior,4.5,8,-1.6,0.73,6,4.1,3.78,24,0.44,30,0,0,2,0,8.4,3.1,5.0,1,Middle,100.0,Medium
+EMP1949,37,Male,Bachelor,8.2,R&D,Senior,0.5,6,-4.7,0.62,3,4.1,5.37,32,0.76,57,0,0,1,0,8.3,3.1,3.9,1,Upper Middle,100.0,Medium
+EMP1950,40,Male,Master,16.7,IT,Senior,0.5,3,3.6,0.45,3,4.7,2.06,11,0.69,58,2,0,3,1,8.8,3.5,4.9,1,Low,100.0,High
+EMP1951,39,Male,Diploma,12.7,IT,Senior,0.7,8,-5.8,0.76,3,4.3,2.81,39,0.65,48,1,0,1,1,8.8,4.4,4.9,0,Upper Middle,100.0,High
+EMP1952,22,Male,Bachelor,0.7,Customer Support,Lead,0.3,2,4.5,0.91,5,4.3,5.04,30,0.95,7,3,0,1,1,7.6,4.8,3.8,0,High,100.0,Medium
+EMP1953,35,Female,MBA,8.5,IT,Lead,2.0,6,4.6,0.77,4,4.0,3.87,29,0.79,51,1,0,1,0,8.3,3.9,3.4,1,Upper Middle,100.0,Low
+EMP1954,23,Female,MBA,1.2,IT,Junior,0.2,7,-6.8,0.57,3,4.8,2.09,15,0.55,26,0,0,0,1,5.6,3.3,3.5,0,Upper Middle,100.0,Medium
+EMP1955,49,Female,Bachelor,18.8,Sales,Mid,0.3,5,9.2,0.73,10,3.7,1.76,18,0.75,24,1,1,0,1,9.3,3.5,4.2,1,Low,100.0,Medium
+EMP1956,51,Male,Bachelor,22.4,Finance,Senior,2.1,5,4.1,0.5,6,3.7,2.31,25,0.51,21,0,0,1,0,10.1,3.9,3.1,0,Middle,100.0,Low
+EMP1957,25,Female,Bachelor,3.0,R&D,Senior,0.8,5,5.2,0.79,3,2.6,2.04,34,0.86,22,1,1,2,0,8.4,4.0,3.6,0,Upper Middle,100.0,Low
+EMP1958,22,Female,Diploma,0.5,Customer Support,Mid,2.5,1,-2.3,0.95,3,4.6,3.31,11,0.59,34,1,0,1,1,6.4,4.1,4.7,0,Middle,100.0,High
+EMP1959,29,Male,Bachelor,5.2,IT,Junior,1.6,7,4.6,0.67,3,3.8,3.1,34,0.63,65,1,0,2,0,9.0,3.4,4.4,1,Middle,100.0,Medium
+EMP1960,50,Female,Master,17.6,R&D,Senior,0.6,4,7.1,0.81,8,5.0,3.36,25,0.81,2,3,0,1,0,7.4,4.2,2.3,0,Low,100.0,Low
+EMP1961,24,Female,Bachelor,2.5,Finance,Senior,2.1,4,1.0,0.81,5,3.6,1.91,26,0.83,59,1,0,1,0,8.4,4.2,3.0,1,Middle,100.0,Medium
+EMP1962,53,Male,Master,22.9,Customer Support,Junior,0.2,6,11.5,0.92,1,4.0,2.91,30,0.71,52,3,0,0,0,9.0,3.5,5.0,0,Middle,100.0,High
+EMP1963,31,Female,Bachelor,6.7,Operations,Mid,1.5,6,1.7,0.78,7,4.3,0.5,30,0.5,25,1,1,2,1,8.8,2.4,4.7,0,High,100.0,High
+EMP1964,31,Female,Master,4.6,IT,Junior,1.1,4,7.2,0.9,1,3.1,3.19,22,0.76,20,0,0,1,1,9.4,3.1,3.5,0,Upper Middle,100.0,Low
+EMP1965,40,Male,MBA,13.4,R&D,Mid,0.6,3,3.0,0.46,4,4.2,4.53,33,0.56,6,1,0,1,0,8.4,5.0,2.9,0,Middle,100.0,Medium
+EMP1966,55,Other,MBA,15.6,HR,Junior,1.9,4,4.4,0.83,3,3.9,1.15,9,0.38,13,0,0,5,3,8.4,2.4,3.0,0,Middle,100.0,Low
+EMP1967,54,Female,MBA,18.8,Customer Support,Mid,4.1,4,-6.9,0.84,2,3.7,3.63,24,0.7,18,1,0,0,0,9.0,4.9,4.3,1,Middle,100.0,High
+EMP1968,44,Female,Bachelor,10.8,Customer Support,Mid,13.6,5,3.4,0.64,5,4.7,2.21,29,0.76,26,0,1,3,0,8.1,2.4,5.0,0,Low,100.0,High
+EMP1969,49,Female,Master,20.9,R&D,Mid,1.9,2,-2.2,0.67,4,3.3,4.04,25,0.75,28,2,0,1,1,7.4,3.2,5.0,0,Upper Middle,100.0,Medium
+EMP1970,53,Male,Bachelor,16.1,IT,Senior,1.0,7,-2.7,0.89,5,4.1,3.21,13,0.71,40,0,0,1,3,8.7,3.5,2.8,0,Middle,100.0,Low
+EMP1971,28,Female,Bachelor,4.2,Marketing,Senior,0.5,7,10.2,0.89,2,4.9,3.53,34,0.66,38,4,0,1,1,7.0,5.0,3.7,1,Middle,100.0,High
+EMP1972,50,Female,Master,24.6,Sales,Junior,0.6,6,0.4,0.65,4,3.4,3.08,18,0.6,32,1,0,4,1,8.1,3.8,3.3,0,Low,100.0,Low
+EMP1973,29,Male,Bachelor,4.0,HR,Junior,1.3,6,-3.5,0.47,3,3.7,4.73,27,0.57,27,0,0,2,1,6.7,3.6,4.0,0,Middle,100.0,Low
+EMP1974,22,Female,Master,0.7,HR,Senior,0.9,4,-0.3,0.8,6,5.0,3.45,29,0.84,46,1,0,2,2,7.6,3.1,3.0,0,Middle,100.0,Medium
+EMP1975,24,Female,Diploma,1.8,Marketing,Junior,4.9,2,-5.0,0.55,4,4.2,2.08,28,0.56,41,0,0,2,0,7.6,4.2,3.5,0,Middle,100.0,Medium
+EMP1976,45,Female,Bachelor,9.8,IT,Lead,0.9,1,8.7,0.81,2,3.5,3.13,37,0.78,35,2,0,4,1,7.1,3.4,3.3,0,Upper Middle,100.0,Low
+EMP1977,44,Male,Master,18.3,Customer Support,Senior,0.9,4,-2.0,0.9,7,4.5,2.52,28,0.81,22,4,0,4,2,9.4,3.6,4.3,1,Middle,100.0,High
+EMP1978,29,Female,Bachelor,3.5,Customer Support,Mid,1.0,2,4.1,0.79,4,3.5,3.21,31,0.76,46,3,1,2,1,9.3,3.5,3.5,0,Middle,100.0,Low
+EMP1979,24,Male,Bachelor,1.9,Sales,Lead,3.6,5,8.3,0.71,8,2.8,2.45,28,0.78,41,2,0,4,0,9.6,4.4,3.6,0,Upper Middle,100.0,Medium
+EMP1980,54,Male,Bachelor,22.5,HR,Junior,2.1,2,-1.0,0.83,6,4.9,2.12,33,0.66,24,0,1,1,1,8.0,4.4,4.3,0,Upper Middle,100.0,High
+EMP1981,49,Male,Diploma,20.0,Sales,Mid,1.9,5,4.2,0.47,6,3.1,3.26,39,0.63,0,1,0,1,1,7.7,3.1,5.0,1,Upper Middle,100.0,Medium
+EMP1982,29,Male,MBA,6.0,HR,Senior,0.8,6,-3.7,0.85,4,5.0,3.07,29,0.74,30,1,0,1,1,9.1,3.3,5.0,0,Upper Middle,100.0,High
+EMP1983,55,Female,MBA,17.9,IT,Mid,3.4,8,13.7,0.87,5,3.6,4.38,34,0.34,17,3,0,2,0,8.3,3.2,4.2,0,Low,100.0,Medium
+EMP1984,56,Female,Diploma,14.2,Operations,Lead,0.1,8,6.2,0.75,5,5.0,2.46,40,0.54,39,1,1,5,4,8.3,3.9,3.8,0,High,100.0,High
+EMP1985,53,Male,Bachelor,24.4,HR,Junior,4.1,5,0.5,0.68,5,2.9,0.5,39,0.66,31,1,0,2,0,5.4,4.5,4.8,0,Low,100.0,High
+EMP1986,45,Female,Bachelor,16.0,Operations,Mid,1.4,4,-2.4,0.94,4,4.6,2.53,25,0.89,1,1,0,1,0,9.0,4.0,4.7,0,Middle,100.0,High
+EMP1987,35,Female,Master,11.5,HR,Mid,1.0,4,0.9,0.63,4,4.2,0.89,36,0.5,33,1,0,3,0,8.9,2.0,4.5,0,Low,100.0,Medium
+EMP1988,53,Female,Bachelor,25.9,Customer Support,Senior,1.4,6,-0.2,0.5,2,4.5,3.54,30,0.83,55,0,0,3,0,8.2,4.4,2.8,0,High,100.0,Low
+EMP1989,37,Male,Bachelor,13.1,Finance,Junior,2.2,8,11.3,0.83,3,4.6,0.82,37,0.77,26,3,0,3,1,9.1,2.7,4.7,1,Middle,100.0,High
+EMP1990,25,Female,Bachelor,2.6,IT,Mid,0.0,3,-4.6,0.83,3,3.6,1.72,33,0.56,28,2,0,0,0,8.9,3.2,4.2,0,Middle,100.0,High
+EMP1991,42,Other,Master,11.9,Marketing,Senior,4.1,6,2.2,0.77,5,3.0,2.53,30,0.7,23,3,0,2,1,7.4,4.0,3.3,0,Low,100.0,Medium
+EMP1992,35,Female,Master,11.1,Operations,Junior,1.2,8,1.4,0.67,6,3.9,5.01,31,0.57,29,2,1,0,0,8.0,3.7,3.4,0,Low,100.0,Low
+EMP1993,52,Male,Bachelor,19.4,Marketing,Senior,0.8,5,0.9,0.7,4,4.1,1.61,30,0.48,53,4,0,5,0,7.1,4.5,4.3,1,Middle,100.0,High
+EMP1994,39,Male,Bachelor,8.9,IT,Mid,0.3,3,1.0,0.83,2,3.6,3.02,30,0.88,45,2,0,2,1,9.8,3.3,2.1,0,Low,100.0,Low
+EMP1995,28,Female,Master,5.8,R&D,Senior,1.2,6,0.9,0.93,7,4.1,3.75,27,0.47,19,2,0,3,2,9.3,3.0,3.8,1,Middle,100.0,Low
+EMP1996,31,Other,Master,8.4,Marketing,Senior,1.4,6,5.9,0.61,5,4.1,4.93,26,0.67,27,2,0,6,0,7.3,3.6,3.4,0,Upper Middle,100.0,Low
+EMP1997,28,Female,Bachelor,4.4,IT,Junior,1.0,4,4.5,0.69,7,3.3,4.01,42,0.64,28,2,1,1,2,8.9,4.6,3.4,1,Middle,100.0,Medium
+EMP1998,54,Female,Master,14.4,Customer Support,Mid,2.3,9,3.6,0.49,4,4.2,4.42,32,0.44,35,0,1,3,0,8.5,4.3,3.6,0,Upper Middle,100.0,Medium
+EMP1999,44,Male,Bachelor,13.7,Marketing,Senior,1.1,3,-13.7,0.95,2,3.7,4.12,23,0.69,35,1,0,5,1,7.4,3.9,2.9,0,Middle,100.0,Medium
+EMP2000,42,Female,Bachelor,16.8,Operations,Mid,6.5,5,3.0,0.72,1,3.4,1.43,26,0.73,26,1,1,1,2,8.3,4.9,4.6,0,Low,100.0,High
+EMP2001,40,Female,Master,16.2,Finance,Lead,1.8,5,-6.8,0.63,4,4.5,3.47,36,0.6,8,3,0,3,1,9.1,4.7,2.4,0,Upper Middle,100.0,Medium
+EMP2002,40,Male,Master,9.5,Marketing,Mid,3.3,7,4.7,0.66,9,3.4,4.1,22,0.82,26,2,0,2,2,9.2,4.4,4.0,0,Upper Middle,100.0,Medium
+EMP2003,57,Female,Bachelor,15.6,Operations,Junior,0.2,5,8.9,0.55,5,3.6,1.76,16,0.75,22,0,0,2,0,10.8,2.9,3.3,1,Middle,100.0,Low
+EMP2004,50,Other,Master,24.3,HR,Mid,1.0,2,-3.1,0.91,4,4.0,2.25,17,0.79,14,0,0,3,0,8.3,4.4,5.0,0,Upper Middle,100.0,High
+EMP2005,39,Male,Master,10.7,IT,Lead,0.8,3,0.2,0.72,2,4.9,1.96,14,0.59,41,0,0,1,2,7.9,3.6,3.9,0,Middle,100.0,Medium
+EMP2006,23,Female,Master,1.3,Sales,Mid,1.7,7,-1.5,0.61,8,4.0,4.0,18,0.56,28,1,0,2,2,8.8,3.5,2.4,1,Middle,100.0,Low
+EMP2007,22,Male,Master,0.9,R&D,Senior,3.9,6,7.7,0.88,2,4.3,2.91,19,0.51,11,0,0,3,1,8.0,3.3,4.3,0,Middle,100.0,Medium
+EMP2008,26,Female,Master,2.2,Customer Support,Lead,0.2,9,2.0,0.63,5,3.7,2.58,39,0.72,60,1,0,1,0,7.6,3.7,3.1,0,Middle,100.0,Medium
+EMP2009,41,Female,Bachelor,14.5,Sales,Mid,0.2,5,10.1,0.84,4,3.8,1.33,28,0.88,35,0,0,0,2,7.2,3.3,4.6,1,Middle,100.0,High
+EMP2010,32,Female,Bachelor,4.8,Customer Support,Junior,3.8,5,3.6,0.55,5,3.9,2.91,25,0.55,41,2,0,2,1,5.0,3.9,4.3,0,Low,100.0,Medium
+EMP2011,23,Female,Bachelor,1.2,IT,Senior,0.5,5,2.7,0.73,6,4.1,2.26,16,0.48,45,1,0,1,1,9.0,3.7,4.9,0,Middle,100.0,High
+EMP2012,24,Male,Bachelor,2.4,Customer Support,Mid,2.2,4,1.8,0.71,3,3.7,3.32,27,0.77,21,2,0,3,2,6.4,4.0,4.0,0,Upper Middle,100.0,Medium
+EMP2013,44,Other,Master,14.2,Finance,Senior,1.6,4,5.6,0.72,5,4.8,1.51,14,0.73,37,3,0,4,0,7.2,4.2,4.5,0,Low,100.0,High
+EMP2014,33,Female,Master,10.8,Marketing,Mid,3.6,8,-7.2,0.69,4,3.6,3.23,25,0.47,0,1,1,1,1,8.5,3.6,3.9,0,Middle,100.0,Medium
+EMP2015,41,Male,Bachelor,13.6,Finance,Mid,0.3,4,1.9,0.88,3,2.7,2.43,45,0.68,43,3,1,5,0,7.8,3.2,3.5,0,High,100.0,Medium
+EMP2016,26,Female,Bachelor,2.8,Sales,Senior,0.3,4,1.1,0.74,7,5.0,1.38,33,0.72,27,0,0,3,2,10.6,2.2,4.6,0,Middle,100.0,High
+EMP2017,51,Female,Bachelor,15.3,R&D,Mid,1.6,7,5.1,0.67,6,3.7,1.27,26,0.76,36,1,0,0,1,6.5,4.4,3.0,0,Middle,100.0,Low
+EMP2018,30,Male,Bachelor,5.2,Operations,Mid,5.9,4,0.6,0.63,6,4.8,1.47,34,0.47,27,1,0,2,1,10.7,3.9,3.9,0,Upper Middle,100.0,High
+EMP2019,55,Female,Master,19.9,R&D,Mid,1.1,4,-3.7,0.94,3,4.9,2.73,24,0.62,57,0,0,0,0,9.7,3.7,3.5,0,Middle,100.0,Medium
+EMP2020,56,Other,Bachelor,15.2,IT,Mid,0.8,3,1.5,0.85,4,4.6,3.16,22,0.79,48,1,0,2,0,9.2,4.7,4.5,0,Middle,100.0,High
+EMP2021,43,Male,Master,12.9,IT,Mid,1.9,6,-3.9,0.56,5,3.8,3.35,42,0.47,0,0,0,0,1,9.8,2.8,3.2,0,Middle,100.0,Low
+EMP2022,45,Other,Diploma,15.2,Finance,Senior,5.3,6,-8.1,0.79,4,4.1,3.4,19,0.86,37,1,0,1,0,8.6,3.8,3.6,0,Upper Middle,100.0,Low
+EMP2023,38,Male,Bachelor,12.9,Operations,Mid,3.6,7,5.1,0.62,1,3.0,2.01,25,0.54,23,1,0,0,1,6.3,3.0,3.9,0,Upper Middle,100.0,Low
+EMP2024,31,Male,Bachelor,7.3,Finance,Mid,10.8,4,4.4,0.94,7,5.0,4.38,30,0.33,37,0,0,1,0,8.8,4.3,4.9,0,Middle,100.0,High
+EMP2025,51,Male,Bachelor,22.6,Marketing,Senior,0.0,7,3.8,0.74,6,3.3,2.43,21,0.45,37,1,1,5,1,6.6,2.0,3.5,0,Middle,100.0,Low
+EMP2026,44,Female,Master,9.3,HR,Junior,0.2,3,8.0,0.84,4,3.7,3.59,33,0.61,16,2,1,2,1,7.6,4.4,3.6,0,Middle,100.0,Medium
+EMP2027,53,Female,Master,16.3,Operations,Junior,1.9,5,-1.8,0.7,4,4.0,2.79,26,0.64,26,1,1,3,1,8.1,4.4,3.0,0,Middle,100.0,Medium
+EMP2028,38,Male,Bachelor,12.4,HR,Lead,3.4,10,-5.7,0.41,2,3.8,3.49,33,0.53,12,0,1,0,1,7.2,3.1,3.2,0,Middle,100.0,Low
+EMP2029,38,Male,Master,10.9,R&D,Senior,0.7,5,1.1,0.73,4,3.4,2.72,33,0.84,52,1,0,1,1,9.2,3.9,4.2,0,Upper Middle,100.0,Medium
+EMP2030,35,Female,MBA,5.6,Marketing,Mid,0.5,5,-0.2,0.85,8,4.9,3.51,26,0.77,33,1,0,3,1,8.0,3.1,3.9,0,High,100.0,Medium
+EMP2031,30,Male,Bachelor,7.2,Customer Support,Senior,3.1,2,-2.7,0.84,7,4.6,2.99,42,0.72,35,3,0,4,2,8.7,4.1,3.9,0,Middle,100.0,High
+EMP2032,23,Female,Bachelor,1.6,Customer Support,Junior,0.1,1,1.1,0.89,6,4.1,4.06,23,0.6,33,2,1,3,0,8.2,4.5,5.0,0,High,100.0,High
+EMP2033,46,Female,MBA,16.9,HR,Mid,0.9,5,-1.6,0.54,4,3.6,1.94,39,0.72,11,2,0,4,2,8.3,3.0,2.7,1,Middle,100.0,Low
+EMP2034,30,Female,Master,3.9,Sales,Mid,1.4,3,-7.7,0.7,5,4.6,0.7,37,0.95,38,0,0,0,0,7.2,2.8,5.0,0,Upper Middle,100.0,High
+EMP2035,43,Other,MBA,17.2,R&D,Mid,1.6,5,-0.7,0.99,4,3.6,1.73,42,0.56,57,0,0,4,0,6.9,4.7,4.7,0,Middle,100.0,High
+EMP2036,25,Male,Master,2.8,HR,Mid,2.6,3,-4.2,0.65,3,5.0,4.39,29,0.71,3,1,0,1,1,8.0,5.0,3.7,0,Middle,100.0,High
+EMP2037,47,Other,MBA,20.6,Marketing,Junior,0.9,4,2.7,0.8,5,4.0,2.8,22,0.4,29,1,0,3,2,7.1,4.2,4.2,0,Middle,100.0,Medium
+EMP2038,50,Female,Bachelor,22.5,HR,Junior,1.9,5,-1.8,0.92,3,4.8,3.12,45,0.48,40,0,1,1,1,9.7,4.3,3.4,0,Middle,100.0,High
+EMP2039,55,Female,Master,27.3,IT,Lead,1.8,5,7.1,0.87,2,3.8,1.63,25,0.52,16,2,1,2,0,6.7,3.5,4.1,0,Upper Middle,100.0,Medium
+EMP2040,44,Male,MBA,15.2,Finance,Mid,1.6,5,9.5,0.68,4,4.0,3.09,21,0.57,40,3,0,2,0,10.8,3.9,5.0,0,Upper Middle,100.0,Medium
+EMP2041,32,Female,Master,5.2,Sales,Mid,2.0,5,4.9,0.6,2,4.8,1.67,26,0.57,29,2,0,3,0,8.5,4.1,3.4,0,Middle,100.0,Medium
+EMP2042,27,Male,Bachelor,4.4,IT,Junior,0.6,5,-6.3,0.78,4,5.0,1.86,20,0.59,17,1,0,4,1,8.3,3.7,3.7,0,Upper Middle,100.0,Medium
+EMP2043,39,Male,Bachelor,12.8,IT,Junior,0.2,7,9.0,0.72,7,5.0,2.48,32,0.8,0,0,1,0,2,7.6,4.9,3.4,1,Middle,100.0,High
+EMP2044,42,Male,Bachelor,16.2,Marketing,Senior,0.3,6,9.4,0.62,7,4.5,3.58,23,0.63,26,0,1,4,1,8.9,3.9,3.5,0,Upper Middle,100.0,Medium
+EMP2045,57,Female,Bachelor,17.5,Finance,Mid,0.5,5,1.6,0.47,4,4.3,3.72,26,0.74,27,1,0,3,1,8.0,4.0,3.6,0,Middle,100.0,Low
+EMP2046,55,Female,Bachelor,16.9,Finance,Mid,1.4,7,8.1,0.78,2,3.5,3.75,36,0.5,49,2,0,5,0,8.5,3.7,3.1,1,Middle,100.0,Low
+EMP2047,38,Female,Master,14.4,Operations,Junior,3.7,3,-1.3,0.84,8,4.1,0.94,33,0.62,33,0,0,5,1,9.1,3.8,3.7,0,High,100.0,High
+EMP2048,46,Female,Master,19.4,R&D,Senior,2.4,7,-7.8,0.55,3,3.3,2.99,28,0.56,20,1,0,2,0,8.9,4.8,3.9,0,Middle,100.0,Medium
+EMP2049,33,Male,Bachelor,10.2,Sales,Junior,3.1,5,-2.3,0.86,7,4.2,2.74,29,0.73,3,1,1,1,1,9.6,3.9,3.6,0,Upper Middle,100.0,Medium
+EMP2050,44,Female,Master,17.9,R&D,Junior,0.9,3,10.1,0.84,3,4.2,1.01,28,0.57,42,0,0,0,2,8.8,3.9,2.3,0,Middle,100.0,Low
+EMP2051,43,Male,Bachelor,15.4,Marketing,Mid,1.0,11,-6.0,0.88,5,2.5,3.02,25,0.92,30,0,0,1,1,7.2,3.9,3.8,0,High,100.0,Medium
+EMP2052,42,Female,Bachelor,15.3,Sales,Mid,1.0,5,1.5,0.62,2,3.9,2.67,28,0.58,22,0,0,4,2,5.9,3.5,3.9,1,Low,100.0,Medium
+EMP2053,48,Female,Bachelor,22.8,Operations,Junior,0.4,6,1.7,0.66,6,4.2,3.66,32,0.83,19,0,0,3,0,8.4,2.7,5.0,1,Middle,100.0,Medium
+EMP2054,52,Female,Master,21.4,HR,Senior,0.1,7,-1.1,0.83,5,3.8,3.11,27,0.85,48,0,0,3,1,8.4,5.0,3.9,0,Low,100.0,High
+EMP2055,27,Female,Bachelor,4.3,IT,Senior,1.8,6,-0.7,0.96,3,4.2,2.29,31,0.76,50,3,0,1,1,10.3,4.7,4.6,0,Middle,100.0,High
+EMP2056,48,Male,Bachelor,12.9,Sales,Senior,9.1,3,1.9,0.68,4,3.0,4.2,21,0.74,18,1,1,5,0,8.1,4.8,3.6,0,Middle,100.0,Low
+EMP2057,55,Female,Bachelor,21.7,R&D,Mid,0.4,2,-1.3,0.82,4,3.4,0.5,23,0.56,0,0,0,3,0,8.6,2.9,4.8,0,Middle,100.0,Medium
+EMP2058,33,Female,MBA,9.1,IT,Junior,0.1,5,-5.6,0.93,3,4.6,2.92,22,0.69,25,2,0,3,2,9.1,5.0,3.2,0,Upper Middle,100.0,Medium
+EMP2059,28,Female,Bachelor,3.7,Marketing,Junior,3.0,5,2.6,0.9,3,3.9,0.71,23,0.87,32,1,0,2,0,8.8,5.0,4.3,0,Middle,100.0,High
+EMP2060,31,Male,Master,5.0,R&D,Lead,0.6,8,6.9,0.4,6,4.1,1.81,38,0.78,29,1,0,2,0,9.1,4.6,4.5,0,Middle,100.0,High
+EMP2061,38,Female,Master,9.5,HR,Mid,3.5,3,5.8,0.56,0,3.5,3.68,34,0.6,3,1,0,0,0,7.3,5.0,4.4,0,High,100.0,High
+EMP2062,47,Female,Master,13.5,Marketing,Senior,2.4,2,-2.5,0.56,6,3.9,1.34,19,0.58,53,0,0,1,0,7.1,4.4,5.0,1,Upper Middle,100.0,High
+EMP2063,42,Male,Diploma,10.7,Customer Support,Junior,5.8,7,-4.8,0.27,7,2.3,1.15,31,0.7,0,2,1,3,1,7.9,3.1,3.5,0,Low,100.0,Low
+EMP2064,49,Male,Bachelor,17.1,HR,Mid,1.1,4,0.1,0.76,6,4.5,6.1,25,0.67,16,1,1,0,0,5.8,4.2,4.9,1,Low,100.0,High
+EMP2065,23,Female,Bachelor,1.7,HR,Junior,2.2,2,9.3,0.59,6,5.0,1.23,23,0.51,12,0,0,2,2,8.2,3.0,4.7,0,Low,100.0,Medium
+EMP2066,22,Female,MBA,0.7,IT,Mid,1.3,4,4.7,0.85,3,3.2,5.15,16,0.7,11,1,0,1,0,7.5,3.3,3.9,0,Low,100.0,Low
+EMP2067,57,Male,Bachelor,17.8,Marketing,Lead,2.0,5,5.0,0.76,4,3.2,2.78,36,0.42,0,2,0,0,0,8.6,4.1,5.0,0,Middle,100.0,High
+EMP2068,47,Male,Master,11.4,Marketing,Lead,1.2,2,5.9,0.43,3,4.2,2.32,17,0.73,29,0,1,0,1,7.9,3.9,3.8,0,Upper Middle,100.0,Medium
+EMP2069,50,Male,Master,21.7,Sales,Mid,0.4,4,3.6,0.96,3,4.9,3.74,28,0.63,51,1,0,2,0,7.1,4.2,3.9,0,Middle,100.0,High
+EMP2070,42,Male,Master,12.4,R&D,Mid,1.4,6,2.1,0.8,7,3.9,4.74,20,0.7,25,2,0,2,0,9.6,2.4,3.9,0,Middle,100.0,Low
+EMP2071,32,Female,Diploma,8.9,Customer Support,Lead,1.5,2,4.8,0.37,2,3.0,1.51,34,0.61,12,2,0,0,0,8.3,3.7,3.0,0,Middle,100.0,Low
+EMP2072,32,Female,Diploma,8.0,Marketing,Senior,3.3,3,-1.2,0.86,1,3.8,2.34,25,0.54,51,1,0,3,1,9.1,4.2,4.4,0,Middle,100.0,High
+EMP2073,57,Female,Master,28.7,Sales,Junior,2.7,6,-5.6,0.95,1,3.2,4.1,27,0.89,41,1,0,1,0,8.4,4.4,4.3,0,Upper Middle,100.0,Medium
+EMP2074,56,Female,Bachelor,18.8,Customer Support,Mid,2.2,8,5.1,0.74,3,3.4,3.37,27,0.71,14,0,0,1,0,8.7,4.5,3.8,0,High,100.0,Medium
+EMP2075,55,Male,MBA,25.4,Finance,Junior,0.2,7,7.7,0.53,1,3.7,4.43,30,0.66,33,0,0,3,1,6.7,4.0,5.0,1,Middle,100.0,Medium
+EMP2076,45,Female,Bachelor,12.8,Finance,Mid,2.6,2,-4.1,0.93,5,3.2,3.67,28,0.64,45,0,0,1,2,9.6,3.5,3.6,1,Middle,100.0,Medium
+EMP2077,43,Female,Bachelor,19.1,Customer Support,Mid,1.4,3,5.6,0.54,5,3.4,5.35,28,0.63,14,2,0,4,0,9.2,4.2,2.7,0,Upper Middle,100.0,Low
+EMP2078,26,Other,MBA,3.6,Finance,Mid,4.5,3,9.9,0.76,6,4.0,3.23,24,0.83,30,0,0,3,1,8.2,3.6,5.0,0,Middle,100.0,High
+EMP2079,54,Female,Bachelor,18.6,Operations,Mid,5.0,3,1.5,0.61,9,4.1,3.29,15,0.76,22,1,1,2,0,8.5,4.5,4.6,0,Middle,100.0,High
+EMP2080,57,Male,Bachelor,19.3,Marketing,Junior,0.1,9,-2.6,0.61,7,2.9,3.42,19,0.65,9,2,0,1,1,9.3,4.1,4.3,0,Upper Middle,100.0,Low
+EMP2081,41,Female,Bachelor,9.9,Operations,Mid,3.4,8,2.1,0.82,7,4.2,2.81,34,0.67,31,2,1,2,1,7.8,3.8,3.7,0,Middle,100.0,Medium
+EMP2082,40,Male,MBA,14.2,R&D,Senior,0.1,3,-1.3,0.93,5,3.6,4.1,26,0.49,35,1,0,4,1,6.5,3.2,4.1,0,High,100.0,Medium
+EMP2083,56,Female,Master,17.8,Marketing,Senior,0.9,3,-1.6,0.93,8,4.4,3.31,23,0.7,29,1,0,1,1,7.8,4.7,3.0,0,Low,100.0,Medium
+EMP2084,38,Male,Master,11.9,Sales,Mid,1.6,5,3.7,0.76,2,4.4,4.02,17,0.89,15,1,0,0,2,8.4,4.2,3.7,1,Middle,100.0,Low
+EMP2085,55,Male,Bachelor,18.1,Operations,Lead,0.3,8,-6.5,0.73,6,3.5,4.23,14,0.56,62,1,0,3,1,8.2,5.0,3.3,0,Middle,100.0,Low
+EMP2086,30,Female,Master,6.6,Operations,Lead,2.7,9,-5.7,0.84,7,4.3,3.56,22,0.58,20,5,0,1,1,9.6,4.2,4.1,1,Upper Middle,100.0,Medium
+EMP2087,47,Male,Master,21.0,R&D,Junior,0.0,4,1.6,0.69,2,3.3,3.65,35,0.79,37,0,0,1,1,7.1,4.3,4.5,0,Middle,100.0,Medium
+EMP2088,23,Female,Bachelor,1.6,Operations,Junior,0.4,5,1.4,0.73,3,4.8,1.69,24,0.76,41,0,0,3,1,7.3,2.6,3.2,0,Middle,100.0,Medium
+EMP2089,30,Male,Bachelor,7.0,HR,Senior,1.7,3,3.2,0.55,4,3.3,2.28,31,0.72,0,2,1,0,2,7.0,4.0,4.4,1,Upper Middle,100.0,Medium
+EMP2090,30,Female,Bachelor,4.4,Sales,Senior,2.5,4,10.9,0.82,4,4.1,4.1,23,0.69,41,0,1,2,3,8.7,3.5,4.0,1,Middle,100.0,Medium
+EMP2091,38,Female,Diploma,7.6,Finance,Lead,5.0,4,2.0,0.87,8,3.8,4.85,33,0.54,28,2,0,2,0,6.5,4.5,4.4,0,Middle,100.0,High
+EMP2092,22,Female,Master,0.7,Sales,Lead,2.4,8,4.5,0.81,4,3.2,0.5,25,0.65,24,5,0,0,1,9.0,4.1,3.7,1,Middle,100.0,Medium
+EMP2093,46,Male,Diploma,14.6,HR,Mid,2.2,3,-3.4,0.59,3,4.5,2.26,18,0.9,26,2,1,3,0,7.2,4.6,4.4,1,Upper Middle,100.0,High
+EMP2094,46,Male,Bachelor,15.4,R&D,Mid,1.0,7,5.3,0.52,5,3.5,3.03,26,0.61,37,0,1,1,1,7.3,5.0,3.4,0,Middle,100.0,Low
+EMP2095,56,Male,Master,14.5,R&D,Junior,0.0,3,-1.1,0.86,2,2.7,1.86,43,0.8,0,1,0,0,1,10.1,3.2,2.7,0,Upper Middle,100.0,Low
+EMP2096,24,Male,Master,1.6,Marketing,Junior,0.3,3,1.9,0.61,5,1.9,1.93,42,0.92,29,0,0,0,0,9.6,4.6,2.9,0,Upper Middle,100.0,Low
+EMP2097,51,Female,Master,12.5,Sales,Mid,1.5,4,1.0,0.84,5,3.3,3.62,32,0.64,35,1,0,2,0,8.3,4.3,3.5,0,Low,100.0,Low
+EMP2098,55,Other,Diploma,28.5,Customer Support,Mid,2.2,8,6.7,0.83,4,4.9,5.06,27,0.73,63,0,0,2,0,6.8,5.0,2.8,0,Middle,100.0,Medium
+EMP2099,33,Female,Bachelor,6.3,Customer Support,Mid,1.1,4,-5.0,0.66,4,4.8,0.5,30,0.68,6,0,0,5,0,10.4,4.4,5.0,0,Low,100.0,High
+EMP2100,40,Female,Bachelor,12.9,R&D,Senior,2.6,3,-9.9,0.85,2,3.4,2.78,31,0.71,35,1,0,1,1,8.0,4.3,3.8,0,Middle,100.0,Medium
+EMP2101,38,Female,Master,7.1,Operations,Junior,1.5,7,0.4,0.94,5,3.6,3.6,28,0.61,20,2,0,2,2,8.5,4.5,4.5,0,Middle,100.0,High
+EMP2102,31,Female,Master,7.3,R&D,Mid,0.2,1,3.8,0.84,5,3.6,4.01,32,0.47,36,5,0,3,0,9.2,4.5,4.5,1,Upper Middle,100.0,Medium
+EMP2103,33,Male,Master,6.7,R&D,Junior,0.4,3,2.3,0.88,6,3.0,3.41,30,0.74,42,0,0,1,0,6.0,5.0,3.9,0,Middle,100.0,Medium
+EMP2104,37,Other,Bachelor,13.6,R&D,Mid,3.7,4,7.7,0.78,3,3.2,5.29,25,0.49,16,0,1,2,2,7.5,3.1,5.0,1,Middle,100.0,Medium
+EMP2105,45,Female,Master,20.3,R&D,Senior,2.6,4,3.7,0.82,6,4.6,3.04,18,0.71,59,2,0,4,6,8.1,3.5,5.0,1,Middle,100.0,High
+EMP2106,40,Female,Bachelor,10.7,Customer Support,Senior,4.5,2,-1.3,0.94,1,4.3,4.71,24,0.83,49,3,0,5,2,8.3,5.0,4.9,0,High,100.0,High
+EMP2107,29,Male,Bachelor,6.8,Customer Support,Lead,0.3,5,-10.1,0.67,5,4.1,2.16,34,0.69,41,1,0,1,1,6.8,2.2,3.3,0,Middle,100.0,Low
+EMP2108,52,Male,Master,27.8,Finance,Junior,9.3,6,0.3,0.81,4,3.0,3.08,28,0.75,22,3,1,2,0,8.6,3.7,4.9,0,Upper Middle,100.0,Medium
+EMP2109,42,Female,Master,17.1,Finance,Mid,0.5,4,6.6,0.77,1,4.0,1.42,30,0.59,19,0,0,3,1,8.2,3.9,2.7,0,Middle,100.0,Low
+EMP2110,38,Female,Bachelor,14.0,Marketing,Mid,0.0,2,-0.5,0.65,4,2.3,4.17,26,0.78,35,0,0,1,1,10.0,3.7,4.9,0,Middle,100.0,Low
+EMP2111,44,Female,Bachelor,12.1,R&D,Mid,11.9,5,1.6,0.51,4,4.5,2.84,20,0.7,22,0,0,1,0,9.3,5.0,2.1,0,Upper Middle,100.0,Low
+EMP2112,37,Male,Bachelor,11.0,Customer Support,Senior,0.7,6,3.6,0.57,10,4.1,3.47,26,0.63,20,2,1,2,1,7.9,4.2,3.7,1,Middle,100.0,Medium
+EMP2113,27,Other,Bachelor,2.6,Sales,Senior,2.2,6,-3.6,0.69,5,3.0,2.59,20,0.4,59,1,0,0,1,8.0,3.5,4.7,0,Middle,100.0,Medium
+EMP2114,29,Male,Master,3.6,HR,Lead,0.4,1,4.6,0.9,3,5.0,3.76,19,0.76,37,0,1,2,1,9.3,3.3,4.2,0,Middle,100.0,Medium
+EMP2115,46,Male,MBA,22.5,Marketing,Junior,1.7,8,9.7,0.6,3,2.6,3.52,38,0.66,41,2,0,0,0,8.5,4.0,2.9,1,Upper Middle,100.0,Low
+EMP2116,39,Male,Bachelor,10.1,Customer Support,Senior,4.7,5,0.6,0.63,2,4.3,1.71,25,0.3,58,1,0,3,1,6.7,4.7,4.0,0,Low,100.0,High
+EMP2117,46,Female,Master,19.4,Sales,Junior,0.8,2,-4.1,0.64,6,4.3,1.78,22,0.64,29,0,0,2,2,10.5,3.9,4.2,0,Middle,100.0,High
+EMP2118,33,Other,MBA,9.6,R&D,Lead,2.2,9,1.2,0.81,3,3.0,2.96,41,0.73,18,1,0,2,1,7.1,3.7,4.0,0,Upper Middle,100.0,Medium
+EMP2119,36,Male,MBA,12.4,IT,Mid,0.4,4,-9.6,0.94,2,3.9,3.86,35,0.66,11,4,0,0,0,10.9,3.2,3.6,0,Low,100.0,Medium
+EMP2120,47,Female,Bachelor,23.4,R&D,Mid,2.0,2,3.2,0.37,1,2.8,5.42,25,0.52,50,2,0,0,0,8.7,4.1,4.5,1,Middle,100.0,Low
+EMP2121,47,Male,Diploma,13.5,Finance,Mid,0.8,3,3.8,0.9,5,1.9,3.39,31,0.73,22,4,0,2,2,7.5,4.1,4.7,0,Middle,100.0,Medium
+EMP2122,53,Other,Bachelor,13.4,HR,Lead,0.5,8,9.9,0.77,5,3.2,4.31,26,0.76,0,0,0,6,0,5.6,3.2,3.8,0,Middle,100.0,Low
+EMP2123,31,Female,Bachelor,6.1,Customer Support,Junior,0.8,5,0.5,0.84,5,3.5,0.9,22,0.72,0,2,0,2,1,9.1,4.6,5.0,0,Middle,100.0,High
+EMP2124,37,Female,Bachelor,7.4,Customer Support,Mid,0.4,5,3.5,0.85,6,4.4,5.62,32,0.63,4,0,0,1,1,6.5,5.0,3.8,0,Upper Middle,100.0,Medium
+EMP2125,28,Male,Bachelor,2.9,Operations,Senior,4.6,4,-2.8,0.85,4,3.9,3.79,25,0.45,22,3,0,0,2,8.6,3.8,3.6,0,Middle,100.0,Medium
+EMP2126,38,Other,Bachelor,9.9,HR,Mid,1.0,3,-0.3,0.37,2,4.0,2.94,29,0.78,24,1,1,1,3,10.3,4.0,4.8,1,Low,100.0,Medium
+EMP2127,44,Female,Bachelor,18.2,Operations,Junior,0.6,6,-6.1,0.66,3,3.2,2.79,36,0.69,36,1,0,2,1,6.9,2.9,4.8,0,Middle,100.0,Medium
+EMP2128,47,Male,Bachelor,17.8,HR,Mid,1.2,3,0.5,0.72,4,3.5,1.56,35,0.65,10,2,0,0,1,9.0,4.4,3.5,1,High,100.0,Medium
+EMP2129,42,Female,MBA,11.7,Finance,Mid,0.8,5,-0.0,0.37,5,3.2,1.93,24,0.43,31,0,0,2,1,7.3,4.2,3.4,1,Low,100.0,Low
+EMP2130,43,Male,MBA,16.0,Operations,Lead,2.7,7,3.0,0.32,2,3.0,5.48,32,0.66,42,0,0,2,0,9.4,3.5,5.0,0,Low,100.0,Medium
+EMP2131,28,Female,Bachelor,3.6,Sales,Senior,7.1,4,-1.6,0.83,7,3.5,1.71,19,0.87,26,4,0,5,0,8.3,3.2,3.8,0,High,100.0,Medium
+EMP2132,35,Male,MBA,5.7,Operations,Mid,1.2,6,1.9,0.55,5,4.0,1.69,32,0.81,21,2,1,2,0,8.2,5.0,3.9,1,Upper Middle,100.0,High
+EMP2133,36,Female,MBA,11.7,Marketing,Lead,3.9,4,-0.2,0.71,6,3.5,2.09,29,0.72,14,1,0,2,0,9.5,4.1,3.7,1,Upper Middle,100.0,Medium
+EMP2134,28,Female,Master,5.0,Sales,Mid,1.7,5,-0.2,0.73,1,3.7,1.44,31,0.77,46,2,0,1,3,8.9,3.1,4.8,0,Low,100.0,High
+EMP2135,30,Male,Bachelor,7.0,Marketing,Junior,0.3,3,1.9,0.78,6,4.4,3.02,26,0.61,6,0,0,1,1,7.3,4.5,5.0,0,Middle,100.0,High
+EMP2136,29,Male,Master,3.4,R&D,Junior,2.3,9,1.7,0.96,4,3.5,4.42,45,0.61,53,1,0,0,0,10.2,4.0,3.9,0,Middle,100.0,High
+EMP2137,44,Male,Diploma,18.8,HR,Mid,1.4,5,5.3,0.65,4,3.0,2.21,21,0.77,28,1,1,0,0,6.5,3.8,5.0,0,Middle,100.0,Medium
+EMP2138,50,Female,Master,20.6,Sales,Junior,2.1,6,0.9,0.84,4,4.3,1.21,36,0.68,11,0,0,1,1,8.5,4.6,3.5,0,Middle,100.0,High
+EMP2139,39,Male,Bachelor,12.3,HR,Lead,4.4,4,-0.2,0.91,4,4.1,3.38,20,0.73,41,0,0,3,2,7.3,1.7,3.7,0,Low,100.0,Low
+EMP2140,52,Female,Master,22.1,R&D,Senior,1.2,5,0.6,0.64,3,4.1,2.93,32,0.55,36,0,1,1,0,6.6,2.4,4.4,0,Middle,100.0,Medium
+EMP2141,51,Male,Master,25.0,IT,Junior,4.6,7,-2.1,0.92,4,4.3,4.3,33,0.63,35,1,1,2,2,7.0,4.9,3.3,0,Upper Middle,100.0,Medium
+EMP2142,56,Male,Master,24.3,Customer Support,Mid,2.8,4,-0.3,0.76,5,4.2,2.41,28,0.73,39,0,0,1,0,8.1,3.7,4.4,1,Upper Middle,100.0,High
+EMP2143,39,Female,Bachelor,12.4,HR,Senior,1.3,6,11.7,0.59,7,3.9,2.66,24,0.46,31,0,0,0,0,8.6,3.5,3.5,0,Middle,100.0,Low
+EMP2144,38,Male,Bachelor,15.2,R&D,Lead,1.8,7,-3.1,0.9,2,5.0,2.81,29,0.65,35,0,0,3,1,9.4,2.7,2.8,0,Low,100.0,Medium
+EMP2145,35,Other,MBA,10.9,HR,Lead,0.8,5,0.1,0.54,6,3.0,3.12,30,0.8,50,2,1,2,1,9.8,4.0,2.7,0,Upper Middle,100.0,Low
+EMP2146,52,Female,MBA,19.3,R&D,Mid,8.2,4,-0.4,0.48,3,3.5,2.49,42,0.69,31,1,0,3,2,8.5,4.1,3.7,1,Middle,100.0,Medium
+EMP2147,45,Female,Bachelor,18.1,Marketing,Senior,2.2,6,0.3,0.54,7,4.6,2.28,21,0.33,41,1,1,2,1,7.7,5.0,4.2,0,Middle,100.0,High
+EMP2148,56,Female,Diploma,20.8,R&D,Mid,0.1,3,-0.2,0.8,3,4.0,0.59,24,0.63,0,1,0,1,2,9.3,4.1,2.9,0,High,100.0,Medium
+EMP2149,55,Female,Bachelor,17.5,Operations,Mid,0.8,8,2.9,0.81,5,4.4,2.26,30,0.58,33,0,0,2,1,7.5,3.6,4.0,1,Low,100.0,High
+EMP2150,24,Male,Master,2.1,IT,Junior,2.0,5,-7.1,0.67,14,4.0,3.93,26,0.75,68,0,0,1,1,6.4,4.1,4.0,1,Middle,100.0,Medium
+EMP2151,47,Male,Master,22.5,HR,Junior,0.1,4,6.7,0.84,5,4.9,4.11,27,0.7,0,1,0,2,1,9.2,4.7,3.8,0,Upper Middle,100.0,High
+EMP2152,44,Male,MBA,19.9,R&D,Mid,0.0,3,4.7,0.5,8,3.2,2.39,37,0.9,60,2,0,0,1,9.7,4.5,3.3,0,Low,100.0,Low
+EMP2153,36,Female,Diploma,8.6,R&D,Junior,1.2,3,-4.7,0.8,4,4.8,4.69,5,0.3,40,1,0,1,0,7.3,4.3,4.1,0,Middle,100.0,Medium
+EMP2154,25,Male,Bachelor,2.7,HR,Junior,0.8,3,-9.8,0.62,9,4.7,2.96,23,0.69,1,0,0,2,1,10.4,4.0,3.8,0,High,100.0,Medium
+EMP2155,50,Female,MBA,14.7,Customer Support,Senior,1.2,1,-3.4,0.67,7,3.1,1.26,14,0.78,29,0,0,3,1,8.8,3.3,4.6,0,Middle,100.0,Medium
+EMP2156,43,Other,Bachelor,19.8,IT,Junior,0.6,6,0.3,0.63,7,4.3,0.85,18,0.55,34,1,0,1,0,8.7,3.0,3.0,0,Middle,100.0,Low
+EMP2157,46,Female,Master,22.3,IT,Mid,0.4,5,14.4,0.73,5,3.9,4.58,47,0.56,43,1,0,3,0,7.6,2.8,4.0,0,Upper Middle,100.0,Low
+EMP2158,34,Female,Master,9.4,R&D,Mid,2.3,2,4.2,0.8,5,3.5,2.52,33,0.56,21,2,0,0,0,9.3,4.1,3.0,0,Middle,100.0,Medium
+EMP2159,39,Male,Master,14.4,Sales,Lead,1.4,4,-7.5,0.25,4,2.6,1.42,36,0.33,39,0,1,3,4,6.5,4.2,3.7,0,Middle,100.0,Low
+EMP2160,54,Female,Bachelor,25.0,Marketing,Mid,0.4,10,-1.9,0.79,6,3.2,0.5,27,0.3,50,0,0,3,1,7.8,4.7,3.1,0,Low,100.0,Medium
+EMP2161,37,Female,MBA,11.1,IT,Junior,0.8,4,1.2,0.89,5,4.4,2.49,34,0.7,42,2,0,1,1,7.4,4.2,3.3,0,Middle,100.0,High
+EMP2162,23,Male,Bachelor,0.9,IT,Mid,1.8,6,2.8,0.85,3,4.5,3.53,14,0.69,47,3,0,3,0,6.8,4.6,3.9,1,Upper Middle,100.0,High
+EMP2163,56,Male,Bachelor,22.0,Finance,Senior,0.1,8,-5.1,0.73,2,3.8,2.09,36,0.46,21,3,0,0,1,9.1,3.7,3.5,0,Upper Middle,100.0,Medium
+EMP2164,55,Other,Master,25.1,Operations,Lead,0.3,7,0.8,0.69,5,4.5,1.63,21,0.87,39,0,0,2,1,8.6,4.4,4.9,0,Middle,100.0,High
+EMP2165,51,Female,Bachelor,22.2,IT,Mid,0.2,5,-2.1,0.93,1,4.6,2.29,24,0.63,65,2,1,3,0,9.1,3.0,4.7,0,Middle,100.0,High
+EMP2166,34,Female,MBA,7.6,Marketing,Mid,3.3,5,-4.0,0.73,7,4.0,4.62,32,0.84,11,1,0,0,0,7.9,3.8,4.5,0,Middle,100.0,Medium
+EMP2167,34,Female,Bachelor,11.3,Operations,Lead,2.8,7,2.8,0.77,3,3.4,1.19,31,0.62,35,0,0,5,0,9.3,2.3,4.4,0,Middle,100.0,Medium
+EMP2168,39,Female,Bachelor,8.7,Operations,Junior,2.8,4,5.4,0.55,1,4.2,2.17,29,0.74,10,0,0,2,2,8.3,3.8,4.0,0,Middle,100.0,Medium
+EMP2169,53,Female,MBA,20.8,HR,Mid,2.5,3,5.7,0.87,3,4.2,4.57,17,0.47,48,0,0,2,0,7.7,4.8,4.8,0,Low,100.0,High
+EMP2170,53,Male,Master,23.9,HR,Mid,2.2,5,4.4,0.76,2,4.4,3.64,29,0.76,0,1,0,1,1,7.5,3.9,3.7,0,Upper Middle,100.0,High
+EMP2171,56,Male,Bachelor,26.2,HR,Junior,1.3,1,-1.0,0.47,5,4.5,3.23,36,0.61,19,0,0,2,1,6.0,4.4,5.0,0,Middle,100.0,High
+EMP2172,50,Male,Master,21.0,HR,Mid,2.1,6,5.1,0.9,0,2.9,2.16,24,0.63,65,1,0,1,2,9.5,4.0,3.2,0,Upper Middle,100.0,Low
+EMP2173,50,Female,Master,15.6,Finance,Junior,0.1,4,3.0,0.91,3,3.5,3.04,39,0.51,20,2,1,2,2,9.4,3.3,3.1,0,Middle,100.0,Low
+EMP2174,37,Female,Master,7.6,IT,Senior,1.9,6,2.2,0.76,5,2.6,2.3,21,0.46,27,0,1,4,2,11.4,3.7,2.9,0,Upper Middle,100.0,Low
+EMP2175,31,Female,Bachelor,7.2,HR,Lead,3.0,5,-1.6,0.53,3,4.4,1.88,28,0.54,48,1,0,4,0,7.8,4.7,3.0,0,Upper Middle,100.0,Medium
+EMP2176,51,Male,MBA,21.0,R&D,Junior,1.4,2,-1.0,0.89,2,3.8,1.6,40,0.6,26,1,0,1,0,7.5,4.4,2.8,0,Middle,100.0,Medium
+EMP2177,46,Female,MBA,12.2,Sales,Senior,0.9,10,1.9,0.86,3,4.2,4.02,23,0.62,0,1,1,5,1,6.3,3.3,4.0,0,Middle,100.0,Medium
+EMP2178,41,Female,Master,15.1,HR,Junior,0.6,5,13.7,0.37,6,2.9,2.92,36,0.75,11,1,0,3,0,9.3,2.7,4.5,0,Middle,100.0,Low
+EMP2179,26,Female,Bachelor,3.1,IT,Mid,2.1,3,3.0,0.77,1,4.9,3.41,44,0.43,49,1,1,0,0,9.0,4.0,3.9,0,Middle,100.0,High
+EMP2180,22,Female,MBA,0.7,HR,Junior,2.4,7,-1.6,0.55,2,3.1,3.2,29,0.72,52,2,0,5,0,9.9,3.3,2.9,0,Middle,100.0,Low
+EMP2181,51,Male,Master,24.6,Finance,Lead,4.1,6,-2.7,0.92,2,4.4,3.57,24,0.6,0,0,0,0,0,7.2,3.7,3.6,0,Middle,100.0,Medium
+EMP2182,24,Female,Master,1.5,Marketing,Senior,0.8,7,-1.0,0.63,4,4.0,2.67,22,0.3,13,1,0,3,1,9.0,2.6,4.5,0,Middle,100.0,Medium
+EMP2183,35,Male,Bachelor,5.7,Marketing,Senior,2.9,7,12.4,0.65,4,3.8,2.37,38,0.51,17,3,0,2,2,7.6,4.6,3.7,0,Middle,100.0,Medium
+EMP2184,51,Male,MBA,23.7,IT,Senior,1.6,6,-0.5,0.36,7,3.7,1.94,38,0.87,22,1,0,0,2,9.7,3.7,3.3,0,Low,100.0,Low
+EMP2185,25,Female,Master,2.8,R&D,Senior,4.3,3,6.0,0.73,5,3.5,1.16,40,0.62,13,1,0,1,0,8.8,3.8,2.8,0,High,100.0,Low
+EMP2186,39,Female,Bachelor,13.5,Marketing,Lead,1.5,3,-0.4,0.84,10,4.8,1.54,28,0.51,30,4,0,2,0,6.5,3.1,3.6,0,Middle,100.0,Medium
+EMP2187,46,Other,Bachelor,20.5,Customer Support,Senior,1.5,5,2.8,0.84,2,3.9,2.52,36,0.74,19,3,0,1,0,8.1,3.6,3.4,1,Middle,100.0,Medium
+EMP2188,22,Female,MBA,0.8,Marketing,Lead,1.7,5,5.5,0.5,5,3.0,0.92,28,0.61,21,2,0,2,0,6.1,3.9,3.8,1,Low,100.0,Medium
+EMP2189,36,Female,Bachelor,13.2,Sales,Mid,2.8,9,-1.4,0.46,4,3.6,1.2,21,0.7,10,2,0,1,1,6.9,3.3,4.2,0,Middle,100.0,Medium
+EMP2190,30,Female,Diploma,6.0,IT,Junior,6.7,4,-1.7,0.72,4,4.0,4.35,37,0.72,41,1,0,0,0,7.0,3.6,3.7,0,Low,100.0,Medium
+EMP2191,36,Female,Master,9.7,R&D,Mid,0.2,3,9.8,0.87,6,4.5,3.29,41,0.8,6,0,0,0,2,7.5,4.9,4.0,1,Middle,100.0,High
+EMP2192,45,Male,Master,14.4,IT,Junior,0.1,1,6.4,0.8,7,3.5,2.41,20,0.92,34,1,0,1,0,7.9,2.4,4.2,0,Low,100.0,Low
+EMP2193,25,Male,Bachelor,1.9,Marketing,Mid,5.5,6,5.5,0.65,3,3.5,5.95,20,0.79,44,2,0,3,1,8.4,3.9,3.0,1,Middle,100.0,Low
+EMP2194,33,Male,Bachelor,8.2,Marketing,Mid,1.5,4,5.4,0.83,5,3.9,0.86,28,0.69,60,2,0,6,2,8.3,3.2,5.0,1,Middle,100.0,High
+EMP2195,27,Female,Diploma,3.2,Marketing,Mid,1.9,4,3.8,0.69,1,4.5,4.27,36,0.49,36,0,1,1,1,8.2,4.9,3.4,1,Middle,100.0,Medium
+EMP2196,45,Male,Bachelor,20.7,Operations,Junior,1.3,2,11.6,0.82,3,2.9,2.86,19,0.69,32,0,0,2,2,8.6,3.7,4.3,0,Low,100.0,Low
+EMP2197,32,Male,Master,7.6,Finance,Junior,0.2,4,1.7,0.35,1,4.3,4.02,30,0.48,1,1,0,0,3,6.8,3.0,3.1,0,Low,100.0,Low
+EMP2198,34,Male,Bachelor,9.1,HR,Mid,2.9,5,4.4,0.92,8,3.6,3.14,23,0.62,52,1,0,2,4,8.3,3.6,4.0,0,Middle,100.0,Medium
+EMP2199,55,Other,Bachelor,19.6,Customer Support,Lead,2.8,4,-5.8,0.69,2,3.7,0.57,34,0.63,30,2,0,2,2,9.8,4.1,4.0,0,Middle,100.0,High
